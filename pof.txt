@@ -1,0 +1,1668 @@
+1.   Which part of the aeroplane has the largest effect on induced drag?
+     A) Wing tip.
+     B) Landing gear.
+     C) Wing root junction.
+     D) Engine cowling.
+
+
+2.   Winglets:
+     A) decrease the induced drag.
+     B) create an elliptical lift distribution.
+     C) increase the manoeuvrability.
+     D) decrease the static lateral stability.
+
+
+3.   The induced drag coefficient, CDi is proportional to:
+     A) CL?.
+     B) CLMAX.
+     C) CL.
+     D) square root CL .
+
+
+4.   Which statement concerning the local flow pattern around a wing is
+     correct?
+     A) By fitting winglets to the wing tip, the strength of the wing tip vortices is reduced which in
+     turn reduces induced drag.
+     B) Slat extension, at a constant angle of attack and normal extension speeds, will increase
+     the lift coefficient, which will also increase the induced drag coefficient.
+     C) Vortex generators on the wing partially block the spanwise flow over the wing leading to a
+     reduction in induced drag.
+     D) Sweepback reduces drag since, compared with a straight wing of equal area, the span
+     increases.
+
+
+5.   What is the effect on induced drag of an increase in aspect ratio?
+     A) Induced drag decreases, because the effect of tip vortices decreases.
+     B) Induced drag increases, because the effect of tip vortices increases.
+     C) Induced drag increases, because a larger aspect ratio increases the frontal area.
+     D) Induced drag decreases, because a larger aspect ratio causes more downwash.
+
+
+6.   An aeroplane transitions from steady straight and level flight into a
+     horizontal co ordinated turn with a load factor of 2, the speed remains
+     constant and the:
+     A) induced drag increases by a factor of 4.
+     B) angle of attack increases by a factor of 1/4.
+     C) lift increases by a factor of 4.
+     D) total drag increases by a factor of 4.
+
+
+7.   What is the effect of winglets on the drag of the wing?
+     A) Increase parasite drag, decrease induced drag.
+     B) Increase induced drag, decrease friction drag.
+     C) Increase friction drag, decrease form drag.
+     D) Increase induced drag, decrease interference drag.
+
+
+8.   The induced angle of attack is the result of:
+     A) downwash due to tip vortices.
+     B) downwash due to flow separation.
+     C) a large local angle of attack in a two dimensional flow.
+     D) change in direction of flow due to the effective angle of attack.
+
+
+9.   If the aspect ratio of a wing increases whilst all other relevant factors
+     remain constant, the critical angle of attack will:
+     A) decrease.
+     B) remain constant.
+     C) increase.
+     D) remain constant only for a wing consisting of symmetrical aerofoils.
+
+
+10.  Assuming constant speed induced drag is:
+     A) proportional to the square of the lift coefficient.
+     B) proportional to the lift coefficient.
+     C) directly proportional to the airspeed.
+     D) inversely proportional to the square of the lift coefficient.
+
+
+11.  “Which statement, about the effects on drag of fitting external tip tanks to
+     the wings of an aeroplane, is correct? I. Parasite drag increases.II. Induced
+     drag increases.”
+     A) I is correct, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+12.  “Which statement, about the effects on drag of fitting external tip tanks to
+     the wings of an aeroplane, is correct?I. Parasite drag decreases. II. Induced
+     drag increases.”
+     A) I is incorrect, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is correct.
+     D) I is correct, II is incorrect.
+
+
+13.  “Which statement, about the effects on drag of fitting external tip tanks to
+     the wings of an aeroplane, is correct?I. Parasite drag increases.II. Induced
+     drag decreases.”
+     A) I is correct, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+14.  “Which statement, about the effects on drag of fitting external tip tanks to
+     the wings of an aeroplane, is correct?I. Parasite drag decreases.II. Induced
+     drag decreases.”
+     A) I is incorrect, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is correct, II is correct.
+
+
+15.  “Which statement, about the effects on drag of removing external tip
+     tanks from the wings of an aeroplane, is correct?I. Parasite drag increases.II.
+     Induced drag increases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+16.  “Which statement, about the effects on drag of removing external tip
+     tanks from the wings of an aeroplane, is correct?I. Parasite drag decreases.II.
+     Induced drag increases.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+17.  “Which statement, about the effects on drag of removing external tip
+     tanks from the wings of an aeroplane, is correct?I. Parasite drag increases.II.
+     Induced drag decreases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is correct.
+
+
+18.  “Which statement, about the effects on drag of removing external tip
+     tanks from the wings of an aeroplane, is correct?I. Parasite drag decreases.II.
+     Induced drag decreases.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+19.  “Which of these statements about induced drag are correct or incorrect?I.
+     An elliptical spanwise lift distribution generates less induced drag than a
+     rectangular lift distribution.II. Induced drag increases with decreasing aspect
+     ratio.”
+     A) I is correct, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+20.  “Which of these statements about induced drag are correct or incorrect?I.
+     An elliptical spanwise lift distribution generates more induced drag than a
+     rectangular lift distribution.II. Induced drag decreases with decreasing aspect
+     ratio.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+21.  “Which of these statements about induced drag are correct or incorrect?I.
+     An elliptical spanwise lift distribution generates more induced drag than a
+     rectangular lift distribution.II. Induced drag increases with decreasing aspect
+     ratio.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is incorrect.
+
+
+22.  “Which of these statements about induced drag are correct or incorrect?I.
+     An elliptical spanwise lift distribution generates less induced drag than a
+     rectangular lift distribution.II. Induced drag decreases with decreasing aspect
+     ratio.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is correct.
+
+
+23.  “Which of these statements about induced drag are correct or incorrect?I.
+     An rectangular spanwise lift distribution generates less induced drag than an
+     elliptical lift distribution.II. Induced drag increases with increasing aspect
+     ratio.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+24.  “Which of these statements about induced drag are correct or incorrect?I.
+     An rectangular spanwise lift distribution generates more induced drag than an
+     elliptical lift distribution.II. Induced drag decreases with increasing aspect
+     ratio.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+25.  “Which of these statements about induced drag are correct or incorrect?I.
+     An rectangular spanwise lift distribution generates less induced drag than an
+     elliptical lift distribution.II. Induced drag decreases with increasing aspect
+     ratio.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+26.  “Which of these statements about induced drag are correct or incorrect?I.
+     An rectangular spanwise lift distribution generates more induced drag than an
+     elliptical lift distribution.II. Induced drag increases with increasing aspect
+     ratio.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is correct.
+
+
+27.  “Which of these statements about induced drag are correct or incorrect?I.
+     Induced drag increases as angle of attack increases.II. At constant load factor,
+     induced drag increases with increasing aeroplane mass.”
+     A) I is correct, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+28.  “Which of these statements about induced drag are correct or incorrect?I.
+     Induced drag decreases as angle of attack increases.II. At constant load factor,
+     induced drag decreases with increasing aeroplane mass.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+29.  “Which of these statements about induced drag are correct or incorrect?I.
+     Induced drag decreases as angle of attack increases.II. At constant load factor,
+     induced drag increases with increasing aeroplane mass.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+30.  “Which statement about induced drag is correct?I. Induced drag
+     increases as angle at attack increases.II. At constant load factor, induced drag
+     decreases with increasing aeroplane mass.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is correct.
+
+
+31.  “Which of these statements about induced drag are correct or incorrect?I.
+     Induced drag increases as angle of attack decreases.II. At constant load factor,
+     induced drag increases with decreasing aeroplane mass.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+32.  “Which of these statements about induced drag are correct or incorrect?
+     I. Induced drag increases as angle of attack decreases.II. At constant load
+     factor, induced drag decreases with decreasing aeroplane mass.”
+     A) I is incorrect, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is correct, II is correct.
+
+
+33.  “Which of these statements about induced drag are correct or incorrect?I.
+     Induced drag decreases as angle of attack decreases.II. At constant load
+     factor, induced drag increases with decreasing aeroplane mass.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+34.  Decreasing the aspect ratio of a wing:
+     A) increases induced drag.
+     B) increases gust load.
+     C) decreases stall speed.
+     D) decreases induced drag.
+
+
+35.  Reducing wing aspect ratio will:
+     A) Reduce the lift coefficient obtained for a given angle of attack and increase the critical
+     angle of attack.
+     B) Increase the lift coefficient obtained for a given angle of attack and increase the critical
+     angle of attack.
+     C) Increase the lift coefficient obtained for a given angle of attack and reduce the critical
+     angle of attack.
+     D) Reduce the lift coefficient obtained for a given angle of attack and reduce the critical
+     angle of attack.
+
+
+36.  Which is the correct statement for induced drag at a constant load factor?
+     A) Induced drag decreases when the aeroplane mass is decreased.
+     B) Induced drag increases when the aeroplane mass is decreased.
+     C) Induced drag increases as flap setting increases.
+     D) Induced drag decreases as angle of attack increases.
+
+
+37.  The induced drag increases as the…
+     A) Lift Coefficient increases.
+     B) magnitude of the tip vortices decreases.
+     C) Lift Coefficient decreases.
+     D) aspect ratio increases.
+
+
+38.  The coefficient of drag can be defined as the…
+     A) ratio of drag pressure to dynamic pressure.
+     B) sum of induced drag and parasite drag.
+     C) ratio of lift forces to drag forces.
+     D) measure of the efficiency of the aeroplane.
+
+
+39.  Which of the following are means to reduce induced drag?
+     A) Increasing the aspect ratio and wing twist, adding winglets.
+     B) Increasing the wing thickness, camber, and span.
+     C) Decreasing the taper ratio, increasing the root chord and sweep angle.
+     D) Decreasing the wingspan, increasing the approach speed and take off weight.
+
+
+40.  An aeroplane’s Lift/Drag L/D ratio is…
+     A) a measure of its efficiency.
+     B) maximum when drag is maximum.
+     C) obtained by multiplying CL with CD.
+     D) the inverse of the glide ratio.
+
+
+41.  “Which drag components make up parasite drag?1. pressure drag.2.
+     friction drag.3. induced drag.4. interference drag.The combination that
+     regroups all of the correct statements is:”
+     A) 1, 2, 4.
+     B) 1, 2, 3, 4.
+     C) 2, 3, 4.
+     D) 1, 3, 4.
+
+
+42.  The total drag of a three dimensional wing consists of:
+     A) induced drag and parasite drag.
+     B) induced drag and interference drag.
+     C) parasite drag and pressure drag.
+     D) pressure drag, friction drag and parasite drag.
+
+
+43.  The total drag of an aerofoil in two dimensional flow comprises:
+     A) pressure drag and skin friction drag.
+     B) induced drag and form drag.
+     C) skin friction drag and induced drag.
+     D) interference drag and skin friction drag.
+
+
+44.  Interference drag is the result of:
+     A) aerodynamic interaction between aeroplane parts e.g. wing/fuselage .
+     B) the addition of induced and parasite drag.
+     C) separation of the induced vortex.
+     D) downwash behind the wing.
+
+
+45.  Which component of drag increases most when an aileron is deflected
+     upwards?
+     A) Form drag.
+     B) Wave drag.
+     C) Induced drag.
+     D) Interference drag.
+
+
+46.  The value of the parasite drag in straight and level flight at constant
+     weight varies linearly with the:
+     A) square of the speed.
+     B) speed.
+     C) angle of attack.
+     D) square of the angle of attack.
+
+
+47.  In what way do 1 induced drag and 2 parasite drag alter with increasing
+     speed in straight and level flight?
+     A) 1 decreases and 2 increases.
+     B) 1 decreases and 2 decreases.
+     C) 1 increases and 2 increases.
+     D) 1 increases and 2 decreases.
+
+
+48.  “What happens to parasite drag if the true airspeed of an aircraft is
+     multiplied by two, and all other parameters are kept constant?The parasite
+     drag…”
+     A) will be multiplied by four.
+     B) is unaffected by speed.
+     C) will be divided by two.
+     D) will be multiplied by two.
+
+
+49.  “An aeroplane accelerates from 80 kt to 160 kt at a load factor equal to 1.
+     By what factors will the induced drag coefficient i and the induced drag ii
+     change?”
+     A) i 1/16 ii 1/4.
+     B) i 1/2 ii 1/16.
+     C) i 1/4 ii 2.
+     D) i 4 ii 1/2.
+
+
+50.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed increases, induced drag decreases.2. When mass
+     increases, induced drag increases.”
+     A) 1 is correct, 2 is correct.
+     B) 1 is incorrect, 2 is correct.
+     C) 1 is correct, 2 is incorrect.
+     D) 1 is incorrect, 2 is incorrect.
+
+
+51.  “Given a constant load factor, which of these statements is correct about
+     the variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed increases, induced drag decreases. 2. When mass
+     increases, induced drag decreases.”
+     A) 1 is correct, 2 is incorrect.
+     B) 1 is correct, 2 is correct.
+     C) 1 is incorrect, 2 is incorrect.
+     D) 1 is incorrect, 2 is correct.
+
+
+52.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed increases, induced drag increases2. When mass
+     increases, induced drag increases.”
+     A) 1 is incorrect, 2 is correct.
+     B) 1 is correct, 2 is incorrect.
+     C) 1 is incorrect, 2 is incorrect.
+     D) 1 is correct, 2 is correct.
+
+
+53.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed decreases, induced drag increases. 2. When mass
+     decreases, induced drag decreases.”
+     A) 1 is correct, 2 is correct.
+     B) 1 is incorrect, 2 is incorrect.
+     C) 1 is correct, 2 is incorrect.
+     D) 1 is incorrect, 2 is correct.
+
+
+54.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed decreases, induced drag decreases. 2. When mass
+     decreases, induced drag increases.”
+     A) 1 is incorrect, 2 is incorrect.
+     B) 1 is correct, 2 is correct.
+     C) 1 is correct, 2 is incorrect.
+     D) 1 is incorrect, 2 is correct.
+
+
+55.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed decreases, induced drag increases. 2. When mass
+     decreases, induced drag increases.”
+     A) 1 is correct, 2 is incorrect.
+     B) 1 is incorrect, 2 is incorrect.
+     C) 1 is incorrect, 2 is correct.
+     D) 1 is correct, 2 is correct.
+
+
+56.  “Given a constant load factor, which of these statements about the
+     variation of induced drag with changes of speed and mass are correct or
+     incorrect? 1. When speed decreases, induced drag decreases. 2. When mass
+     decreases, induced drag decreases.”
+     A) 1 is incorrect, 2 is correct.
+     B) 1 is correct, 2 is correct.
+     C) 1 is incorrect, 2 is incorrect.
+     D) 1 is correct, 2 is incorrect.
+
+
+57.  The aeroplane drag in straight and level flight is lowest when the:
+     A) parasite drag is equal to the induced drag.
+     B) parasite drag equals twice the induced drag.
+     C) induced drag is equal to zero.
+     D) induced drag is lowest.
+
+
+58.  Which one of the following statements about the lift to drag ratio in
+     straight and level flight is correct?
+     A) At the highest value of the lift/drag ratio the total drag is lowest.
+     B) The highest value of the lift/drag ratio is reached when the lift is zero.
+     C) The lift/drag ratio always increases as the lift decreases.
+     D) The highest value of the lift/drag ratio is reached when the lift is equal to the aeroplane
+     weight.
+
+
+59.  At a load factor of 1 and the aeroplane’s minimum drag speed, what is the
+     ratio between induced drag Di and parasite drag Dp?
+     A) Di/Dp = 1.
+     B) It varies between aeroplane types.
+     C) Di/Dp = 2.
+     D) Di/Dp = 1/2.
+
+
+60.  How does the total drag change, in straight and level flight at constantmass, as speed is increased from the stall speed VS to maximum IAS VNE or
+     VMO ?
+     A) Initially decreases, then increases.
+     B) Increases.
+     C) Decreases.
+     D) Initially increases, then decreases.
+
+
+61.  Total drag is the sum of:
+     A) parasite drag and induced drag.
+     B) friction drag and pressure drag.
+     C) parasite drag, interference drag and pressure drag.
+     D) induced drag and friction drag.
+
+
+62.  If the airspeed reduces in level flight below the speed for maximum L/D,
+     the total drag of an aeroplane will:
+     A) increase because of increased induced drag.
+     B) reduce because of reduced induced drag.
+     C) reduce because of reduced friction drag.
+     D) increase because of increased parasite drag.
+
+
+63.  “An aeroplane is maintaining straight and level flight at the stalling speed.
+     If the pilot now reduces the angle of attack and accelerates, the total drag will
+     initially:”
+     A) Decrease.
+     B) Remain constant.
+     C) Exceed the thrust.
+     D) Increase.
+
+
+64.  An aeroplane, being manually flown in the speed unstable region,
+     experiences a disturbance that causes a speed reduction. If the altitude is
+     maintained and thrust remains constant, the aeroplane speed will:
+     A) further decrease.
+     B) initially further decrease and thereafter increase.
+     C) increase.
+     D) initially increase and thereafter decrease.
+
+
+65.  Consider an aircraft flying in unaccelerated level flight in the non stable
+     region. What would be the result on Indicated Airspeed IAS and drag
+     following a sudden decrease in aircraft speed with no change in thrust
+     available?
+     A) IAS would further decrease due to the increased drag.
+     B) IAS would increase due to the increased drag.
+     C) IAS would increase due to the decreased drag.
+     D) IAS would further decrease due to the decreased drag.
+
+
+66.  When an aeroplane enters ground effect:
+     A) the lift is increased and the drag is decreased.
+     B) drag and lift are reduced.
+     C) the induced angle of attack is increased.
+     D) the effective angle of attack is decreased.
+
+
+67.  Assuming constant IAS, when an aeroplane enters ground effect:
+     A) the effective angle of attack increases.
+     B) the effective angle of attack decreases.
+     C) induced drag increases.
+     D) the induced angle of attack increases.
+
+
+68.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi decreases.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+69.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL remains constant.II. The
+     induced drag coefficient CDi decreases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is correct.
+
+
+70.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi decreases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+71.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi remains constant.”
+     A) I is correct, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+72.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi remains constant.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is incorrect.
+
+
+73.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi increases.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+74.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL remains constant.II. The
+     induced drag coefficient CDi increases.”
+     A) I is incorrect, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is correct.
+     D) I is correct, II is incorrect.
+
+
+75.  “Which statement, about an aeroplane entering ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi increases.”
+     A) I is incorrect, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is correct, II is correct.
+
+
+76.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi increases.”
+     A) I is incorrect, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is correct, II is correct.
+
+
+77.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL remains constant.II. The
+     induced drag coefficient CDi increases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+78.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi increases.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is incorrect.
+
+
+79.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi remains constant.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is correct.
+
+
+80.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi remains constant.”
+     A) I is correct, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+81.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL increases.II. The induced
+     drag coefficient CDi decreases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is incorrect.
+
+
+82.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL remains constant.II. The
+     induced drag coefficient CDi decreases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+83.  “Which statement, about an aeroplane leaving ground effect at constant
+     angle of attack, is correct?I. The lift coefficient CL decreases.II. The induced
+     drag coefficient CDi decreases.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+84.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack decreases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+85.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle remains constant.II. The induced angle of attack
+     decreases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+86.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack decreases.”
+     A) I is correct, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+87.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack remains
+     constant.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+88.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack remains
+     constant.”
+     A) I is correct, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+89.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack increases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+90.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle remains constant.II. The induced angle of attack
+     increases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is incorrect.
+
+
+91.  “Which statement about an aeroplane entering ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack increases.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+92.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack increases.”
+     A) I is correct, II is correct.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is incorrect, II is incorrect.
+
+
+93.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle remains constant.II. The induced angle of attack
+     increases.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+94.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack increases.”
+     A) I is incorrect, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is correct, II is correct.
+
+
+95.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack remains
+     constant.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+96.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack remains
+     constant.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is incorrect, II is correct.
+     D) I is correct, II is correct.
+
+
+97.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle increases.II. The induced angle of attack decreases.”
+     A) I is correct, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+98.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle remains constant.II. The induced angle of attack
+     decreases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+99.  “Which statement about an aeroplane leaving ground effect is correct?I.
+     The downwash angle decreases.II. The induced angle of attack decreases.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+100. Assuming constant IAS, when an aeroplane leaves ground effect:
+     A) the effective angle of attack decreases.
+     B) induced drag decreases.
+     C) the effective angle of attack increases.
+     D) the induced angle of attack decreases.
+
+
+101. What will happen in ground effect?
+     A) The induced angle of attack and induced drag decrease.
+     B) The wing tip vortices increase in strength.
+     C) The wing downwash on the tail surfaces increases.
+     D) The thrust required will increase significantly.
+
+
+102. An aeroplane entering the ground effect during the landing phase will
+     experience…
+     A) a nose down pitching moment.
+     B) a reduction in interference drag.
+     C) an increase in wing tip vortices.
+     D) an increase in induced drag.
+
+
+103. An aeroplane leaving the ground effect after take off will experience…
+     A) an increase in induced drag.
+     B) a reduction in wing tip vortices.
+     C) a nose down pitching moment.
+     D) an increase in form drag.
+
+
+104. When entering ground effect, maintaining the same coefficient of lift, CL,
+     requires…
+     A) a lower angle of attack.
+     B) flaps to be set to the landing configuration.
+     C) a greater angle of attack.
+     D) an increase in thrust.
+
+
+105. During the landing phase of flight, an aeroplane entering ground effect
+     with a constant angle of attack will…
+     A) experience an increase in coefficient of lift and have a tendency to float.
+     B) require a gradual increase in the required thrust in order to avoid a hard landing.
+     C) indicate a higher airspeed and require more rudder for directional control.
+     D) experience an increase in induced drag and have a tendency to land short.
+
+
+106. Ground effect has the following influence on the landing distance:
+     A) increases.
+     B) increases, only if the landing flaps are fully extended.
+     C) does not change.
+     D) decreases.
+
+
+107. Which aircraft design would be the most sensitive to changes in airflow
+     patterns when entering ground effect?
+     A) A low wing aircraft with a low mounted tailplane.
+     B) A high wing aircraft with a high mounted tailplane.
+     C) A high wing aircraft with a low mounted tailplane.
+     D) A low wing aircraft with a high mounted tailplane.
+
+
+108. “An aeroplane maintains straight and level flight while the IAS is doubled.
+     The change in lift coefficient will be:”
+     A) C)
+     B) A)
+     C) B)
+     D) 0.5.
+     2.0.
+     0.25.
+     4.0.
+
+
+109. In straight and level flight at a speed of 1.3 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 59 .
+     B) 130 .
+     C) 169 .
+     D) 77 .
+
+
+110. Whilst maintaining straight and level flight with a lift coefficient CL=1,
+     what will be the new value of CL after the speed has doubled?
+     A) 0.25.
+     B) 0.50.
+     C) 2.00.
+     D) 1.00.
+
+
+111. Whilst maintaining straight and level flight with a lift coefficient CL = 1,
+     what will be the new approximate value of CL after the speed is increased by
+     41 ?
+     A) 0.50.
+     B) 0.60.
+     C) 0.30.
+     D) 0.25.
+
+
+112. Whilst maintaining straight and level flight with a lift coefficient CL = 1
+     what will be the new approximate value of CL after the speed is increased by
+     30 ?
+     A) 0.60.
+     B) 0.30.
+     C) 0.50.
+     D) 0.25.
+
+
+113. In straight and level flight at a speed of 1.1 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 83 .
+     B) 91 .
+     C) 110 .
+     D) 121 .
+
+
+114. In straight and level flight at a speed of 1.2 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 69 .
+     B) 83 .
+     C) 144 .
+     D) 120 .
+
+
+115. In straight and level flight at a speed of 1.4 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 51 .
+     B) 196 .
+     C) 140 .
+     D) 71 .
+
+
+116. In straight and level flight at a speed of 1.5 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 44 .
+     B) 67 .
+     C) 150 .
+     D) 225 .
+
+
+117. In straight and level flight at a speed of 1.6 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 39 .
+     B) 256 .
+     C) 160 .
+     D) 63 .
+
+
+118. In straight and level flight at a speed of 1.7 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 35 .
+     B) 59 .
+     C) 289 .
+     D) 170 .
+
+
+119. In straight and level flight at a speed of 1.8 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 31 .
+     B) 180 .
+     C) 56 .
+     D) 324 .
+
+
+120. In straight and level flight at a speed of 1.9 VS, the lift coefficient,
+     expressed as a percentage of its maximum CLMAX, would be:
+     A) 28 .
+     B) 53 .
+     C) 190 .
+     D) 361 .
+
+
+121. In straight and level flight at a speed of 2 VS, the lift coefficient, expressed
+     as a percentage of its maximum CLMAX, would be:
+     A) 25 .
+     B) 400 .
+     C) 200 .
+     D) 50 .
+
+
+122. An aeroplane in straight and level flight decelerates whilst maintaining its
+     configuration, the lift coefficient will…
+     A) increase.
+     B) remain the same.
+     C) decrease and then increase.
+     D) decrease.
+
+
+123. Which of the following statements about boundary layers is correct?
+     A) The turbulent boundary layer has more kinetic energy than the laminar boundary layer.
+     B) The turbulent boundary layer gives a lower skin friction than the laminar boundary layer.
+     C) The turbulent boundary layer is thinner than the laminar boundary layer.
+     D) The turbulent boundary layer will separate more easily than the laminar boundary layer.
+
+
+124. As angle of attack is increased on a conventional low speed aerofoil at
+     low subsonic speeds, flow separation normally starts on the:
+     A) upper surface near the trailing edge.
+     B) lower surface near the trailing edge.
+     C) upper surface near the leading edge.
+     D) lower surface near the leading edge.
+
+
+125. Compared with level flight prior to the stall, the lift 1 and drag 2 in the
+     stall change as follows:
+     A) 1 decreases 2 increases.
+     B) 1 increases 2 decreases.
+     C) 1 increases 2 increases.
+     D) 1 decreases 2 decreases.
+
+
+126. “Which of these statements about the effect of wing sweep on centre of
+     pressure location are correct or incorrect?1. The centre of pressure on an
+     unswept wing moves aft as the angle of attack approaches and exceeds the
+     critical angle of attack. 2. When sweep back increases the centre of pressure
+     has an increased tendency to move forward as the angle of attack approaches
+     and exceeds the critical angle of attack.”
+     A) 1 is correct, 2 is correct.
+     B) 1 is incorrect, 2 is incorrect.
+     C) 1 is correct, 2 is incorrect.
+     D) 1 is incorrect, 2 is correct.
+
+
+127. The boundary layer of a wing is:
+     A) a layer on the wing in which the stream velocity is lower than the free stream velocity.
+     B) created by the normal shock wave at transonic speeds.
+     C) caused by suction on the upper wing surface.
+     D) a turbulent flow around the wing.
+
+
+128. A laminar boundary layer is a layer, in which:
+     A) no velocity components exist, normal to the surface.
+     B) the velocity is constant.
+     C) the vortices are weak.
+     D) the temperature varies constantly.
+
+
+129. The critical angle of attack:
+     A) remains unchanged regardless of gross weight.
+     B) decreases if the CG is moved aft.
+     C) changes with an increase in gross weight.
+     D) increases if the CG is moved forward.
+
+
+130. Which statement is correct about the laminar and turbulent boundary
+     layer:
+     A) friction drag is lower in the laminar layer.
+     B) friction drag will be equal in both types of layers.
+     C) separation point will occur earlier in the turbulent layer.
+     D) friction drag is lower in the turbulent layer.
+
+
+131. Behind the transition point in a boundary layer:
+     A) the mean speed and friction drag increase.
+     B) the boundary layer gets thinner and the mean speed increases.
+     C) the boundary layer gets thicker and the mean speed decreases.
+     D) the mean speed increases and the friction drag decreases.
+
+
+132. Which boundary layer, when considering its velocity profile perpendicular
+     to the flow, has the greatest change in velocity close to the surface?
+     A) Turbulent boundary layer.
+     B) The boundary layer in the transition between turbulent and laminar.
+     C) No difference.
+     D) Laminar boundary layer.
+
+
+133. The transition point is where the boundary layer changes from:
+     A) laminar into turbulent.
+     B) separated flow into attached flow.
+     C) turbulent into laminar.
+     D) attached flow into separated flow.
+
+
+134. Which of these statements about boundary layers is correct?
+     A) A laminar boundary layer turns into a turbulent one at the transition point.
+     B) A turbulent boundary layer produces less friction drag than a laminar one.
+     C) A laminar boundary layer is thicker than a turbulent one.
+     D) Compared with a turbulent boundary layer, a laminar boundary layer is better able to
+     resist a positive pressure gradient before it separates.
+
+
+135. “Which of these statements about the effect of wing sweep on centre of
+     pressure location are correct or incorrect? 1. The centre of pressure on an
+     unswept wing moves forward as the angle of attack approaches and exceeds
+     the critical angle of attack. 2. When sweep back increases the centre of
+     pressure has an increased tendency to move aft as the angle of attack
+     approaches and exceeds the critical angle of attack.”
+     A) 1 is incorrect, 2 is incorrect.
+     B) 1 is correct, 2 is incorrect.
+     C) 1 is incorrect, 2 is correct.
+     D) 1 is correct, 2 is correct.
+
+
+136. “Which of these statements about the effect of wing sweep on centre of
+     pressure location are correct or incorrect?1. The centre of pressure on an
+     unswept wing moves aft as the angle of attack approaches and exceeds the
+     critical angle of attack.2. When sweep back increases the centre of pressure
+     has an increased tendency to move aft as the angle of attack approaches and
+     exceeds the critical angle of attack.”
+     A) 1 is correct, 2 is incorrect.
+     B) 1 is incorrect, 2 is incorrect.
+     C) 1 is correct, 2 is correct.
+     D) 1 is incorrect, 2 is correct.
+
+
+137. “Which of these statements about the effect of wing sweep on centre of
+     pressure location are correct or incorrect?1. The centre of pressure on an
+     unswept wing moves forward as the angle of attack approaches and exceeds
+     the critical angle of attack.2. When sweep back increases the centre of
+     pressure has an increased tendency to move forward as the angle of attack
+     approaches and exceeds the critical angle of attack.”
+     A) 1 is incorrect, 2 is correct.
+     B) 1 is correct, 2 is incorrect.
+     C) 1 is correct, 2 is correct.
+     D) 1 is incorrect, 2 is incorrect.
+
+
+138. An aeroplane stalls due to excessive:
+     A) Angle of attack.
+     B) Aeroplane mass.
+     C) Attitude.
+     D) Angle of incidence.
+
+
+139. Given an aeroplane in steady, straight and level flight at low speed and
+     considering the effects of CG location and thrust, the highest value of wing lift
+     occurs at:
+     A) forward CG and low thrust.
+     B) forward CG and high thrust.
+     C) aft CG and high thrust.
+     D) aft CG and low thrust.
+
+
+140. In a steady, level, co ordinated turn the load factor n and the stall speed
+     VS will be:
+     A) n greater than 1, VS higher than in straight and level flight.
+     B) n greater than 1, VS lower than in straight and level flight.
+     C) n smaller than 1, VS lower than in straight and level flight.
+     D) n smaller than 1, VS higher than in straight and level flight.
+
+
+141. Which of the following situations leads to a decreasing stall speed IAS ?
+     A) decreasing weight.
+     B) increasing air density.
+     C) increasing altitude.
+     D) increasing load factor.
+
+
+142. An increase in wing loading will:
+     A) increase the stall speed.
+     B) decrease the minimum glide angle.
+     C) increase sensitivity to turbulence.
+     D) increase CLMAX.
+
+
+143. The stall speed:
+     A) increases with an increased weight.
+     B) decreases with an increased weight.
+     C) increases with the length of the wingspan.
+     D) does not depend on weight.
+
+
+144. Stall speed IAS varies with:
+     A) weight.
+     B) altitude. below approximately 10000 ft
+     C) density.
+     D) temperature.
+
+
+145. During a steady horizontal turn, the stall speed:
+     A) increases with the square root of the load factor.
+     B) increases inversely with the load factor.
+     C) increases with the square of the load factor.
+     D) increases linearly with the load factor.
+
+
+146. The stall speed in a 60Â° banked turn increases by the following factor:
+     A) 1.41.
+     B) 1.07.
+     C) 2.00.
+     D) 1.30.
+
+
+147. “An aeroplane has a stall speed of 78 kt at its mass of 6850 kg. What is
+     the stall speed when the mass is 5000 kg?”
+     A) 67 kt.
+     B) 91 kt.
+     C) 57 kt.
+     D) 78 kt.
+
+
+148. Dividing lift by weight gives:
+     A) load factor.
+     B) wing loading.
+     C) lift drag ratio.
+     D) aspect ratio.
+
+
+149. Load factor is:
+     A) Lift/Weight.
+     B) 1/Bank angle.
+     C) Weight/Lift.
+     D) Wing loading.
+
+
+150. The wing of an aeroplane will never stall at low subsonic speeds as long
+     as….
+     A) the angle of attack is smaller than the value at which the stall occurs.
+     B) there is a nose down attitude.
+     C) the IAS exceeds the power on stall speed.
+     D) the CAS exceeds the power on stall speed.
+
+
+151. The stall speed increases, when: all other factors of importance being
+     constant
+     A) pulling out of a dive.
+     B) spoilers are retracted.
+     C) minor altitude changes occur e.g. 0 10.000 ft.
+     D) weight decreases.
+
+
+152. By what approximate percentage will the stall speed increase in a
+     horizontal co ordinated turn with a bank angle of 45Â°?
+     A) 19 .
+     B) 52 .
+     C) 41 .
+     D) 31 .
+
+
+153. “An aeroplane has a stall speed of 100 kt. When the aeroplane is flying a
+     level co ordinated turn with a load factor of 1.5, the aeroplane will stall in this
+     turn at:”
+     A) 122 kt.
+     B) 150 kt.
+     C) 82 kt.
+     D) 141 kt.
+
+
+154. “Which statement is correct?I. Stall speeds are determined with the CG at
+     the aft limit.II. Minimum control speeds are determined with the CG at the
+     forward limit.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is incorrect.
+     C) I is correct, II is correct.
+     D) I is incorrect, II is correct.
+
+
+155. “An aeroplane has a stall speed of 100 kt at a load factor n = 1. In a turn
+     with a load factor of n = 2, the stall speed is:”
+     A) 141 kt.
+     B) 282 kt.
+     C) 70 kt.
+     D) 200 kt.
+
+
+156. “The stall speed decreases: all other relevant factors are constant ”
+     A) when, during a manoeuvre, the aeroplane nose is suddenly pushed firmly downwards
+     e.g. as in a push over .
+     B) when flaps are retracted.
+     C) in a horizontal turn.
+     D) when the CG is moved forward.
+
+
+157. The following factors increase stall speed:
+     A) an increase in load factor, a forward CG movement, decrease in thrust.
+     B) a lower weight, decreasing bank angle, a smaller flap setting.
+     C) a higher weight, selecting a higher flap setting, a forward CG movement.
+     D) increasing bank angle, increasing thrust, slat extension.
+
+
+158. Given an initial condition in straight and level flight with a speed of 1.4 VS.
+     The maximum bank angle attainable without stalling in a steady co ordinated
+     turn, whilst maintaining speed and altitude, is approximately:
+     A) 60Â°.
+     B) 30Â°.
+     C) 32Â°.
+     D) 44Â°.
+
+
+159. “An aeroplane has a stall speed of 100 kt at a mass of 1000 kg. If the mass
+     is increased to 2000 kg, the new value of the stall speed will be:”
+     A) 141 kt.
+     B) 200 kt.
+     C) 123 kt.
+     D) 150 kt.
+
+
+160. Wing loading is the ratio between:
+     A) aeroplane weight and wing area.
+     B) aeroplane weight and lift coefficient.
+     C) chord and aeroplane weight.
+     D) aeroplane weight and wing span.
+
+
+161. If the stall speed of an aeroplane is 60 kt, at what speed will the aeroplane
+     stall if the load factor is 2?
+     A) 85 kt.
+     B) 120 kt.
+     C) 72 kt.
+     D) 66 kt.
+
+
+162. “Which statement is correct?I. Stall speeds are determined with the CG at
+     the forward limit. II. Minimum control speeds are determined with the CG at the
+     aft limit.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+163. “Which statement is correct?I. Stall speeds are determined with the CG at
+     the aft limit. II. Minimum control speeds are determined with the CG at the aft
+     limit.”
+     A) I is incorrect, II is correct.
+     B) I is correct, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is incorrect.
+
+
+164. “Which statement is correct?I. Stall speeds are determined with the CG at
+     the forward limit.II. Minimum control speeds are determined with the CG at the
+     forward limit.”
+     A) I is correct, II is incorrect.
+     B) I is incorrect, II is correct.
+     C) I is incorrect, II is incorrect.
+     D) I is correct, II is correct.
+
+
+165. The load factor is greater than 1 one :
+     A) when lift is greater than weight.
+     B) in steady wings level horizontal flight.
+     C) during a steady wings level climb.
+     D) during a wings level stall before recovery.
+
+
+166. Given an aeroplane in steady, straight and level flight at low speed and
+     considering the effects of CG location and thrust, the lowest value of wing lift
+     occurs at:
+     A) aft CG and high thrust.
+     B) forward CG and high thrust.
+     C) aft CG and low thrust.
+     D) forward CG and low thrust.
+
+
+167. The load factor is less than 1 one :
+     A) when lift is less than weight.
+     B) in steady wings level horizontal flight.
+     C) during recovery after a wings level stall.
+     D) during a steady horizontal turn.
+
+
+168. VS1 is:
+     A) the stall speed in a specified configuration.
+     B) the stall speed in the landing configuration.
+     C) the reference stall speed.
+     D) the minimum speed at which the aeroplane can develop a lift force normal to the flight
+     path equal to its weight.
+
+
+169. VS0 is:
+     A) the stall speed in the landing configuration.
+     B) the minimum speed at which the aeroplane can develop a lift force normal to the flight
+     path equal to its weight.
+     C) the stall speed in a specified configuration.
+     D) the reference stall speed.
+
+
+170. VSR is:
+     A) the reference stall speed.
+     B) the stall speed in a specified configuration.
+     C) the stall speed in the landing configuration.
+     D) the minimum speed at which the aeroplane can develop a lift force normal to the flight
+     path equal to its weight.
+
+
+171. VS1g is:
+     A) the minimum speed at which the aeroplane can develop a lift force normal to the flight
+     path equal to its weight.
+     B) the reference stall speed.
+     C) the stall speed in the landing configuration.
+     D) the stall speed in a specified configuration.
+
+
+172. The correct definition of VS1 is:
+     A) the stall speed or the minimum steady flight speed obtained in a specified configuration.
+     B) the stall speed obtained in a specified configuration.
+     C) the minimum steady flight speed obtained in a specified configuration.
+     D) the stall speed in the clean configuration.
+
+
+173. The reference stall speed is represented by the following:
+     A) VSR.
+     B) VS1g.
+     C) VS0.
+     D) VS1.
+
+
+174. The minimum speed at which lift equals weight is called:
+     A) VS1g.
+     B) VS0.
+     C) VS1.
+     D) VSR.
+
+
+175. A boundary layer fence on a swept wing will improve the:
+     A) low speed stall characteristics.
+     B) Dutch roll characteristics.
+     C) Mach buffet characteristics.
+     D) lift coefficient of the trailing edge flap.
+
+
+176. “Wing twist geometric and aerodynamic is used to:1. improve stall
+     characteristics.2. reduce induced drag.3. reduce interference drag.4. increase
+     VMO.The combination that regroups all of the correct statements is:”
+     A) 1, 2.
+     B) 2, 3.
+     C) 3, 4.
+     D) 1, 3.
+
+
+177. The main purpose of a boundary layer fence on a swept wing is to:
+     A) improve the low speed handling characteristics.
+     B) increase the critical Mach number.
+     C) improve the high speed handling characteristics.
+     D) improve the lift coefficient of the trailing edge flaps.
+
+
+178. How is stall warning presented to the pilots of a large transport
+     aeroplane?
+     A) Stick shaker and/or aerodynamic buffet.
+     B) Aural warning only.
+     C) Stick pusher.
+     D) Stall warning light only.
+
+
+179. The vane of a stall warning system with a flapper switch is activated by
+     the change of the:
+     A) stagnation point.
+     B) centre of pressure.
+     C) point of lowest pressure.
+     D) centre of gravity.
+
+
+180. The sensor of a stall warning system can be activated by a change in the
+     location of the:
+     A) stagnation point.
+     B) transition region.
+     C) centre of gravity.
+     D) centre of lift.
+
+
+181. At stalling speed, the stall warning vane on the leading edge of small
+     aeroplanes moves:
+     A) Up due to movement of the stagnation point.
+     B) Up due to movement of the centre of pressure.
+     C) Down due to movement of the centre of pressure.
+     D) Down due to movement of the stagnation point.
+
+
+182. Which stall detection device uses the movement of the leading edge
+     stagnation point to detect a stall?
+     A) A flapper switch.
+     B) A stick shaker.
+     C) An angle of attack vane.
+     D) An angle of attack probe.
+
+
+183. “On a swept wing aeroplane at low airspeed, the “”pitch up””
+     phenomenon:”
+     A) is caused by wingtip stall.
+     B) “never occurs, since a swept wing is a “”remedy”” to pitch up.”
+     C) is caused by extension of trailing edge lift augmentation devices.
+     D) is caused by boundary layer fences mounted on the wings.
+
+
+184. Low speed pitch up can be caused by the:
+     A) outward drift of the boundary layer on a swept back wing.
+     B) dihedral effect.
+     C) boundary layer separation at the wing tip of a forward swept wing.
+     D) wing tip vortices on high aspect ratio wings.
+
+
+185. Which of these statements about stall speed is correct?
+     A) Increasing sweepback increases stall speed.
+     B) Increasing sweepback decreases stall speed.
+     C) Decreasing wing anhedral decreases stall speed.
+     D) Increasing wing anhedral decreases stall speed.
+
+
+186. During an normal spin recovery:
+     A) the ailerons are held in the neutral position.
+     B) the control stick is moved side ways, against the angle of bank.
+     C) the control stick is pulled to the most aft position.
+     D) the control stick is moved side ways, in the direction of the angle of bank.
+
+
+187. Which combination of design features is known to be responsible for
+     deep stall?
+     A) Swept back wings and a T tail.
+     B) Swept back wings and wing mounted engines.
+     C) Straight wings and a T tail.
+     D) Straight wings and aft, fuselage mounted engines.
+
+
+188. When a strongly swept back wing stalls and the wake of the wing contacts
+     the horizontal tail, the effect on the stall behaviour can be a n :
+     A) nose up tendency and/or lack of elevator response.
+     B) nose down tendency.
+     C) increase in sensitivity of elevator inputs.
+     D) tendency to increase speed after initial stall.
+
+
+189. A stick pusher:
+     A) pushes the elevator control forward when a specified value of angle of attack is
+     exceeded.
+     B) vibrates the elevator control.
+     C) pushes the elevator control to avoid a stall at a negative load factor.
+     D) pushes the elevator control forward prior to stick shaker activation.
+
+
+190. Dangerous stall characteristics, in large transport aeroplanes that require
+     stick pushers to be installed, include:
+     A) excessive wing drop and deep stall.
+     B) distinct aerodynamic buffet.
+     C) pitch down and increase in speed.
+     D) pitch down and yaw.
+
+
+191. The type of stall that has the largest associated angle of attack is:
+     A) a deep stall.
+     B) an accelerated stall.
+     C) a shock stall.
+     D) a low speed stall.
+
+
+192. The most important problem of ice accretion on a transport aeroplane
+     during flight is:
+     A) reduction in CLMAX.
+     B) increase in drag.
+     C) increase in weight.
+     D) blocking of control surfaces.
+
+
+193. “Which statement is correct?I. A stick pusher activates at a higher angle
+     of attack than a stick shaker.II. A stick pusher prevents the pilot from
+     increasing the angle of attack further.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is incorrect.
+
+
+194. When considering a swept back wing, without corrective design features,
+     at the stall:
+     A) tip stall will occur first, which produces a nose up pitching moment.
+     B) tip stall will occur first, which produces a nose down pitching moment.
+     C) leading edge stall will occur first, which produces a nose down pitching moment.
+     D) wing root stall will occur first, which produces a rolling moment.
+
+
+195. “Regarding deep stall characteristics, identify whether the following
+     statements are correct or incorrect:I. The combination of a wing with
+     sweepback and a T tail make an aeroplane prone to deep stall.II. A stick pusher
+     system can be fitted to an aeroplane that exhibits abnormal stall
+     characteristics.”
+     A) I is correct, II is correct.
+     B) I is incorrect, II is incorrect.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+
+196. The pitch up tendency of an aeroplane with swept back wings during a
+     stall is caused by the:
+     A) forward movement of the centre of pressure.
+     B) forward movement of the centre of gravity.
+     C) aft movement of the centre of pressure.
+     D) aft movement of the centre of gravity.
+
+
+197. The pitch up effect of an aeroplane with swept back wing in a stall is due
+     to the:
+     A) wing tip stalling first.
+     B) wing root stalling first.
+     C) forward movement of the centre of gravity.
+     D) aft movement of the centre of gravity.
+
+
+198. During a co ordinated climbing turn to the right the:
+     A) angle of attack of the left wing is larger than the angle of attack of the right wing.
+     B) stall angle of attack of the left wing will be larger than the corresponding angle for the right
+     wing.
+     C) angle of attack of both wings is the same.
+     D) angle of attack of the left wing is smaller than the angle of attack of the right wing.
+
+
+199. One disadvantage of wing sweepback is:
+     A) the tendency of the wingtip section to stall prior to the wing root section.
+     B) a severe pitch down moment when the centre of pressure shifts forward.
+     C) the tendency of the wing root section to stall prior to the wingtip section.
+     D) that the critical Mach number is significantly lower.
+
+
+200. “Regarding deep stall characteristics, identify whether the following
+     statements are correct or incorrect:I. A wing with forward sweep and a low
+     horizontal tail makes an aeroplane prone to deep stall.II. A stick shaker system
+     is fitted to an aeroplane to resolve deep stall problems.”
+     A) I is incorrect, II is incorrect.
+     B) I is correct, II is correct.
+     C) I is correct, II is incorrect.
+     D) I is incorrect, II is correct.
+
+

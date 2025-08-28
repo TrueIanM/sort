@@ -1,0 +1,2129 @@
+1  The units of wing loading I W / S and II dynamic pressure q are:
+A) I N / m?, II N / m?.
+B) I N / m, II kg.
+C) I kg / m, II N / m?.
+D) I N / m?, II kg / m?.
+
+
+2  Which formula or equation describes the relationship between force F ,
+acceleration a and mass m ?
+A) F = m a
+B) F = m / a
+C) m = F a
+D) a = F m
+
+
+3  Static pressure acts:
+A) in all directions.
+B) only in the direction of the total pressure.
+C) only perpendicular to the direction of the flow.
+D) only in the direction of the flow.
+
+
+4  If in a two dimensional incompressible and subsonic flow, the streamlines
+converge the static pressure in the flow will:
+A) decrease.
+B) not change.
+C) increase initially, then decrease.
+D) increase.
+
+
+5  “Bernoulli’s equation can be written as: pt = total pressure, ps = static
+pressure and q = dynamic pressure ”
+A) pt = ps + q
+B) pt = q ps
+C) pt = ps q
+D) pt = ps / q
+
+
+6  The SI unit of measurement for density is:
+A) kg/m?.
+B) kg/cm?.
+C) psi.
+D) bar.
+
+
+7  “Total pressure is: rho = density ”
+A) static pressure plus dynamic pressure.
+B) static pressure minus dynamic pressure.
+C) measured at a small hole in a surface, parallel to the local stream.
+D) ? rho V?.
+
+
+8  The subsonic static pressure:
+A) decreases in a flow in a tube when the diameter decreases.
+B) is the pressure in a point at which the velocity has become zero.
+C) is the total pressure plus the dynamic pressure.
+D) increases in a flow in a tube when the diameter decreases.
+
+
+9  “Assuming subsonic incompressible flow, how will air density change as air
+flows through a tube of increasing cross sectional area? The air density:”
+A) does not vary.
+B) increases with increasing cross sectional area.
+C) decreases with increasing cross sectional area.
+D) depends upon the shape of the tube alone and not its cross sectional area.
+
+
+10  “Bernoulli’s equation can be written as: pt = total pressure, ps = static
+pressure, q = dynamic pressure ”
+A) pt q = ps.
+B) pt + ps = q.
+C) pt = q ps.
+D) pt = ps q.
+
+
+11  For a subsonic flow the continuity equation states that if the cross
+sectional area of a tube decreases, the speed of the flow:
+A) increases.
+B) decreases.
+C) does not change.
+D) first decreases then increases.
+
+
+12  Which of these statements about weight or mass is correct?
+A) The weight of an object depends on the acceleration due to gravity.
+B) The mass of an object depends on the acceleration due to gravity.
+C) Mass = weight volume.
+D) In the SI system the unit of measurement for weight is the kilogram.
+
+
+13  Which of these statements about Bernoulli’s equation is correct?
+A) Total pressure is equal to static pressure when the flow velocity is zero.
+B) Dynamic pressure is maximum at the stagnation point.
+C) Dynamic pressure increases as static pressure increases.
+D) Dynamic pressure decreases as static pressure decreases.
+
+
+14  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is lower than in the
+undisturbed airflow.2. The speed of the airflow in the throat is the same as in
+the undisturbed airflow.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is incorrect, 2 is incorrect.
+C) 1 is correct, 2 is correct.
+D) 1 is incorrect, 2 is correct.
+
+
+15  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is lower than in the
+undisturbed airflow.2. The speed of the airflow in the throat is higher than in
+the undisturbed airflow.”
+A) 1 is correct, 2 is correct.
+B) 1 is correct, 2 is incorrect.
+C) 1 is incorrect, 2 is correct.
+D) 1 is incorrect, 2 is incorrect.
+
+
+16  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is the same as in the
+undisturbed airflow.2. The speed of the airflow in the throat is lower than in the
+undisturbed airflow.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+17  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct? 1. The static pressure in the throat is the same as in the
+undisturbed airflow. 2. The speed of the airflow in the throat is higher than in
+the undisturbed airflow.”
+A) 1 is incorrect, 2 is correct.
+B) 1 is incorrect, 2 is incorrect.
+C) 1 is correct, 2 is correct.
+D) 1 is correct, 2 is incorrect.
+
+
+18  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is higher than in the
+undisturbed airflow.2. The speed of the airflow in the throat is lower than in the
+undisturbed airflow.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is incorrect.
+C) 1 is correct, 2 is correct.
+D) 1 is incorrect, 2 is correct.
+
+
+19  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is higher than in the
+undisturbed airflow.2. The speed of the airflow in the throat is the same as in
+the undisturbed airflow.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is incorrect.
+C) 1 is incorrect, 2 is correct.
+D) 1 is correct, 2 is correct.
+
+
+20  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is higher than in the
+undisturbed airflow.2. The speed of the airflow in the throat is higher than in
+the undisturbed airflow.”
+A) 1 is incorrect, 2 is correct.
+B) 1 is correct, 2 is incorrect.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+21  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the undisturbed airflow is the
+same as in the throat.2. The speed in the undisturbed airflow is higher than in
+the throat.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+22  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the undisturbed airflow is higher
+than in the throat.2. The speed in the undisturbed airflow is the same as in the
+throat.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is correct, 2 is correct.
+D) 1 is incorrect, 2 is incorrect.
+
+
+23  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the undisturbed airflow is higher
+than in the throat.2. The speed in the undisturbed airflow is higher than in the
+throat.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+24  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?1. The static pressure in the throat is lower than in the
+undisturbed airflow.2. The speed of the airflow in the throat is lower than in the
+undisturbed airflow.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+25  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure decreases as the streamlines converge.2. The
+velocity increases as the streamlines converge.”
+A) 1 is correct, 2 is correct.
+B) 1 is incorrect, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is correct, 2 is incorrect.
+
+
+26  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure increases as the streamlines converge.2. The
+velocity decreases as the streamlines converge.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+27  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure decreases as the streamlines converge.2. The
+velocity decreases as the streamlines converge.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+28  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure increases as the streamlines diverge.2. The
+velocity increases as the streamlines diverge.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+29  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure does not change as the streamlines diverge.2.
+The velocity increases as the streamlines diverge.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+30  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure decreases as the streamlines diverge.2. The
+velocity increases as the streamlines diverge.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+31  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure increases as the streamlines diverge.2. The
+velocity does not change as the streamlines diverge.”
+A) 1 is correct, 2 is incorrect.
+B) 1 is correct, 2 is correct.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+32  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure does not change as the streamlines diverge.2.
+The velocity does not change as the streamlines diverge.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is correct, 2 is incorrect.
+C) 1 is incorrect, 2 is correct.
+D) 1 is correct, 2 is correct.
+
+
+33  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is the
+same as in the throat.II. The total pressure in the undisturbed airflow is lower
+than in the throat.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+34  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is the
+same as in the throat.II. The total pressure in the undisturbed airflow is higher
+than in the throat.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is correct.
+C) I is correct, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+35  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is
+higher than in the throat.II. The total pressure in the undisturbed airflow is
+lower than in the throat.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+36  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is
+higher than in the throat.II. The total pressure in the undisturbed airflow is the
+same as in the throat.”
+A) I is incorrect, II is correct.
+B) I is correct, II is correct.
+C) I is correct, II is incorrect.
+D) I is incorrect, II is incorrect.
+
+
+37  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is lower than in the
+undisturbed airflow.II. The total pressure in the throat is lower than in the
+undisturbed airflow.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+38  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is lower than in the
+undisturbed airflow.II. The total pressure in the throat is the same as in the
+undisturbed airflow.”
+A) I is incorrect, II is correct.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is correct.
+
+
+39  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is lower than in the
+undisturbed airflow.II. The total pressure in the throat is higher than in the
+undisturbed airflow.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is incorrect.
+D) I is correct, II is correct.
+
+
+40  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is the same as in
+the undisturbed airflow.II. The total pressure in the throat is lower than in the
+undisturbed airflow.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is correct.
+
+
+41  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is the same as in
+the undisturbed airflow.II. The total pressure in the throat is higher than in the
+undisturbed airflow.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+42  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is higher than in the
+undisturbed airflow.II. The total pressure in the throat is lower than in the
+undisturbed airflow.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+43  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is higher than in the
+undisturbed airflow.II. The total pressure in the throat is the same as in the
+undisturbed airflow.”
+A) I is correct, II is correct.
+B) I is incorrect, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is incorrect.
+
+
+44  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the throat is higher than in the
+undisturbed airflow.II. The total pressure in the throat is higher than in the
+undisturbed airflow.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+45  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure decreases as the streamlines diverge.2. The
+velocity does not change as the streamlines diverge.”
+A) 1 is incorrect, 2 is incorrect.
+B) 1 is incorrect, 2 is correct.
+C) 1 is correct, 2 is incorrect.
+D) 1 is correct, 2 is correct.
+
+
+46  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure increases as the streamlines diverge.2. The
+velocity decreases as the streamlines diverge.”
+A) 1 is correct, 2 is correct.
+B) 1 is correct, 2 is incorrect.
+C) 1 is incorrect, 2 is incorrect.
+D) 1 is incorrect, 2 is correct.
+
+
+47  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure does not change as the streamlines diverge.2.
+The velocity decreases as the streamlines diverge.”
+A) 1 is incorrect, 2 is correct.
+B) 1 is incorrect, 2 is incorrect.
+C) 1 is correct, 2 is correct.
+D) 1 is correct, 2 is incorrect.
+
+
+48  “Which of these statements about a steady subsonic flow are correct or
+incorrect?1. The static pressure decreases as the streamlines diverge.2. The
+velocity decreases as the streamlines diverge.”
+A) 1 is incorrect, 2 is correct.
+B) 1 is incorrect, 2 is incorrect.
+C) 1 is correct, 2 is correct.
+D) 1 is correct, 2 is incorrect.
+
+
+49  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is the
+same as in the throat.II. The total pressure in the undisturbed airflow and in the
+throat is the same.”
+A) I is incorrect, II is correct.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is incorrect.
+
+
+50  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is
+lower than in the throat.II. The total pressure in the undisturbed airflow is
+lower than in the throat.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+51  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is
+lower than in the throat.II. The total pressure in the undisturbed airflow and in
+the throat is the same.”
+A) I is correct, II is correct.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+52  “Considering subsonic incompressible airflow through a Venturi, which
+statement is correct?I. The dynamic pressure in the undisturbed airflow is
+lower than in the throat.II. The total pressure in the undisturbed airflow is
+higher than in the throat.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+53  The SI units of air density and force are respectively…
+A) kg/m? and N.
+B) kg/m? and kg.
+C) N/kg and kg.
+D) N/m? and N.
+
+
+54  What is the SI unit of measurement for power?
+A) W
+B) N
+C) Pa
+D) J
+
+
+55  The following unit of measurement: kgm/s? is expressed in the SI system
+as…
+A) newton.
+B) joule.
+C) pascal.
+D) watt.
+
+
+56  The pascal is the SI derived unit of pressure. It is equivalent to…
+A) N/m?.
+B) bar/dm?.
+C) kg/m?.
+D) lb/gal.
+
+
+57  Which of these statements is correct with regard to Bernoulli’s equation?
+A) Dynamic pressure is zero when the flow velocity is zero.
+B) Dynamic pressure decreases as static pressure decreases.
+C) Dynamic pressure increases as static pressure increases.
+D) Total pressure is zero when the flow velocity is zero.
+
+
+58  Considering subsonic incompressible airflow through a Venturi, in the
+undisturbed airflow the static pressure is…
+A) higher and the speed is lower than in the throat.
+B) lower and the speed is higher than in the throat.
+C) lower and the speed is lower than in the throat.
+D) higher and the speed is higher than in the throat.
+
+
+59  For a subsonic flow, the continuity equation states that if the cross
+sectional area of a stream tube increases, the speed of the flow…
+A) decreases.
+B) first increases then decreases.
+C) does not change.
+D) increases.
+
+
+60  The difference between IAS and TAS will…
+A) decrease as altitude decreases.
+B) increase as air density increases.
+C) decrease as speed increases.
+D) increase as temperature decreases.
+
+
+61  “Which formula expresses the relationship between pressure, density, and
+absolute temperature of a given mass of air?The following mathematical
+symbols are used:p: pressurerho: densityT: absolute temperaturex: multiplied
+by/: divided by”
+A) p / rho x T = constant
+B) p x T / rho = constant
+C) rho / T x p = constant
+D) p x rho / T = constant
+
+
+62  Considering subsonic incompressible airflow through a Venturi, in the
+undisturbed airflow, the dynamic pressure…
+A) is lower and the static pressure is higher than in the throat.
+B) and static pressure are both higher than in the throat.
+C) and static pressure are both lower than in the throat.
+D) is higher and the static pressure is lower than in the throat.
+
+
+63  For a steady subsonic airflow, which statement is correct?
+A) The static pressure decreases as the streamlines converge.
+B) The static pressure increases as the streamlines converge.
+C) The velocity does not change as the streamlines converge.
+D) The velocity decreases as the streamlines converge.
+
+
+64  Consider a steady, low subsonic flow through a stream tube. An increase
+in the temperature of the airflow will…
+A) not affect the mass flow.
+B) increase the mass flow.
+C) increase the mass flow when the tube is divergent in the direction of the flow.
+D) decrease the mass flow.
+
+
+65  In relation to subsonic incompressible airflow through a Venturi, which of
+the following statements is correct?
+A) The speed in the undisturbed airflow is lower than in the throat.
+B) The speed of the airflow in the throat is lower than in the undisturbed airflow.
+C) The static pressure in the throat is the same as in the undisturbed airflow.
+D) The static pressure in the undisturbed airflow is lower than in the throat.
+
+
+66  “In relation to subsonic incompressible airflow through a Venturi, which of
+the following statements is correct?The static pressure…”
+A) in the throat is lower than in the undisturbed airflow.
+B) after the passing through the throat falls.
+C) in the throat is equal to that of the undisturbed airflow.
+D) in the throat is higher than in the undisturbed airflow.
+
+
+67  The angle of attack of a two dimensional wing section is the angle
+between:
+A) the chord line of the aerofoil and the free stream direction.
+B) the chord line of the aerofoil and the fuselage centreline.
+C) the fuselage centreline and the free stream direction.
+D) the chord line and the camber line of the aerofoil.
+
+
+68  The angle between the direction of the undisturbed airflow relative wind
+and the chord line of an aerofoil is the:
+A) angle of attack.
+B) climb path angle.
+C) same as the angle between chord line and fuselage axis.
+D) glide path angle.
+
+
+69  Drag is in the direction of and lift is perpendicular to the:
+A) relative wind/airflow.
+B) horizon.
+C) longitudinal axis.
+D) chord line.
+
+
+70  The lift and drag forces, acting on an aerofoil:
+A) depend on the pressure distribution around the aerofoil.
+B) are normal to each other at just one angle of attack.
+C) vary linearly with the angle of attack.
+D) are proportional to each other, independent of angle of attack.
+
+
+71  “The lift force, acting on an aerofoil: no flow separation ”
+A) is mainly caused by reduced pressure on the upper surface.
+B) increases, proportional to the angle of attack until 40 degrees.
+C) is mainly caused by overpressure at the underside of the aerofoil.
+D) is maximum at an angle of attack of 2 degrees.
+
+
+72  Lift is the:
+A) component of the total aerodynamic force, perpendicular to the undisturbed airflow.
+B) vertical component of the total aerodynamic force, perpendicular to the undisturbed
+airflow.
+C) component of the total aerodynamic force, perpendicular to the local airflow.
+D) component of the total aerodynamic force, perpendicular to the mean aerodynamic chord.
+
+
+73  The angle of attack of an aerofoil section is defined as the angle between
+the:
+A) undisturbed airflow and the chord line.
+B) undisturbed airflow and the mean camber line.
+C) local airflow and the chord line.
+D) local airflow and the mean camber line.
+
+
+74  A flat plate, when positioned in the airflow at a small angle of attack, will
+produce:
+A) both lift and drag.
+B) neither lift nor drag.
+C) lift but no drag.
+D) drag but no lift.
+
+
+75  The forces of lift and drag on an aerofoil are, respectively, normal and
+parallel to the…
+A) relative airflow.
+B) chord line.
+C) longitudinal axis.
+D) horizontal.
+
+
+76  When the lift coefficient of a symmetrical aerofoil section is zero, the
+pitching moment is…
+A) zero.
+B) negative.
+C) maximum.
+D) positive.
+
+
+77  When the lift coefficient of a positively cambered aerofoil section is zero,
+the pitching moment is…
+A) negative.
+B) zero.
+C) maximum.
+D) positive.
+
+
+78  When the lift coefficient of a negatively cambered aerofoil section is zero,
+the pitching moment is…
+A) positive.
+B) negative.
+C) zero.
+D) maximum.
+
+
+79  The angle of attack of an aerofoil section is the angle between the…
+A) chord line and the relative undisturbed airflow.
+B) camber line and the horizontal.
+C) chord line and the bottom surface of the aerofoil.
+D) camber line and the downwash.
+
+
+80  The term Angle of Attack in a two dimensional flow is defined as the
+angle…
+A) between the chord line and the relative airflow.
+B) between the aeroplane flight path and the horizon.
+C) formed by the longitudinal axis of the aeroplane and the chord line of the wing.
+D) for maximum lift/drag ratio.
+
+
+81  The relative thickness of an aerofoil is expressed in:
+A) chord.
+B) camber.
+C) meters.
+D) degrees cross section tail angle.
+
+
+82  An aerofoil is cambered when:
+A) the line, which connects the centres of all inscribed circles, is curved.
+B) the upper surface of the aerofoil is curved.
+C) the maximum thickness is large compared with the length of the chord.
+D) the chord line is curved.
+
+
+83  A line connecting the leading and trailing edge midway between the upper
+and lower surface of an aerofoil, is the definition of the…
+A) camber line.
+B) upper camber line.
+C) chord line.
+D) mean aerodynamic chord line.
+
+
+84  The angle between the aeroplane longitudinal axis and the wing root chord
+line is the:
+A) angle of incidence.
+B) glide angle.
+C) angle of attack.
+D) flight path angle.
+
+
+85  The aspect ratio of a wing is the ratio between the:
+A) wing span and the mean geometric chord.
+B) tip chord and the wing span.
+C) wing span and the root chord.
+D) chord and root chord.
+
+
+86  Wing sweep angle is the angle between:
+A) the quarter chord line of the wing and the lateral axis.
+B) the leading edge of the wing and the lateral axis.
+C) the quarter chord line of the wing and the normal axis.
+D) the wing plane and the horizontal with the aeroplane in an unbanked, level condition.
+
+
+87  The Mean Aerodynamic Chord MAC for a given wing of any planform is…
+A) the chord of an equivalent untwisted, rectangular wing with the same pitching moment
+and lift characteristics as the actual wing.
+B) the average chord of the aeroplane’s wing, which is used to determine the pitching
+moment and lift characteristic of the whole wing.
+C) determined by dividing the actual aeroplane’s wing area by the wing span.
+D) the chord of a equivalent rectangular wing with the same leading and trailing edge
+positions as the actual wing half way between the wing root and wing tip.
+
+
+88  Aspect ratio of a tapered wing, is the ratio of…
+A) wing span squared over gross wing area.
+B) net wing area over wing span.
+C) average wing chord over wingspan.
+D) wing tip chord over wing root chord.
+
+
+89  An aeroplane’s angle of incidence is defined as the angle between the…
+A) longitudinal axis and the wing root chord line.
+B) fin chord line and the horizontal plane.
+C) lateral axis and the wing tip chord line.
+D) horizontal stabiliser chord line and the normal axis.
+
+
+90  The mean geometric chord of a wing is the…
+A) wing area divided by the wing span.
+B) wing area divided by the mean aerodynamic chord.
+C) wingspan divided by the gross wing area.
+D) wingspan squared divided by the wing area.
+
+
+91  The taper ratio of a wing is the ratio between the…
+A) tip chord and root chord.
+B) mean geometric chord and average chord.
+C) average chord and mean geometric chord.
+D) root chord and tip chord.
+
+
+92  “For this question use annex ECQB FCL 081 00002.Given the wing
+planform represented in the diagram and the following dimensions:Span 12.5
+m Root chord 1.5 m Tip chord 1.0 mThe correct values of wing area and taper
+ratio or aspect ratio are:”
+A) Wing area: 15.625 m2 Taper ratio: 0.666
+B) Wing area: 18.75 m2 Aspect ratio: 10
+C) Wing area: 15.625 m2 Aspect ratio: 12.5
+D) Wing area: 18.75 m2 Taper ratio: 1.5
+
+
+93  Upon extension of a wing spoiler, if the angle of attack remains constant:
+A) CD increases and CL decreases.
+B) CL decreases but CD remains unaffected.
+C) both CL and CD increase.
+D) CD increases but CL remains unaffected.
+
+
+94  When a wing spoiler is extended at constant angle of attack:
+A) drag increases but lift decreases.
+B) drag increases but lift remains constant.
+C) both drag and lift increase.
+D) both drag and lift decrease.
+
+
+95  Wing spoilers are deflected symmetrically in flight in order to:
+A) decelerate the aeroplane and/or increase its rate of descent.
+B) assist the ailerons in obtaining a higher roll rate.
+C) prevent aeroplane yaw.
+D) improve glide performance increase lift /drag ratio .
+
+
+96  Spoilers mounted on the wing upper surface can be used to:
+A) assist the ailerons.
+B) increase lift and drag.
+C) prevent aeroplane yaw following engine failure.
+D) assist the elevators.
+
+
+97  Which statement is correct?
+A) Spoiler extension increases the stall speed, the minimum rate of descent and the
+minimum angle of descent.
+B) Flap extension reduces the maximum lift/drag ratio thus reducing the minimum rate of
+descent.
+C) Flap extension reduces the stall speed, which increases the maximum glide distance.
+D) Flap extension has no effect on the minimum rate of descent as this is only affected by
+TAS.
+
+
+98  “When “”spoilers”” are used as speed brakes:”
+A) at the same angle of attack, CD is increased and CL is decreased.
+B) for the same CL, the angle of attack must be reduced.
+C) the CLMAX is not affected.
+D) at the same angle of attack, CL remains unaffected.
+
+
+99  What would happen to an aircraft’s rate of descent and the angle of
+descent when deploying the speed brakes in flight?
+A) Both the rate of descent and the descent angle will increase.
+B) The rate of descent will increase and the descent angle will decrease.
+C) Both the rate of descent and the descent angle will decrease.
+D) The rate of descent will decrease and the descent angle will increase.
+
+
+100  The transition point is the point where:
+A) the boundary layer changes from laminar to turbulent.
+B) changes in lift due to variations in angle of attack are constant.
+C) the velocity of the relative airflow is reduced to zero.
+D) the aeroplane becomes longitudinally unstable when the cg is moved beyond it in an aft
+direction.
+
+
+101  One important advantage a turbulent boundary layer has over a laminar
+layer is that the turbulent boundary layer:
+A) has less tendency to separate from the surface.
+B) is thinner.
+C) has less energy.
+D) has a lower skin friction drag.
+
+
+102  The effects of very heavy tropical rain on the aerodynamic characteristics
+of an aeroplane are:
+A) decrease of CLMAX and increase of drag coefficient.
+B) decrease of CLMAX and decrease of drag coefficient.
+C) increase of CLMAX and decrease of drag coefficient.
+D) increase of CLMAX and increase of drag coefficient.
+
+
+103  While flying under icing conditions, the largest ice build up will occur,
+principally, on:
+A) the frontal areas of the aeroplane.
+B) the upper and lower surfaces on the rear of the wing.
+C) the upper and lower rudder surfaces.
+D) the pitot and static probes only.
+
+
+104  In which phase of the take off is the aerodynamic effect of ice located on
+the wing leading edge most critical?
+A) The rotation.
+B) All phases of the take off are equally critical.
+C) During climb with all engines operating.
+D) The take off run.
+
+
+105  What will happen to the stall speed, stalling Angle Of Attack AOA and
+controllability of an aircraft in flight due to icing?
+A) Stall speed will increase but stalling AOA and controllability will both decrease.
+B) Stall speed, stalling AOA and controllability will all decrease.
+C) Stall speed, stalling AOA and controllability will all increase.
+D) Stall speed will decrease but stalling AOA and controllability will both increase.
+
+
+106  When flying in icing conditions, ice build up on an aerofoil will usually
+occur:
+A) In the area of the stagnation point.
+B) Close to the trailing edge.
+C) Close to the centre of pressure.
+D) On upper surface from leading to trailing edge.
+
+
+107  On which type of drag does airframe ageing have the greatest influence?
+A) Skin friction drag
+B) Induced drag
+C) Wave drag
+D) Form drag
+
+
+108  “When speed is increased in straight and level flight on a positively
+cambered aerofoil, what happens to the: 1. centre of pressure and 2. the
+magnitude of the total lift force?”
+A) 1 moves aft and 2 remains constant.
+B) 1 moves forward and 2 decreases.
+C) 1 moves forward and 2 remains constant.
+D) 1 moves aft and 2 increases.
+
+
+109  An aerofoil with positive camber at a positive angle of attack will have the
+highest flow velocity:
+A) on the upper side.
+B) In front of the stagnation point.
+C) on the lower side.
+D) at the trailing edge.
+
+
+110  “Assuming no flow separation, when speed is decreased in straight and
+level flight on a positively cambered aerofoil, what happens to the: 1. centre of
+pressure and 2. the magnitude of the total lift force?”
+A) 1 moves forward and 2 remains constant.
+B) 1 moves aft and 2 remains constant.
+C) 1 moves aft and 2 increases.
+D) 1 moves forward and 2 decreases.
+
+
+111  “ For this question use annex 081 005 issue date July 2004 .How are the
+speeds at point 1 and point 2 related in the figure to the relative wind/airflow
+V?”
+A) V1 = 0 and V2 gt; V.
+B) V1 lt; V2 and V2 lt; V.
+C) V1 = 0 and V2 = V.
+D) V1 gt; V2 and V2 lt; V.
+
+
+112  Assuming incompressible flow, when considering streamlines in the
+vicinity of an aerofoil, which of the following answers is correct?
+A) Converging streamlines indicate that the speed of the flow is increasing and that the static
+pressure is decreasing.
+B) Converging streamlines indicate that the speed of the flow is decreasing and that the
+static pressure is increasing.
+C) Diverging streamlines indicate that the speed of the flow is increasing and that the static
+pressure is increasing.
+D) Diverging streamlines indicate that the speed of the flow is decreasing and that the static
+pressure is decreasing.
+
+
+113  Select the correct statement in regard to a steady subsonic airflow.
+A) Velocity increases as streamlines converge.
+B) Static pressure increases as streamlines converge.
+C) Static pressure does not change as streamlines converge.
+D) Velocity does not change as streamlines converge.
+
+
+114  Select the correct statement in regards to a steady subsonic airflow.
+A) Static pressure decreases as streamlines converge.
+B) Velocity does not change as streamlines converge.
+C) Velocity does not change as streamlines diverge.
+D) Static pressure increases as streamlines converge.
+
+
+115  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack increases are correct or incorrect?I.
+The stagnation point moves down.II. The point of lowest static pressure moves
+forward.”
+A) I is correct, II is correct.
+B) I is incorrect, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is incorrect.
+
+
+116  The stagnation point is the point:
+A) where the velocity of the relative airflow is reduced to zero.
+B) relative to which the sum of all moments is independent of angle of attack.
+C) of the intersection of the thrust vector and the chord line.
+D) of the intersection of the total aerodynamic force and the chord line.
+
+
+117  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack increases are correct or incorrect?I.
+The stagnation point moves up. II. The point of lowest static pressure moves
+aft.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is correct.
+D) I is correct, II is incorrect.
+
+
+118  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack increases are correct or incorrect? I.
+The stagnation point moves up. II. The point of lowest static pressure moves
+forward.”
+A) I is incorrect, II is correct.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+119  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack increases are correct or incorrect? I.
+The stagnation point moves down. II. The point of lowest static pressure
+moves aft.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+120  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack decreases are correct or incorrect? I.
+The stagnation point moves down. II. The point of lowest static pressure
+moves forward.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+121  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack decreases are correct or incorrect? I.
+The stagnation point moves up. II. The point of lowest static pressure moves
+aft.”
+A) I is correct, II is correct.
+B) I is incorrect, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is incorrect.
+
+
+122  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack decreases are correct or incorrect? I.
+The stagnation point moves down. II. The point of lowest static pressure
+moves aft.”
+A) I is incorrect, II is correct.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+123  “Assuming no flow separation, which of these statements about the flow
+around an aerofoil as the angle of attack decreases are correct or incorrect? I.
+The stagnation point moves up. II. The point of lowest static pressure moves
+forward.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+124  Considering the airflow around a positively cambered aerofoil that is
+producing lift, the point of minimum static pressure is found…
+A) where the streamlines are closest together.
+B) slightly below the point at which the chord line originates from the leading edge.
+C) at the point where the chord line originates from the leading edge.
+D) at the point of maximum camber on the upper surface.
+
+
+125  The aerodynamic centre of the wing is the point, where:
+A) the pitching moment coefficient does not vary with angle of attack.
+B) aerodynamic forces are constant.
+C) changes of lift due to variations in angle of attack are constant.
+D) the aeroplane’s lateral axis intersects with the centre of gravity.
+
+
+126  The point, where the aerodynamic lift acts on a wing is:
+A) the centre of pressure.
+B) the point of maximum thickness of the wing.
+C) the CG location.
+D) the suction point of the wing.
+
+
+127  The location of the centre of pressure of a positively cambered aerofoil
+section at increasing angle of attack will:
+A) shift forward until approaching the critical angle of attack.
+B) not shift.
+C) shift in spanwise direction.
+D) shift aft until approaching the critical angle of attack.
+
+
+128  An aeroplane in straight and level flight is subjected to a strong vertical
+gust. The point on the wing, where the instantaneous variation in wing lift
+effectively acts is known as the:
+A) aerodynamic centre of the wing.
+B) centre of gravity.
+C) neutral point.
+D) centre of thrust.
+
+
+129  Assuming no flow separation and no compressibility effects the location
+of the aerodynamic centre of an aerofoil section:
+A) is independent of angle of attack.
+B) moves backward when the angle of attack increases.
+C) moves forward when the angle of attack increases.
+D) is at approximately 50 chord irrespective of angle of attack.
+
+
+130  Assuming no flow separation and no compressibility effects the location
+of the centre of pressure of a symmetrical aerofoil section:
+A) is at approximately 25 chord irrespective of angle of attack.
+B) moves forward when the angle of attack decreases.
+C) moves backward when the angle of attack decreases.
+D) is at approximately 50 chord irrespective of angle of attack.
+
+
+131  Assuming no flow separation and no compressibility effects the location
+of the centre of pressure of a positively cambered aerofoil section:
+A) moves backward when the angle of attack decreases.
+B) is independent of angle of attack.
+C) is at approximately 25 chord irrespective of angle of attack.
+D) moves forward when the angle of attack decreases.
+
+
+132  Assuming no flow separation and no compressibility effects, the location
+of the Centre of Pressure of a positively cambered aerofoil section…
+A) moves forward when the Angle Of Attack increases.
+B) moves backward when the Angle Of Attack increases.
+C) is at approximately 25 chord irrespective of Angle Of Attack.
+D) moves backwards and then forwards when the Angle Of Attack increases.
+
+
+133  The aerodynamic centre of a wing is the point relative to which…
+A) assuming no flow separation, the pitching moment coefficient does not change with
+varying Angle Of Attack.
+B) the boundary layer changes from laminar to turbulent.
+C) the velocity of the relative airflow is reduced to zero.
+D) the aeroplane becomes longitudinally unstable when the CG is moved beyond it in a
+forward direction.
+
+
+134  Lift is generated when:
+A) the flow direction of a certain mass of air is changed.
+B) a symmetrical aerofoil is placed in a high velocity air stream at zero angle of attack.
+C) a certain mass of air is retarded.
+D) a certain mass of air is accelerated in its flow direction.
+
+
+135  Regarding downwash, which of the following answers is correct?
+A) The greater the downwash, the greater the lift being generated by the aerofoil.
+B) Downwash is caused by the lower surface of the aerofoil deflecting the airflow
+downwards, producing lift upwards.
+C) The greater the downwash, the less lift is being produced by the aerofoil due to energy
+loss.
+D) Downwash is caused by the converging airflow above the aerofoil.
+
+
+136  Airflow separation is characterised by:
+A) Airflow reversal on the surface of the body.
+B) Increased velocity on the surface of the body.
+C) A reduction in form drag.
+D) The transition from laminar to turbulent boundary layer.
+
+
+137  Skin friction drag is caused by the…
+A) air’s viscosity producing shear forces within the boundary layer.
+B) difference in pressure acting on the aerofoil’s surface in the direction of flight.
+C) loss of momentum within an airflow caused by the aerofoil changing the flow direction.
+D) friction between the surface and the air molecules in direct contact with the surface.
+
+
+138  At a constant airspeed, a reduction in an aerofoil’s angle of attack results
+in the speed of the flow over the upper surface to…
+A) decrease and the lifting ability of the aerofoil to decrease.
+B) increase and the lifting ability of the aerofoil to increase.
+C) decrease and the lifting ability of the aerofoil to increase.
+D) increase and the lifting ability of the aerofoil to decrease.
+
+
+139  “The lift formula can be written as: rho = density ”
+A) L = CL
+B) L = CL
+C) L = CL
+D) L = CL
+2 rho V? S.
+? rho V? S.
+? rho V S.
+rho V? S.
+
+
+140  An aeroplane in straight and level flight at 300 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.21:
+A) the speed will have increased by 30 kt.
+B) the speed will have decreased by 60 kt.
+C) the speed will have decreased by 30 kt.
+D) the speed will have increased by 60 kt.
+
+
+141  A positively cambered aerofoil will generate:
+A) zero lift at a negative angle of attack.
+B) zero lift at zero angle of attack.
+C) zero lift at a positive angle of attack.
+D) lift at all angles of attack.
+
+
+142  “Regarding a positively cambered aerofoil section, which statement is
+correct? I. The angle of attack has a negative value when the lift coefficient
+equals zero. II. A nose down pitching moment exists when the lift coefficient
+equals zero.”
+A) I is correct and II is correct.
+B) I is incorrect and II is incorrect.
+C) I is incorrect and II is correct.
+D) I is correct and II is incorrect.
+
+
+143  The lift coefficient of a symmetrical aerofoil section at zero angle of attack
+is:
+A) zero.
+B) negative.
+C) positive, if the centre of pressure coincides with the centre of gravity.
+D) positive.
+
+
+144  Assuming standard atmospheric conditions, in order to generate the
+same amount of lift as altitude is increased, an aeroplane must be flown at:
+A) a higher TAS for any given angle of attack.
+B) a lower TAS for any given angle of attack.
+C) the same TAS regardless of angle of attack.
+D) a lower TAS and a lower angle of attack.
+
+
+145  Regarding the lift formula, if airspeed doubles, lift will:
+A) be 4 times greater.
+B) not change.
+C) also double.
+D) halve.
+
+
+146  If the airspeed is doubled, whilst maintaining the same control surface
+deflection the aerodynamic force on this control surface will:
+A) become four times greater.
+B) increase by the square root of the airspeed.
+C) become four times smaller.
+D) double.
+
+
+147  Assuming ISA conditions and no compressibility effects, if an aeroplane
+maintains straight and level flight at the same angle of attack at two different
+altitudes, the:
+A) TAS is lower at the lower altitude.
+B) IAS is higher at the lower altitude.
+C) TAS is higher at the lower altitude.
+D) IAS is lower at the lower altitude.
+
+
+148  A symmetric aerofoil will generate:
+A) zero lift at zero angle of attack.
+B) zero lift at a negative angle of attack.
+C) zero lift at a positive angle of attack.
+D) lift at all angles of attack.
+
+
+149  A negatively cambered aerofoil will generate:
+A) zero lift at a positive angle of attack.
+B) lift at all angles of attack.
+C) zero lift at a negative angle of attack.
+D) zero lift at zero angle of attack.
+
+
+150  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 10 kt. Assuming the angle of
+attack remains constant, the load factor will initially:”
+A) increase to 1.10.
+B) increase to 1.21.
+C) increase to 1.05.
+D) remain unchanged, since the angle of attack does not change.
+
+
+151  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 20 kt.Assuming the angle of
+attack remains constant, the load factor will initially:”
+A) increase to 1.21.
+B) increase to 1.10.
+C) remain unchanged, since the angle of attack does not change.
+D) increase to 1.20.
+
+
+152  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 40 kt. Assuming the angle of
+attack remains constant, the load factor will initially:”
+A) increase to 1.44.
+B) increase to 1.21.
+C) remain unchanged, since the angle of attack does not change.
+D) increase to 1.20.
+
+
+153  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 60 kt. Assuming the angle of
+attack remains constant, the load factor will initially:”
+A) increase to 1.69.
+B) increase to 1.3.
+C) remain unchanged, since the angle of attack does not change.
+D) increase to 1.6.
+
+
+154  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 80 kt. Assuming the angle of
+attack remains constant, the load factor will initially:”
+A) increase to 1.96.
+B) increase to 1.8.
+C) remain unchanged, since the angle of attack does not change.
+D) increase to 1.4.
+
+
+155  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 100 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) increase to 2.25.
+B) remain unchanged, since the angle of attack does not change.
+C) increase to 2.
+D) increase to 1.5.
+
+
+156  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 10 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.90.
+B) remain unchanged, since the angle of attack does not change.
+C) decrease to 0.99.
+D) decrease to 0.95.
+
+
+157  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 20 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.81.
+B) decrease to 0.90.
+C) remain unchanged, since the angle of attack does not change.
+D) decrease to 0.80.
+
+
+158  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 40 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.64.
+B) remain unchanged, since the angle of attack does not change.
+C) decrease to 0.60.
+D) decrease to 0.80.
+
+
+159  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 60 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.49.
+B) decrease to 0.60.
+C) remain unchanged, since the angle of attack does not change.
+D) decrease to 0.70.
+
+
+160  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 80 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.36.
+B) remain unchanged, since the angle of attack does not change.
+C) decrease to 0.50.
+D) decrease to 0.60.
+
+
+161  “An aeroplane flying at 200 kt in straight and level flight is subjected to a
+disturbance that suddenly decreases the speed by 100 kt. Assuming the angle
+of attack remains constant, the load factor will initially:”
+A) decrease to 0.25.
+B) decrease to 0.75.
+C) remain unchanged, since the angle of attack does not change.
+D) decrease to 0.50.
+
+
+162  An aeroplane in straight and level flight at 200 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.21:
+A) the speed will have increased by 20 kt.
+B) the speed will have decreased by 40 kt.
+C) the speed will have decreased by 20 kt.
+D) the speed will have increased by 40 kt.
+
+
+163  An aeroplane in straight and level flight at 100 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.21:
+A) the speed will have increased by 10 kt.
+B) the speed will have decreased by 10 kt.
+C) the speed will have decreased by 20 kt.
+D) the speed will have increased by 20 kt.
+
+
+164  An aeroplane in straight and level flight at 100 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.44:
+A) the speed will have increased by 20 kt.
+B) the speed will have decreased by 20 kt.
+C) the speed will have decreased by 10 kt.
+D) the speed will have increased by 10 kt.
+
+
+165  An aeroplane in straight and level flight at 200 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.44:
+A) the speed will have increased by 40 kt.
+B) the speed will have decreased by 40 kt.
+C) the speed will have decreased by 20 kt.
+D) the speed will have increased by 20 kt.
+
+
+166  An aeroplane in straight and level flight at 300 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.44:
+A) the speed will have increased by 60 kt.
+B) the speed will have decreased by 60 kt.
+C) the speed will have increased by 30 kt.
+D) the speed will have decreased by 30 kt.
+
+
+167  An aeroplane in straight and level flight at 300 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.69:
+A) the speed will have increased by 90 kt.
+B) the speed will have decreased by 90 kt.
+C) the speed will have decreased by 30 kt.
+D) the speed will have increased by 30 kt.
+
+
+168  An aeroplane in straight and level flight at 200 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.69:
+A) the speed will have increased by 60 kt.
+B) the speed will have decreased by 60 kt.
+C) the speed will have increased by 30 kt.
+D) the speed will have decreased by 30 kt.
+
+
+169  An aeroplane in straight and level flight at 100 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.69:
+A) the speed will have increased by 30 kt.
+B) the speed will have decreased by 30 kt.
+C) the speed will have decreased by 10 kt.
+D) the speed will have increased by 10 kt.
+
+
+170  An aeroplane in straight and level flight at 100 kt is subjected to a sudden
+disturbance in speed. Assuming the angle of attack remains constant initially
+and the load factor reaches a value of 1.96:
+A) the speed will have increased by 40 kt.
+B) the speed will have increased by 20 kt.
+C) the speed will have decreased by 40 kt.
+D) the speed will have decreased by 20 kt.
+
+
+171  An aeroplane flying at 100 kt in straight and level flight is subjected to a
+disturbance that suddenly increases the speed by 20 kt. Assuming the angle of
+attack remains constant, the load factor will initially…
+A) increase to 1.44.
+B) increase to 1.20.
+C) increase to 1.10.
+D) remain unchanged, since the Angle Of Attack does not change.
+
+
+172  Select the option that lists the variables required for the lift formula.
+A) Dynamic Pressure, Lift Coefficient and wing area.
+B) Total Pressure and wing area only.
+C) Angle Of Attack, Aspect Ratio and Dynamic Pressure.
+D) Square root of wing area, density and wing loading.
+
+
+173  If the lift generated by a given wing is 1000 kN, what will be the lift if the
+wing area is doubled?
+A) 2000 kN.
+B) 4000 kN.
+C) 8000 kN.
+D) 6000 kN.
+
+
+174  If the wing area is increased, lift will…
+A) increase in direct proportion to wing area.
+B) remain constant provided the coefficient of lift remains constant.
+C) increase with the square of the wing area.
+D) increase with the square root of the wing area.
+
+
+175  Select the correct statement with regard to positively cambered aerofoils.
+A) The angle of attack will have a negative value when the lift coefficient equals zero.
+B) The angle of attack will have a positive value when the lift coefficient equals zero.
+C) They will always have a negative lift coefficient at all angles of attack.
+D) They will always have a positive lift coefficient at all angles of attack.
+
+
+176  Regarding a positively cambered aerofoil section, which statement is
+correct?
+A) A nose down pitching moment exists when the Lift Coefficient equals zero.
+B) It will always produce a nose up pitching moment at every Angle Of Attack.
+C) It will always produce a nose down pitching moment at every Angle Of Attack.
+D) A nose up pitching moment exists when the Lift Coefficient equals zero.
+
+
+177  Select the correct statement in regard to a symmetrical aerofoil section.
+A) The Angle Of Attack is zero when the Lift Coefficient equals zero.
+B) A nose up pitching moment exists when the Lift Coefficient equals zero.
+C) A nose down pitching moment exists when the Lift Coefficient equals zero.
+D) The Angle Of Attack has a positive value when the lift coefficient equals zero.
+
+
+178  “Regarding a symmetrical aerofoil section, which statement is
+correct?When the Lift Coefficient equals zero…”
+A) no nose pitching moment exists.
+B) a nose up/down oscillating pitching moment exists.
+C) a nose down pitching moment exists.
+D) a nose up pitching moment exists.
+
+
+179  “Regarding a symmetrical aerofoil section, which statement is
+correct?The Lift Coefficient…”
+A) equals zero when the Angle Of Attack is zero.
+B) equals zero when the Angle Of Attack is positive.
+C) can never equal zero at any Angle Of Attack.
+D) equals zero when the Angle Of Attack is negative.
+
+
+180  The Lift Coefficient versus Angle Of Attack curve of a positive cambered
+aerofoil section intersects the vertical axis of the graph…
+A) above the origin.
+B) to the right of the origin.
+C) at the origin.
+D) below the origin.
+
+
+181  The Lift Coefficient versus Angle Of Attack curve of a symmetrical aerofoil
+section intersects the vertical axis of the graph…
+A) at the origin.
+B) above the origin.
+C) below the origin.
+D) to the right of the origin.
+
+
+182  The Lift Coefficient versus Angle Of Attack curve of a negatively
+cambered aerofoil section intersects the vertical axis of the graph…
+A) below the origin.
+B) to the left of the origin.
+C) at the origin.
+D) above the origin.
+
+
+183  The Lift Coefficient versus Angle Of Attack curve of a positively cambered
+aerofoil section intersects the horizontal axis of the graph…
+A) to the left of the origin.
+B) at no point.
+C) at the origin.
+D) to the right of the origin.
+
+
+184  The Lift Coefficient versus Angle Of Attack curve of a symmetrical aerofoil
+section intersects the horizontal axis of the graph…
+A) at the origin.
+B) at no point.
+C) to the left of the origin.
+D) to the right of the origin.
+
+
+185  The Lift Coefficient versus Angle Of Attack curve of a negatively
+cambered aerofoil section intersects the horizontal axis of the graph…
+A) to the right of the origin.
+B) at the origin.
+C) at no point.
+D) to the left of the origin.
+
+
+186  Which statement is correct regarding the Lift Coefficient and Angle Of
+Attack?
+A) For a symmetrical aerofoil section, if the Angle Of Attack is zero, Cl is zero.
+B) For an asymmetrical aerofoil section, if the Angle Of Attack is zero, Cl is zero.
+C) For an asymmetrical aerofoil section, if the Angle Of Attack is positive, Cl is zero.
+D) For a symmetrical aerofoil section, if the Angle Of Attack is zero, Cl is positive.
+
+
+187  “Regarding a symmetrical aerofoil section, which statement is
+correct?The Lift Coefficient is only…”
+A) positive when the AOA is positive.
+B) positive when the AOA is negative.
+C) zero when the AOA is negative.
+D) zero when the AOA is positive.
+
+
+188  “Regarding a symmetrical aerofoil section, which statement is
+correct?When the Angle Of Attack…”
+A) and pitching moment are zero, the CL is zero.
+B) is positive, the pitching moment is negative, the CL is zero.
+C) is negative, the pitching moment is positive, the CL is positive.
+D) and the pitching moment is positive, the CL is negative.
+
+
+189  “ For this question use annex 081 006 issue date July 2004 .The point in
+the annex corresponding to CL for minimum horizontal flight speed is:”
+A) point c.
+B) point d.
+C) point b.
+D) point a.
+
+
+190  “ For this question use annex 081 006 issue date July 2004 .The point in
+the annex showing zero lift is:”
+A) point a.
+B) point b.
+C) point c.
+D) point d.
+
+
+191  “The frontal area of a body, placed in a certain airstream is increased by a
+factor 3. If the shape does not alter, the form drag will increase by a factor of:”
+A) 3.
+B) 9.
+C) 1.5.
+D) 6.
+
+
+192  The aerodynamic drag of a body, placed in a certain airstream depends
+amongst others on:
+A) the airstream velocity.
+B) the weight of the body.
+C) the specific mass of the body.
+D) the CG location of the body.
+
+
+193  A body is placed in a certain airstream. If the airstream velocity increases
+by a factor of 4, the parasite drag will increase by a factor of:
+A) 16.
+B) 4.
+C) 12.
+D) 8.
+
+
+194  Comparing the lift coefficient and drag coefficient for conventional
+aeroplanes:
+A) CL is much greater than CD.
+B) CL is much lower than CD.
+C) CL is lower than CD.
+D) CL has approximately the same value as CD.
+
+
+195  Increasing dynamic pressure will have the following effect on the total
+drag of an aeroplane:
+A) at speeds above the minimum drag speed, total drag increases.
+B) total drag decreases across the whole speed range.
+C) at speeds below the minimum drag speed, total drag increases.
+D) total drag increases across the whole speed range.
+
+
+196  Increasing air density will have the following effect on the drag of a body
+in an airstream angle of attack and TAS are constant :
+A) the drag increases.
+B) the drag is only affected by the ground speed.
+C) this has no effect.
+D) the drag decreases.
+
+
+197  Minimum drag of an aeroplane in straight and level flight occurs at the:
+A) maximum CL CD ratio.
+B) minimum angle of attack.
+C) minimum CD value.
+D) minimum speed.
+
+
+198  Which of these variables are required to calculate drag from the drag
+formula?
+A) Dynamic pressure, drag coefficient and wing area.
+B) Frontal wing area, density and wing loading.
+C) Total pressure and wing area only.
+D) Angle of attack, aspect ratio and dynamic pressure.
+
+
+199  Considering the polar curve of a subsonic aerofoil, the maximum lift to
+drag ratio is determined by…
+A) drawing a tangent to the curve from the origin.
+B) the maximum value of the lift coefficient.
+C) the point where total lift and total drag are equal.
+D) the minimum value of the drag coefficient.
+
+
+200  A body is placed within an airstream. If the density of the airstream
+decreases to half its original value, the parasite drag will decrease by a factor
+of…
+A) 2.
+B) 1.4.
+C) 4.
+D) 8.
+
+
+201  “ For this question use annex 081 002 issue date April 2005 . Assuming all
+bodies have the same cross sectional area and are in motion, which body will
+have the highest form drag?”
+A) Body 2.
+B) Body 3.
+C) Body 1.
+D) Body 4.
+
+
+202  The polar curve of an aerofoil section is a graphic relationship between…
+A) Lift Coefficient Cl and Drag Coefficient Cd .
+B) Drag Coefficient Cd and Angle Of Attack.
+C) drag and airspeed.
+D) Angle Of Attack and Lift Coefficient Cl .
+
+
+203  “ For this question use annex 081 002 issue date April 2005 .Assuming all
+bodies have the same cross sectional area and are in motion, which body will
+have the lowest pressure drag?”
+A) Body 3.
+B) Body 4.
+C) Body 2.
+D) Body 1.
+
+
+204  “ For this question use annex 081 002 issue date April 2005 .Assuming all
+bodies have the same cross sectional area and are in motion, place these
+bodies in order of increasing pressure drag.The correct answer is:”
+A) 3, 4, 1, 2.
+B) 2, 1, 4, 3.
+C) 3, 1, 4, 2.
+D) 4, 3, 2, 1.
+
+
+205  “ For this question use annex 081 002 issue date April 2005 .Assuming all
+bodies have the same cross sectional area and are in motion, place these
+bodies in order of decreasing pressure drag.The correct answer is:”
+A) 2, 1, 4, 3.
+B) 2, 1, 3, 4.
+C) 3, 4, 1, 2.
+D) 1, 2, 4, 3.
+
+
+206  “The correct drag formula can be written as… rho = density ”
+A) D = CD x ? rho x V? x S.
+B) D = CD x 2 x rho x V? x S.
+C) D = CD x ? rho x V x S.
+D) D = CD / ? rho x V? x S .
+
+
+207  The fundamental difference between the aerodynamic characteristics of
+two and three dimensional flow is that, in a three dimensional flow about a
+wing:
+A) a spanwise component exists in addition to the chordwise speed component.
+B) an upward component is added to the chordwise speed component.
+C) a downward component is added to the chordwise speed component of the flow behind
+the wing.
+D) flow separation occurs at the stall.
+
+
+208  An aeroplane’s angle of attack can be defined as the angle between its:
+A) speed vector and longitudinal axis.
+B) longitudinal axis and the horizontal plane.
+C) lateral axis and the horizontal plane.
+D) speed vector and the horizontal plane.
+
+
+209  Assuming zero wing twist, the wing planform that gives the highest local
+lift coefficient at the wing root is:
+A) rectangular.
+B) tapered.
+C) elliptical.
+D) swept back.
+
+
+210  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack increases.II. The strength of wing tip
+vortices increases as the aspect ratio decreases.”
+A) I is correct, II is correct.
+B) I is incorrect, II is correct.
+C) I is correct, II is incorrect.
+D) I is incorrect, II is incorrect.
+
+
+211  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack increases.II. The strength of wing tip
+vortices increases as the aspect ratio increases.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+212  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack increases.II. The strength of wing tip
+vortices increases as the aspect ratio increases.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+213  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack increases.II. The strength of wing tip
+vortices increases as the aspect ratio decreases.”
+A) I is incorrect, II is correct.
+B) I is incorrect, II is incorrect.
+C) I is correct, II is incorrect.
+D) I is correct, II is correct.
+
+
+214  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices is not affected by angle of attack.II. The strength of wing tip vortices
+increases as the aspect ratio decreases.”
+A) I is incorrect, II is correct.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is correct.
+
+
+215  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack increases.II. The strength of wing tip
+vortices is not affected by aspect ratio.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+216  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices is not affected by angle of attack. II. The strength of wing tip vortices
+increases as the aspect ratio increases.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+217  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices is not affected by angle of attack. II. The strength of wing tip vortices
+is not affected by aspect ratio.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is correct.
+
+
+218  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack decreases. II. The strength of wing
+tip vortices increases as the aspect ratio decreases.”
+A) I is correct, II is correct.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+219  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack decreases. II. The strength of wing tip
+vortices increases as the aspect ratio decreases.”
+A) I is incorrect, II is correct.
+B) I is incorrect, II is incorrect.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+220  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack decreases. II. The strength of wing
+tip vortices increases as the aspect ratio increases.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+221  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack decreases. II. The strength of wing tip
+vortices increases as the aspect ratio increases.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is correct.
+D) I is correct, II is incorrect.
+
+
+222  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack increases. II. The strength of wing tip
+vortices is not affected by aspect ratio.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is correct.
+
+
+223  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack decreases. II. The strength of wing
+tip vortices is not affected by aspect ratio.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+224  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack decreases. II. The strength of wing tip
+vortices is not affected by aspect ratio decreases.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+225  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack increases. II. The strength of wing tip
+vortices decreases as the aspect ratio increases.”
+A) I is correct, II is correct.
+B) I is incorrect, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is incorrect.
+
+
+226  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack increases.II. The strength of wing tip
+vortices decreases as the aspect ratio increases.”
+A) I is incorrect, II is correct.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+227  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices is not affected by the angle of attack. II. The strength of wing tip
+vortices decreases as the aspect ratio increases.”
+A) I is incorrect, II is correct.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is incorrect.
+
+
+228  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack decreases. II. The strength of wing
+tip vortices decreases as the aspect ratio increases.”
+A) I is correct, II is correct.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is incorrect, II is incorrect.
+
+
+229  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack decreases. II. The strength of wing tip
+vortices decreases as the aspect ratio increases.”
+A) I is incorrect, II is correct.
+B) I is incorrect, II is incorrect.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+230  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack increases.II. The strength of wing tip
+vortices decreases as the aspect ratio decreases.”
+A) I is correct, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is correct, II is correct.
+
+
+231  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack increases. II. The strength of wing tip
+vortices decreases as the aspect ratio decreases.”
+A) I is incorrect, II is incorrect.
+B) I is incorrect, II is correct.
+C) I is correct, II is correct.
+D) I is correct, II is incorrect.
+
+
+232  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices is not affected by angle of attack. II. The strength of wing tip vortices
+decreases as the aspect ratio decreases.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is correct, II is correct.
+D) I is incorrect, II is correct.
+
+
+233  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect? I. Assuming no flow separation, the strength of wing tip
+vortices decreases as the angle of attack decreases. II. The strength of wing
+tip vortices decreases as the aspect ratio decreases.”
+A) I is correct, II is incorrect.
+B) I is correct, II is correct.
+C) I is incorrect, II is incorrect.
+D) I is incorrect, II is correct.
+
+
+234  “Which of these statements about the strength of wing tip vortices are
+correct or incorrect?I. Assuming no flow separation, the strength of wing tip
+vortices increases as the angle of attack decreases. II. The strength of wing tip
+vortices decreases as the aspect ratio decreases.”
+A) I is incorrect, II is incorrect.
+B) I is correct, II is incorrect.
+C) I is incorrect, II is correct.
+D) I is correct, II is correct.
+
+
+235  In straight and level flight, the spanwise flow on an unswept wing is from
+the…
+A) lower surface to the upper surface via the wing tip.
+B) lower surface via the trailing edge to the upper wing surface.
+C) upper surface via the trailing edge to the lower wing surface.
+D) upper surface to the lower surface via the wing tip.
+
+
+236  Considering a rectangular unswept wing, which statement is correct?
+A) The flow on the upper surface of the wing has a component acting in the direction of the
+wing root.
+B) Tip vortices can be diminished by vortex generators.
+C) Tip vortices and induced drag decrease with increasing Angle Of Attack.
+D) The flows on the upper and lower surfaces of the wing are both in the direction of the
+wing tip.
+
+
+237  The intensity or strength of the wing tip vortices is…
+A) inversely proportional to the speed of the aeroplane.
+B) smallest in the clean configuration.
+C) greater the faster the aeroplane flies.
+D) directly proportional to the wingspan of the aeroplane.
+
+
+238  Wing tip vortices are formed by the…
+A) spanwise flow of higher pressure air from beneath the wing outward and upward into the
+lower pressure air above the wing.
+B) rotational velocity imparted to the free stream air resulting from the propeller wash across
+the top of the wing.
+C) aerodynamic interference of boundary layers from different parts of the aeroplane with
+those of the wing.
+D) mixing of the high energy airflow over the wing with the free stream air behind the trailing
+edge of the wing.
+
+
+239  What is the effect of increasing wing aspect ratio on induced drag?
+A) It reduces because the effect of wing tip vortices is reduced.
+B) It increases because increasing aspect ratio increases frontal area.
+C) It is unaffected because there is no relation between aspect ratio and induced drag.
+D) It increases because increasing aspect ratio produces greater downwash.
+
+
+240  “Which of the following wing planforms produces the lowest induced
+drag? assume zero wing twist ”
+A) Elliptical.
+B) Tapered.
+C) Rectangular.
+D) Circular.
+
+
+241  The value of the induced drag of an aeroplane in straight and level flight
+at constant mass varies linearly with:
+A) 1/V?.
+B) V?.
+C) 1/V.
+D) V.
+
+
+242  Assuming no compressibility effects, induced drag at constant IAS is
+affected by:
+A) aeroplane mass.
+B) altitude.
+C) outside air temperature.
+D) engine thrust.
+
+
+243  Induced drag is created by the:
+A) spanwise flow pattern resulting in the tip vortices.
+B) interference of the air stream between wing and fuselage.
+C) separation of the boundary layer over the wing.
+D) propeller wash blowing across the wing.
+
+
+244  The induced angle of attack is:
+A) the angle by which the relative airflow is deflected due to downwash.
+B) the angle between the local flow at the wing and the horizontal tail.
+C) caused by the fuselage and is greatest at the wing root.
+D) the angle by which the flow over the wing is deflected when landing flaps are set.
+
+
+245  Induced drag may be reduced by:
+A) an increase in aspect ratio.
+B) an increase in wing sweep back.
+C) a decrease of the aspect ratio.
+D) the use of a wing tip with a much thinner aerofoil.
+
+
+246  The relationship between induced drag and the aspect ratio is:
+A) a decrease in the aspect ratio increases the induced drag.
+B) an increase in the aspect ratio increases the induced drag.
+C) induced drag = 1.3 aspect ratio value.
+D) there is no relationship.
+
+
+247  Increasing the aspect ratio of a wing:
+A) decreases induced drag.
+B) decreases gust load.
+C) increases induced drag.
+D) increases stall speed.
+
+
+248  Excluding constants, the coefficient of induced drag CDi is the ratio of:
+A) CL? and AR aspect ratio .
+B) CL and CD.
+C) CL? and S wing surface .
+D) CL and b wing span .
+
+
+249  High aspect ratio, as compared with low aspect ratio, has the effect of:
+A) decreasing induced drag and critical angle of attack.
+B) increasing lift and critical angle of attack.
+C) increasing induced drag and decreasing critical angle of attack.
+D) increasing lift and drag.
+
+
+250  Induced drag is the result of:
+A) downwash generated by tip vortices.
+B) propeller slipstream over the wing.
+C) boundary layer separation on the aft portion of the wing.
+D) aerodynamic interaction between aeroplane parts.
+
+

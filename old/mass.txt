@@ -1,0 +1,702 @@
+1  An additional baggage container is loaded into the aft cargo compartment
+but is not entered into the load and trim sheet. The aeroplane will be heavier
+than expected and calculated take off speeds…
+A) will give reduced safety margins.
+B) will be greater than required.
+C) are unaffected but V? will be increased.
+D) will not be achieved.
+
+
+2  What is the importance of accurately knowing the aircraft mass during
+flight? Accurate masses…
+A) allow selection of the real, optimum cruising flight level.
+B) are unimportant since all performance decisions are based on expected masses on the
+operational flight plan.
+C) are only required for take off and landing, to comply with loadsheet requirements.
+D) allow airlines to better compute navigation and route charges.
+
+
+3  After pre flight planning but before dispatch a pilot accepts an additional
+3000 kg of traffic load, but in error does not recalculate the aircraft’s
+performance. Assuming that the take off phase is achieved safely, subsequent
+effects of this error would include…
+A) a reduction in the rate of climb and the range.
+B) an improved angle of climb and increased obstacle clearance.
+C) a reduction in the fuel flow and the endurance.
+D) an increase in the fuel flow and the specific range.
+
+
+4  To assess aircraft performance, the pilot must…
+A) know the planned take off, en route and landing mass, and any subsequent changes from
+the load and trim documentation.
+B) know the mass of the aircraft at the previous landing and add the mass of the uplifted
+fuel.
+C) only use the certified mass information from the Aircraft Flight Manual.
+D) assess the actual zero fuel mass from the load and trim documentation and check that it
+does not exceed the certified limit.
+
+
+5  When the centre of gravity is at the forward limit, an aeroplane will be:
+A) extremely stable and will require excessive elevator control to change pitch.
+B) extremely unstable and require excessive elevator control to change pitch.
+C) extremely unstable and require small elevator control to change pitch.
+D) extremely stable and require small elevator control to change pitch.
+
+
+6  In cruise flight, a centre of gravity moving aft will:
+A) decrease longitudinal static stability.
+B) have no effect on longitudinal static stability.
+C) not change the manoeuvrability.
+D) increase longitudinal static stability.
+
+
+7  What are the effects on stability and controllability of a CG behind the aft
+limit? Longitudinal stability…
+A) is reduced and controllability is increased.
+B) is increased and controllability is reduced.
+C) and controllability are increased.
+D) and controllability are reduced.
+
+
+8  If the aircraft was loaded with the Centre of Gravity in front of the forward
+CG limit, counteracting the nose pitching down moment will lead to…
+A) increased drag.
+B) increased manoeuvrability.
+C) a lower stalling speed.
+D) decreased required landing distances.
+
+
+9  What is a possible consequence of loading an aircraft incorrectly so that the
+Centre of Gravity is positioned ahead of the forward limit?
+A) There may be insufficient aft pitch control available to keep the aircraft level.
+B) The aircraft may become excessively manoeuvrable and beyond control.
+C) There may be insufficient forward pitch control available to keep the aircraft level.
+D) There may be a tendency to over pitch the aircraft during the flare just before landing.
+
+
+10  For a given configuration, the stall speed of an aeroplane will be highest
+when loaded:
+A) to the maximum allowable mass with the most forward CG.
+B) to a low total mass with the most forward CG.
+C) to a low total mass with the most aft CG.
+D) to the maximum allowable mass with the most aft CG.
+
+
+11  What happens when the centre of gravity CG is moved in a forward
+direction?
+A) A reduction in rate of climb capability.
+B) A reduction in the specific fuel consumption.
+C) A decrease in induced drag.
+D) A increase in rate of climb capability.
+
+
+12  Assuming gross mass, altitude and airspeed remain unchanged,
+movement of the centre of gravity from the forward to the aft limit will cause…
+A) increased cruise range.
+B) higher stall speed.
+C) lower optimum cruising speed.
+D) reduced maximum cruise range.
+
+
+13  What are the effects of a CG in front of the forward limit? Range…
+A) and absolute ceiling decrease.
+B) increases and absolute ceiling decreases.
+C) and absolute ceiling increase.
+D) decreases and absolute ceiling increases.
+
+
+14  Which CG position is used when determining minimum control speeds in
+performance? A CG…
+A) at the aft limit.
+B) at the average position.
+C) at the forward limit.
+D) mid of the aft and forward limits.
+
+
+15  What is the effect of a forward CG on the time to reach cruising altitude?
+A) A forward CG decreases the maximum Rate of Climb and increases the time to reach
+cruising altitude.
+B) The CG position has no impact on the Rate of Climb.
+C) A forward CG allows the selection of a higher cruising altitude, therefore increases the
+time to reach cruising altitude.
+D) A forward CG increases the maximum Rate of Climb and decreases the time to reach
+cruising altitude.
+
+
+16  If the centre of gravity is further forward than the forward limit is, the
+aircraft’s horizontal surfaces have a…
+A) longer than usual moment arm and the fuel consumption is increased.
+B) longer than usual moment arm and the fuel consumption is decreased.
+C) shorter than usual moment arm and the drag is decreased.
+D) shorter than usual moment arm and the range is increased.
+
+
+17  Comparing a forward CG position with an aft one, the forward CG position
+will cause a…
+A) decrease in range.
+B) decrease of the stalling speed.
+C) decrease in the landing speed.
+D) tendency to yaw to the right on take off.
+
+
+18  “At the flight preparation stage, the following parameters in particular are
+available for determining the mass of the aircraft: 1 Dry Operating Mass 2
+Operating Mass Which statement is correct:”
+A) The Dry Operating Mass includes special operational equipment needed to carry out a
+specific flight.
+B) The Operating Mass is the mass of the aircraft without take off fuel.
+C) The Dry Operating Mass includes take off fuel.
+D) The Operating Mass includes the traffic load.
+
+
+19  Which of the following corresponds to Zero Fuel Mass?
+A) The take off mass of an aeroplane minus all usable fuel.
+B) Operating mass plus luggage of passengers and cargo.
+C) Operating mass plus passengers and cargo.
+D) Take off mass minus fuel to destination and alternate.
+
+
+20  The Dry Operating Mass includes:
+A) crew and crew baggage, catering, removable passenger service equipment, potable
+water and lavatory chemicals.
+B) unusable fuel and reserve fuel.
+C) passengers baggage and cargo.
+D) fuel and passengers baggage and cargo.
+
+
+21  Basic Empty Mass is:
+A) a component of Dry Operating Mass.
+B) Dry Operating Mass minus traffic load.
+C) the actual take off mass minus traffic load.
+D) Dry Operating Mass minus fuel load.
+
+
+22  While making mass and balance calculation for a particular aircraft, the
+term ‘Basic Empty Mass’ applies to the sum of airframe, engine s , fixed ballast
+plus…
+A) unusable fuel and full operating fluids.
+B) all the usable fuel and oil, but not including any radio or navigation equipment installed by
+manufacturer.
+C) all the oil and all the fuel.
+D) all the oil, all the fuel and hydraulic fluid but not including crew and traffic load.
+
+
+23  The Dry Operating Mass is defined as the sum of the…
+A) Basic Empty Mass plus the mass of the special operational equipment and plus the mass
+of the Crew.
+B) Basic Empty Mass plus the mass of the unusable fuel.
+C) Basic Empty Mass plus the mass of the special operational equipment minus the mass of
+the Crew.
+D) Basic Empty Mass plus the Traffic Load.
+
+
+24  For the purpose of completing the Mass and Balance documentation, the
+Dry Operating Mass is defined as:
+A) The total mass of the aircraft ready for a specific type of operation excluding all usable
+fuel and traffic load.
+B) The total mass of the aircraft ready for a specific type of operation excluding all usable
+fuel.
+C) The total mass of the aircraft ready for a specific type of operation excluding all traffic
+load.
+D) The total mass of the aircraft ready for a specific type of operation excluding crew and
+crew baggage.
+
+
+25  “In relation to an aircraft, the term ‘ Basic Empty Mass’ includes the mass
+of the aircraft structure complete with its powerplants, systems, furnishings
+and other items of equipment considered to be an integral part of the
+particular aircraft configuration. Its value is…”
+A) inclusive unusable fuel, but exclusive the mass of the crew and crew baggage.
+B) found in the flight manual and is inclusive of unusable and usable fuel plus fluids
+contained in closed systems.
+C) printed in the loading manual and includes usable fuel.
+D) inclusive of an allowance for crew, crew baggage and other special operational
+equipment. It is entered in the loading manifest.
+
+
+26  “An aeroplane is weighed and the following recordings are made: Nose
+wheel assembly scale: 5330 kg Left main wheel assembly scale: 12370 kg
+Right main wheel assembly scale: 12480 kg For a given flight the mass of
+special operational equipment is 1780 kg. The mass of the crew is 545 kg.
+The Basic Empty Mass, as entered in the weight report, is…”
+A) 30180 kg.
+B) 32505 kg.
+C) 28400 kg.
+D) 31960 kg.
+
+
+27  Dry Operating Mass is the take off mass of the aircraft less…
+A) all usable fuel and traffic load.
+B) all usable fuel.
+C) all usable fuel, potable water and lavatory chemicals.
+D) traffic load, potable water and lavatory chemicals.
+
+
+28  The Dry Operating Mass is the total mass of the aircraft ready for a specific
+type of operation but excluding…
+A) usable fuel and traffic load.
+B) usable fuel, potable water and lavatory chemicals.
+C) potable water and lavatory chemicals.
+D) usable fuel and crew.
+
+
+29  “By adding to the Basic Empty Mass the mass of crew, crew baggage,
+catering, and operational equipment for a specific flight, we get the:”
+A) Dry Operating Mass.
+B) Zero Fuel Mass.
+C) Landing Mass.
+D) Take off Mass.
+
+
+30  “Given: Dry Operating Mass: 29 800 kg Maximum Take Off Mass: 52 400
+kg Maximum Zero Fuel Mass: 43 100 kg Maximum Landing Mass: 46 700 kg
+Trip fuel: 4 000 kg Fuel quantity at brakes release: 8 000 kg The maximum
+traffic load is:”
+A) 12 900 kg
+B) 13 300 kg
+C) 9 300 kg
+D) 14 600 kg
+
+
+31  The Operating Mass of an aircraft is:
+A) Dry Operating Mass plus the take off fuel mass.
+B) Dry Operating Mass plus the trip fuel mass.
+C) Basic Empty Mass plus the special operational equipment.
+D) Take off Mass minus the trip fuel mass.
+
+
+32  The take off mass of an aeroplane is 117 000 kg, comprising a traffic load
+of 18 000 kg and fuel of 46 000 kg. What is the Dry Operating Mass?
+A) 53 000 kg
+B) 71 000 kg
+C) 99 000 kg
+D) 64 000 kg
+
+
+33  Traffic load is the:
+A) Zero Fuel Mass minus Dry Operating Mass.
+B) Dry Operating Mass minus the disposable load.
+C) Take off Mass minus Zero Fuel Mass.
+D) Dry Operating Mass minus the variable load.
+
+
+34  The actual ‘Take off Mass’ is equivalent to:
+A) Dry Operating Mass plus take off fuel and the traffic load.
+B) Actual Zero Fuel Mass plus the traffic load.
+C) Dry Operating Mass plus the take off fuel.
+D) Actual Landing Mass plus the take off fuel.
+
+
+35  Prior to departure an aircraft is loaded with 16500 litres of fuel at a fuel
+density of 780 kg/m?. This is entered into the load sheet as 16500 kg and
+calculations are carried out accordingly. As a result of this error, the aircraft
+is…
+A) lighter than anticipated and the calculated safety speeds will be too high.
+B) heavier than anticipated and the calculated safety speeds will be too high.
+C) heavier than anticipated and the calculated safety speeds will be too low.
+D) lighter than anticipated and the calculated safety speeds will be too low.
+
+
+36  The Take off Mass of an aeroplane is 66700 kg which includes a traffic load
+of 14200 kg and a usable fuel load of 10500 kg. If the mass for the crew is 545
+kg, the Dry Operating Mass is…
+A) 42000 kg.
+B) 56200 kg.
+C) 41455 kg.
+D) 42545 kg.
+
+
+37  The Zero Fuel Mass and the Dry Operating Mass…
+A) differ by the value of the traffic load mass.
+B) are the same value.
+C) differ by the sum of the mass of usable fuel plus traffic load mass.
+D) differ by the mass of usable fuel.
+
+
+38  “Given: Fuel volume: 3800 US Gallons Fuel density: 0.79 kg/l The fuel
+mass is:”
+A) 11364 kg.
+B) 14383 kg.
+C) 18206 kg.
+D) 13647 kg.
+
+
+39  The traffic load is a part of the…
+A) Zero Fuel Mass.
+B) Basic Empty Mass.
+C) Dry Operating Mass.
+D) Operating Mass.
+
+
+40  “An aeroplane is performance limited to a landing mass of 54230 kg. The
+Dry Operating Mass is 35000 kg. The Zero Fuel Mass is 52080 kg. If the take
+off mass is 64280 kg, the Traffic Load is…”
+A) 17080 kg.
+B) 10080 kg.
+C) 12200 kg.
+D) 29280 kg.
+
+
+41  “An aeroplane’s weighing schedule indicates that the Basic Empty Mass is
+57320 kg. The Dry Operating Mass is 60120 kg. The Maximum Zero Fuel
+Mass is given as 72100 kg. The Take off fuel is 18600 kg.What is the
+maximum Traffic Load?”
+A) 11980 kg
+B) 30580 kg
+C) 14780 kg
+D) 21400 kg
+
+
+42  “The basic empty mass of an aircraft is 30 000 kg. The masses of the
+following items are: catering: 300 kg safety and rescue material: nil fly
+away kit: nil crew inclusive crew baggage : 365 kg fuel at take off: 3 000
+kg unusable fuel: 120 kg passengers, baggage, cargo: 8 000 kg The Dry
+Operating Mass is:”
+A) 30 665 kg
+B) 38 300 kg
+C) 30 300 kg
+D) 30 785 kg
+
+
+43  Traffic load is the difference between:
+A) the take off mass and the operating mass.
+B) the take off mass and the basic empty mass plus trip fuel.
+C) the take off mass and the basic empty mass.
+D) the operating mass and the basic empty mass.
+
+
+44  “Given: The take off mass of an aircraft is 8470 kg. Total fuel on board is
+1600 kg including 450 kg reserve fuel and 29 kg of unusable fuel. The traffic
+load is 770 kg. What is the Zero Fuel Mass is:”
+A) 6899 kg
+B) 6870 kg
+C) 6129 kg
+D) 6420 kg
+
+
+45  “An aircraft is performance limited to a landing mass of 7550 kg. The Basic
+Empty Mass is 5200 kg, the Dry Operating Mass is 5500 kg and the Zero Fuel
+Mass is 5980 kg. If the take off mass is 7980 kg, the traffic load is…”
+A) 480 kg.
+B) 2480 kg.
+C) 2780 kg.
+D) 2000 kg.
+
+
+46  “Given: Basic Empty Mass = 5300 kg Dry Operating Mass = 5500 kg
+Zero Fuel Mass = 5980 kg Take off Mass = 7980 kg What is the traffic load?”
+A) 480 kg
+B) 2000 kg
+C) 2680 kg
+D) 2480 kg
+
+
+47  Take Off Mass minus Trip Fuel Mass results in the:
+A) Landing Mass.
+B) Zero Fuel Mass.
+C) Reserve Fuel Mass.
+D) Taxi Mass.
+
+
+48  “Assume that the pilot decides to load 6500 kg and that the flight
+progresses with no unforeseen circumstances. The Operational Flight Plan
+includes the fuel figures listed below. What will be the Final Fuel on landing
+at the alternate aerodrome? Trip Fuel: 4200 kg Taxi Fuel: 230 kg
+Contingency Fuel: 200 kg Alternate Fuel: 650 kg Final Reserve Fuel: 1050
+kg”
+A) 1420 kg
+B) 1050 kg
+C) 1450 kg
+D) 1250 kg
+
+
+49  “ For this question use annex 031 011 rev. April 2008 or Loading Manual
+MRJT 1 Paragraph 4 For the medium range transport aeroplane, from the
+loading manual, determine the maximum total volume of fuel which can be
+loaded into the main wing tanks. conversion: 1 US GALLON = 3.785 LITRES ”
+A) 11347 litres
+B) 9084 litres
+C) 20102 litres
+D) 5673 litres
+
+
+50  “Given the following information, calculate the Zero Fuel Mass. Take Off
+Mass: 9000 kg Total fuel on board: 1900 kg Reserve fuel: 300 kg Unusable
+fuel: 20 kg Traffic load: 1000 kg”
+A) 7120 kg
+B) 6780 kg
+C) 7100 kg
+D) 6100 kg
+
+
+51  On an aeroplane without central fuel tank, the maximum Zero Fuel Mass is
+related to:
+A) the bending moment at the wing root.
+B) wing loaded trip fuel.
+C) Maximum Structural Take Off Mass.
+D) variable equipment for the flight.
+
+
+52  Considering only structural limitations, on very short legs with minimum
+take off fuel, the traffic load is normally limited by:
+A) Maximum Zero Fuel Mass.
+B) Maximum Landing Mass.
+C) Maximum Take off Mass.
+D) Actual landing mass.
+
+
+53  Considering only structural limitations, on long distance flights at the
+aeroplane’s maximum range , the traffic load is normally limited by:
+A) The Maximum Take off Mass.
+B) The Maximum Zero Fuel Mass plus the Take off Mass.
+C) The Maximum Landing Mass.
+D) The Maximum Zero Fuel Mass.
+
+
+54  The Zero Fuel Mass of an aeroplane is always:
+A) the Take off Mass minus the mass of take off fuel.
+B) the Take off Mass minus the wing fuel mass.
+C) the Take off Mass minus the fuselage fuel mass.
+D) the Maximum Take off Mass minus the take off fuel mass.
+
+
+55  The term ‘Maximum Zero Fuel Mass’ consists of:
+A) The maximum permissible mass of an aeroplane with no usable fuel.
+B) The maximum mass authorized for a certain aeroplane not including traffic load and fuel
+load.
+C) The maximum mass authorized for a certain aeroplane not including the fuel load and
+operational items.
+D) The maximum mass for some aeroplanes including the fuel load and the traffic load.
+
+
+56  The actual ‘Zero Fuel Mas’ is equal to the:
+A) Dry Operating Mass plus the traffic load.
+B) Basic Empty Mass plus the fuel loaded.
+C) Actual Landing Mass plus trip fuel.
+D) Operating Mass plus all the traffic load.
+
+
+57  The Maximum Zero Fuel Mass is a mass limitation for the:
+A) strength of the wing root.
+B) strength of the fuselage.
+C) total load of the fuel imposed upon the wing.
+D) allowable load exerted upon the wing considering a margin for fuel tanking.
+
+
+58  The Maximum Zero Fuel Mass is a structural limiting mass. It is made up of
+the aeroplane Dry Operating Mass plus…
+A) traffic load.
+B) traffic load, unusable fuel and crew standard mass.
+C) traffic load and crew standard mass.
+D) unusable and crew standard mass.
+
+
+59  For a particular aeroplane, the structural maximum mass without any fuel
+on board, other than unusable quantities, is:
+A) a fixed value which is stated in the Aeroplane Operating Manual.
+B) a variable value which is governed by the traffic load carried.
+C) a variable value which may limit the traffic load carried.
+D) a fixed value which will limit the amount of fuel carried.
+
+
+60  The maximum certificated taxi or ramp mass is that mass to which an
+aeroplane may be loaded prior to engine start. It is:
+A) a fixed value which is listed in the Flight Manual.
+B) a value which varies with airfield temperature and altitude. Corrections are listed in the
+Flight Manual.
+C) a value which varies only with airfield altitude. Standard corrections are listed in the Flight
+Manual.
+D) a value which is only affected by the outside air temperature. Corrections are calculated
+from data given in the Flight Manual.
+
+
+61  The maximum mass to which an aeroplane may be loaded, prior to engine
+start, is:
+A) maximum certificated taxi ramp mass.
+B) maximum regulated take off mass.
+C) maximum certificated take off mass.
+D) maximum regulated taxi ramp mass.
+
+
+62  The maximum taxi ramp mass is governed by:
+A) structural considerations.
+B) tyre speed and temperature limitations.
+C) bearing strength of the taxiway pavement.
+D) taxi distance to take off point.
+
+
+63  The Maximum Zero Fuel Mass is:
+A) a structural limit listed in the Flight Manual as a fixed value.
+B) governed by the traffic load to be carried.
+C) tabulated in the Flight Manual against arguments of airfield elevation and temperature.
+D) governed by the CG limits.
+
+
+64  The Maximum Structural Landing Mass means the maximum permissible…
+A) total aeroplane mass upon landing under normal circumstances.
+B) zero fuel mass on landing with a specific crosswind component defined in the Operations
+Manual.
+C) zero fuel mass on landing under normal circumstances.
+D) total aeroplane mass on landing with a specific crosswind component defined in the
+Operations Manual.
+
+
+65  “Which of the following statements best describes the “”Regulated
+Landing Mass””?”
+A) The lowest of the Performance Limited Landing Mass and Structural Limited Landing
+Mass.
+B) The Maximum Landing Mass as determined by the aircraft manufacturer.
+C) The Maximum Landing Mass as approved by the aircraft’s State of Registration.
+D) The greatest of the Performance Limited Landing Mass and Structural Limited Landing
+Mass.
+
+
+66  The Performance Limited Take Off Mass PLTOM is defined as the…
+A) take off mass subject to departure aerodrome limitations.
+B) maximum permissible total aeroplane mass at the start of the take off run.
+C) maximum permissible mass of an aeroplane but excluding fuel.
+D) mass subject to the landing aerodrome limitations.
+
+
+67  “What is the definition of “”Regulated Take Off Mass””? It is the…”
+A) lower of the Performance Limited Take Off Mass and the Maximum Structural Take Off
+Mass.
+B) Maximum Take Off Mass allowed by European Commission Regulations.
+C) Maximum Certified Take Off Mass.
+D) higher of the Performance Limited Take Off Mass and the Maximum Structural Take Off
+Mass.
+
+
+68  “What is the definition of “”Regulated Landing Mass””? It is the…”
+A) lower of the Performance Limited Landing Mass and the Maximum Structural Landing
+Mass.
+B) Maximum Structural Landing Mass allowed by European Commission Regulations.
+C) higher of the Performance Limited Landing Mass and the Maximum Structural Landing
+Mass.
+D) Regulated Take Off Mass minus the actual fuel consumed during the flight.
+
+
+69  “The floor limit of an aircraft cargo hold is 5 000 N/m?. It is planned to
+load up a cubic container measuring 0.4 m of side. It ‘s maximum gross
+mass must not exceed: assume g = 10 m/s? ”
+A) 80 kg
+B) 32 kg
+C) 320 kg
+D) 800 kg
+
+
+70  “””Maximum Floor Load”” is defined as the maximum…”
+A) load per unit of area.
+B) G forces applicable on the floor, complying with the certification requirements of CS 25.
+C) G forces applicable on the floor, complying with the certification requirements of CS 23.
+D) traffic load allowed in the cargo holds.
+
+
+71  “Given the following: Maximum structural take off mass: 48 000 kg
+Maximum structural landing mass: 44 000 kg Maximum zero fuel mass: 36
+000 kg Taxi fuel: 600 kg Contingency fuel: 900 kg Alternate fuel: 800 kg
+Final reserve fuel: 1 100 kg Trip fuel: 9 000 kg The actual TOM can never be
+higher than:”
+A) 47 800 kg
+B) 48 000 kg
+C) 48 400 kg
+D) 53 000 kg
+
+
+72  “Given that: Maximum structural take off mass: 146 000 kg Maximum
+structural landing mass: 93 900 kg Maximum Zero Fuel Mass: 86 300 kg
+Trip fuel: 27 000 kg Taxi fuel: 1 000 kg Contingency fuel: 1350 kg
+Alternate fuel: 2650 kg Final reserve fuel: 3000 kg Determine the maximum
+actual take off mass in order not to exceed the given limits:”
+A) 120 300 kg.
+B) 120 900 kg.
+C) 146 000 kg.
+D) 121 300 kg.
+
+
+73  “Given: Maximum structural take off mass = 146 900 kg Maximum
+structural landing mass = 93 800 kg Maximum Zero Fuel Mass = 86 400 kg
+Trip fuel = 27 500 kg Block fuel = 35 500 kg Engine starting and taxi fuel = 1
+000 kg The Maximum Take off Mass is equal to:”
+A) 120 900 kg
+B) 120 300 kg
+C) 113 900 kg
+D) 121 300 kg
+
+
+74  “Determine the Take off Mass for the following single engine aeroplane.
+Given: Basic Empty Mass: 1799 lb Pilot + Front seat passenger: 300 lb
+Cargo Mass: 350 lb Ramp Fuel = Block Fuel: 60 Gal. Trip Fuel: 35 Gal. Fuel
+density: 6 lb/Gal. Taxi Fuel: 10 lb”
+A) 2799 lb
+B) 2809 lb
+C) 2449 lb
+D) 2534 lb
+
+
+75  “With respect to aeroplane loading in the planning phase, which of the
+following statements is always correct? LM = Landing Mass TOM = Take off
+Mass MTOM = Maximum Take off Mass ZFM = Zero Fuel Mass MZFM =
+Maximum Zero Fuel Mass DOM = Dry Operating Mass”
+A) LM = TOM Trip Fuel
+B) MZFM = Traffic load + DOM
+C) Reserve Fuel = TOM Trip Fuel
+D) MTOM = ZFM + full tank fuel mass
+
+
+76  “Given an aeroplane with: Maximum Structural Landing Mass: 68000 kg
+Maximum Zero Fuel Mass: 70200 kg Maximum Structural Take off Mass:
+78200 kg Dry Operating Mass: 48000 kg Scheduled trip fuel: 7000 kg
+Reserve fuel: 2800 kg Assuming performance limitations are not restricting,
+the maximum permitted take off mass and maximum traffic load are
+respectively:”
+A) 75000 kg and 17200 kg.
+B) 77200 kg and 22200 kg.
+C) 77200 kg and 19400 kg.
+D) 75000 kg and 20000 kg.
+
+
+77  “Given an aeroplane with: Maximum Structural Landing Mass: 125 000 kg
+Maximum Zero Fuel Mass: 108 500 kg Maximum Structural Take off Mass: 155
+000 kg Dry Operating Mass: 82000 kg Scheduled trip fuel: 17000 kg
+Reserve fuel: 5000 kg Assuming performance limitations are not restricting,
+the maximum permitted take off mass and maximum traffic load are
+respectively:”
+A) 130 500 kg and 26500 kg.
+B) 125 500 kg and 21500 kg.
+C) 130 500 kg and 31500 kg.
+D) 125 500 kg and 26500 kg.
+
+
+78  “The following data applies to a planned flight. Dry Operating Mass: 34900
+kg Performance limited Take Off Mass: 66300 kg Performance limited
+Landing Mass: 55200 kg Maximum Zero Fuel Mass: 53070 kg Fuel required
+at ramp: Taxi fuel: 400 kg Trip fuel: 8600 kg Contingency fuel: 430 kg
+Alternate fuel: 970 kg Final reserve fuel: 900 kg Traffic load: 16600 kg Fuel
+costs at the departure airfield are such that it is decided to load the maximum
+fuel quantity possible. The total fuel ramp fuel which may be safely loaded
+prior to departure is:”
+A) 12700 kg
+B) 15200 kg
+C) 10730 kg
+D) 13230 kg
+
+
+79  “An aeroplane is to depart from an airfield at a take off mass of 30 2550 kg.
+Fuel on board at take off including contingency and alternate of 19 450 kg is
+121 450 kg. The Dry Operating Mass is 161 450 kg. The traffic load will be…”
+A) 19 650 kg.
+B) 39 105 kg.
+C) 121 450 kg.
+D) 141 100 kg.
+
+
+80  “Given: Basic Empty Mass: 61300 kg Special operational equipment:
+1200 kg Crew: 1100 kg Take off fuel: 43800 kg If the Take off Mass is
+132000 kg the Traffic Load will be:”
+A) 24600 kg.
+B) 25800 kg.
+C) 25700 kg.
+D) 26900 kg.
+
+

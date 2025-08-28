@@ -1,0 +1,642 @@
+[
+    {
+        "choiceone": "will be greater than required.",
+        "question": " An additional baggage container is loaded into the aft cargo compartment\nbut is not entered into the load and trim sheet. The aeroplane will be heavier\nthan expected and calculated take off speeds\u2026",
+        "answer": "will give reduced safety margins.",
+        "choicethree": "will not be achieved.",
+        "choicetwo": "are unaffected but V? will be increased.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "are unimportant since all performance decisions are based on expected masses on the\noperational flight plan.",
+        "question": " What is the importance of accurately knowing the aircraft mass during\nflight? Accurate masses\u2026",
+        "answer": "allow selection of the real, optimum cruising flight level.",
+        "choicethree": "allow airlines to better compute navigation and route charges.",
+        "choicetwo": "are only required for take off and landing, to comply with loadsheet requirements.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "an improved angle of climb and increased obstacle clearance.",
+        "question": " After pre flight planning but before dispatch a pilot accepts an additional\n3000 kg of traffic load, but in error does not recalculate the aircraft\u2019s\nperformance. Assuming that the take off phase is achieved safely, subsequent\neffects of this error would include\u2026",
+        "answer": "a reduction in the rate of climb and the range.",
+        "choicethree": "an increase in the fuel flow and the specific range.",
+        "choicetwo": "a reduction in the fuel flow and the endurance.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "know the mass of the aircraft at the previous landing and add the mass of the uplifted\nfuel.",
+        "question": " To assess aircraft performance, the pilot must\u2026",
+        "answer": "know the planned take off, en route and landing mass, and any subsequent changes from\nthe load and trim documentation.",
+        "choicethree": "assess the actual zero fuel mass from the load and trim documentation and check that it\ndoes not exceed the certified limit.",
+        "choicetwo": "only use the certified mass information from the Aircraft Flight Manual.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "extremely unstable and require excessive elevator control to change pitch.",
+        "question": " When the centre of gravity is at the forward limit, an aeroplane will be:",
+        "answer": "extremely stable and will require excessive elevator control to change pitch.",
+        "choicethree": "extremely stable and require small elevator control to change pitch.",
+        "choicetwo": "extremely unstable and require small elevator control to change pitch.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "have no effect on longitudinal static stability.",
+        "question": " In cruise flight, a centre of gravity moving aft will:",
+        "answer": "decrease longitudinal static stability.",
+        "choicethree": "increase longitudinal static stability.",
+        "choicetwo": "not change the manoeuvrability.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is increased and controllability is reduced.",
+        "question": " What are the effects on stability and controllability of a CG behind the aft\nlimit? Longitudinal stability\u2026",
+        "answer": "is reduced and controllability is increased.",
+        "choicethree": "and controllability are reduced.",
+        "choicetwo": "and controllability are increased.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increased manoeuvrability.",
+        "question": " If the aircraft was loaded with the Centre of Gravity in front of the forward\nCG limit, counteracting the nose pitching down moment will lead to\u2026",
+        "answer": "increased drag.",
+        "choicethree": "decreased required landing distances.",
+        "choicetwo": "a lower stalling speed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The aircraft may become excessively manoeuvrable and beyond control.",
+        "question": " What is a possible consequence of loading an aircraft incorrectly so that the\nCentre of Gravity is positioned ahead of the forward limit?",
+        "answer": "There may be insufficient aft pitch control available to keep the aircraft level.",
+        "choicethree": "There may be a tendency to over pitch the aircraft during the flare just before landing.",
+        "choicetwo": "There may be insufficient forward pitch control available to keep the aircraft level.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "to a low total mass with the most forward CG.",
+        "question": " For a given configuration, the stall speed of an aeroplane will be highest\nwhen loaded:",
+        "answer": "to the maximum allowable mass with the most forward CG.",
+        "choicethree": "to the maximum allowable mass with the most aft CG.",
+        "choicetwo": "to a low total mass with the most aft CG.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "A reduction in the specific fuel consumption.",
+        "question": " What happens when the centre of gravity CG is moved in a forward\ndirection?",
+        "answer": "A reduction in rate of climb capability.",
+        "choicethree": "A increase in rate of climb capability.",
+        "choicetwo": "A decrease in induced drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "higher stall speed.",
+        "question": " Assuming gross mass, altitude and airspeed remain unchanged,\nmovement of the centre of gravity from the forward to the aft limit will cause\u2026",
+        "answer": "increased cruise range.",
+        "choicethree": "reduced maximum cruise range.",
+        "choicetwo": "lower optimum cruising speed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increases and absolute ceiling decreases.",
+        "question": " What are the effects of a CG in front of the forward limit? Range\u2026",
+        "answer": "and absolute ceiling decrease.",
+        "choicethree": "decreases and absolute ceiling increases.",
+        "choicetwo": "and absolute ceiling increase.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "at the average position.",
+        "question": " Which CG position is used when determining minimum control speeds in\nperformance? A CG\u2026",
+        "answer": "at the aft limit.",
+        "choicethree": "mid of the aft and forward limits.",
+        "choicetwo": "at the forward limit.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The CG position has no impact on the Rate of Climb.",
+        "question": " What is the effect of a forward CG on the time to reach cruising altitude?",
+        "answer": "A forward CG decreases the maximum Rate of Climb and increases the time to reach\ncruising altitude.",
+        "choicethree": "A forward CG increases the maximum Rate of Climb and decreases the time to reach\ncruising altitude.",
+        "choicetwo": "A forward CG allows the selection of a higher cruising altitude, therefore increases the\ntime to reach cruising altitude.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "longer than usual moment arm and the fuel consumption is decreased.",
+        "question": " If the centre of gravity is further forward than the forward limit is, the\naircraft\u2019s horizontal surfaces have a\u2026",
+        "answer": "longer than usual moment arm and the fuel consumption is increased.",
+        "choicethree": "shorter than usual moment arm and the range is increased.",
+        "choicetwo": "shorter than usual moment arm and the drag is decreased.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decrease of the stalling speed.",
+        "question": " Comparing a forward CG position with an aft one, the forward CG position\nwill cause a\u2026",
+        "answer": "decrease in range.",
+        "choicethree": "tendency to yaw to the right on take off.",
+        "choicetwo": "decrease in the landing speed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The Operating Mass is the mass of the aircraft without take off fuel.",
+        "question": " \u201cAt the flight preparation stage, the following parameters in particular are\navailable for determining the mass of the aircraft: 1 Dry Operating Mass 2\nOperating Mass Which statement is correct:\u201d",
+        "answer": "The Dry Operating Mass includes special operational equipment needed to carry out a\nspecific flight.",
+        "choicethree": "The Operating Mass includes the traffic load.",
+        "choicetwo": "The Dry Operating Mass includes take off fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Operating mass plus luggage of passengers and cargo.",
+        "question": " Which of the following corresponds to Zero Fuel Mass?",
+        "answer": "The take off mass of an aeroplane minus all usable fuel.",
+        "choicethree": "Take off mass minus fuel to destination and alternate.",
+        "choicetwo": "Operating mass plus passengers and cargo.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "unusable fuel and reserve fuel.",
+        "question": " The Dry Operating Mass includes:",
+        "answer": "crew and crew baggage, catering, removable passenger service equipment, potable\nwater and lavatory chemicals.",
+        "choicethree": "fuel and passengers baggage and cargo.",
+        "choicetwo": "passengers baggage and cargo.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Dry Operating Mass minus traffic load.",
+        "question": " Basic Empty Mass is:",
+        "answer": "a component of Dry Operating Mass.",
+        "choicethree": "Dry Operating Mass minus fuel load.",
+        "choicetwo": "the actual take off mass minus traffic load.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "all the usable fuel and oil, but not including any radio or navigation equipment installed by\nmanufacturer.",
+        "question": " While making mass and balance calculation for a particular aircraft, the\nterm \u2018Basic Empty Mass\u2019 applies to the sum of airframe, engine s , fixed ballast\nplus\u2026",
+        "answer": "unusable fuel and full operating fluids.",
+        "choicethree": "all the oil, all the fuel and hydraulic fluid but not including crew and traffic load.",
+        "choicetwo": "all the oil and all the fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Basic Empty Mass plus the mass of the unusable fuel.",
+        "question": " The Dry Operating Mass is defined as the sum of the\u2026",
+        "answer": "Basic Empty Mass plus the mass of the special operational equipment and plus the mass\nof the Crew.",
+        "choicethree": "Basic Empty Mass plus the Traffic Load.",
+        "choicetwo": "Basic Empty Mass plus the mass of the special operational equipment minus the mass of\nthe Crew.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The total mass of the aircraft ready for a specific type of operation excluding all usable\nfuel.",
+        "question": " For the purpose of completing the Mass and Balance documentation, the\nDry Operating Mass is defined as:",
+        "answer": "The total mass of the aircraft ready for a specific type of operation excluding all usable\nfuel and traffic load.",
+        "choicethree": "The total mass of the aircraft ready for a specific type of operation excluding crew and\ncrew baggage.",
+        "choicetwo": "The total mass of the aircraft ready for a specific type of operation excluding all traffic\nload.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "found in the flight manual and is inclusive of unusable and usable fuel plus fluids\ncontained in closed systems.",
+        "question": " \u201cIn relation to an aircraft, the term \u2018 Basic Empty Mass\u2019 includes the mass\nof the aircraft structure complete with its powerplants, systems, furnishings\nand other items of equipment considered to be an integral part of the\nparticular aircraft configuration. Its value is\u2026\u201d",
+        "answer": "inclusive unusable fuel, but exclusive the mass of the crew and crew baggage.",
+        "choicethree": "inclusive of an allowance for crew, crew baggage and other special operational\nequipment. It is entered in the loading manifest.",
+        "choicetwo": "printed in the loading manual and includes usable fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "32505 kg.",
+        "question": " \u201cAn aeroplane is weighed and the following recordings are made: Nose\nwheel assembly scale: 5330 kg Left main wheel assembly scale: 12370 kg\nRight main wheel assembly scale: 12480 kg For a given flight the mass of\nspecial operational equipment is 1780 kg. The mass of the crew is 545 kg.\nThe Basic Empty Mass, as entered in the weight report, is\u2026\u201d",
+        "answer": "30180 kg.",
+        "choicethree": "31960 kg.",
+        "choicetwo": "28400 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "all usable fuel.",
+        "question": " Dry Operating Mass is the take off mass of the aircraft less\u2026",
+        "answer": "all usable fuel and traffic load.",
+        "choicethree": "traffic load, potable water and lavatory chemicals.",
+        "choicetwo": "all usable fuel, potable water and lavatory chemicals.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "usable fuel, potable water and lavatory chemicals.",
+        "question": " The Dry Operating Mass is the total mass of the aircraft ready for a specific\ntype of operation but excluding\u2026",
+        "answer": "usable fuel and traffic load.",
+        "choicethree": "usable fuel and crew.",
+        "choicetwo": "potable water and lavatory chemicals.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Zero Fuel Mass.",
+        "question": " \u201cBy adding to the Basic Empty Mass the mass of crew, crew baggage,\ncatering, and operational equipment for a specific flight, we get the:\u201d",
+        "answer": "Dry Operating Mass.",
+        "choicethree": "Take off Mass.",
+        "choicetwo": "Landing Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "13 300 kg",
+        "question": " \u201cGiven: Dry Operating Mass: 29 800 kg Maximum Take Off Mass: 52 400\nkg Maximum Zero Fuel Mass: 43 100 kg Maximum Landing Mass: 46 700 kg\nTrip fuel: 4 000 kg Fuel quantity at brakes release: 8 000 kg The maximum\ntraffic load is:\u201d",
+        "answer": "12 900 kg",
+        "choicethree": "14 600 kg",
+        "choicetwo": "9 300 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Dry Operating Mass plus the trip fuel mass.",
+        "question": " The Operating Mass of an aircraft is:",
+        "answer": "Dry Operating Mass plus the take off fuel mass.",
+        "choicethree": "Take off Mass minus the trip fuel mass.",
+        "choicetwo": "Basic Empty Mass plus the special operational equipment.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "71 000 kg",
+        "question": " The take off mass of an aeroplane is 117 000 kg, comprising a traffic load\nof 18 000 kg and fuel of 46 000 kg. What is the Dry Operating Mass?",
+        "answer": "53 000 kg",
+        "choicethree": "64 000 kg",
+        "choicetwo": "99 000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Dry Operating Mass minus the disposable load.",
+        "question": " Traffic load is the:",
+        "answer": "Zero Fuel Mass minus Dry Operating Mass.",
+        "choicethree": "Dry Operating Mass minus the variable load.",
+        "choicetwo": "Take off Mass minus Zero Fuel Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Actual Zero Fuel Mass plus the traffic load.",
+        "question": " The actual \u2018Take off Mass\u2019 is equivalent to:",
+        "answer": "Dry Operating Mass plus take off fuel and the traffic load.",
+        "choicethree": "Actual Landing Mass plus the take off fuel.",
+        "choicetwo": "Dry Operating Mass plus the take off fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "heavier than anticipated and the calculated safety speeds will be too high.",
+        "question": " Prior to departure an aircraft is loaded with 16500 litres of fuel at a fuel\ndensity of 780 kg/m?. This is entered into the load sheet as 16500 kg and\ncalculations are carried out accordingly. As a result of this error, the aircraft\nis\u2026",
+        "answer": "lighter than anticipated and the calculated safety speeds will be too high.",
+        "choicethree": "lighter than anticipated and the calculated safety speeds will be too low.",
+        "choicetwo": "heavier than anticipated and the calculated safety speeds will be too low.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "56200 kg.",
+        "question": " The Take off Mass of an aeroplane is 66700 kg which includes a traffic load\nof 14200 kg and a usable fuel load of 10500 kg. If the mass for the crew is 545\nkg, the Dry Operating Mass is\u2026",
+        "answer": "42000 kg.",
+        "choicethree": "42545 kg.",
+        "choicetwo": "41455 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "are the same value.",
+        "question": " The Zero Fuel Mass and the Dry Operating Mass\u2026",
+        "answer": "differ by the value of the traffic load mass.",
+        "choicethree": "differ by the mass of usable fuel.",
+        "choicetwo": "differ by the sum of the mass of usable fuel plus traffic load mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "14383 kg.",
+        "question": " \u201cGiven: Fuel volume: 3800 US Gallons Fuel density: 0.79 kg/l The fuel\nmass is:\u201d",
+        "answer": "11364 kg.",
+        "choicethree": "13647 kg.",
+        "choicetwo": "18206 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Basic Empty Mass.",
+        "question": " The traffic load is a part of the\u2026",
+        "answer": "Zero Fuel Mass.",
+        "choicethree": "Operating Mass.",
+        "choicetwo": "Dry Operating Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "10080 kg.",
+        "question": " \u201cAn aeroplane is performance limited to a landing mass of 54230 kg. The\nDry Operating Mass is 35000 kg. The Zero Fuel Mass is 52080 kg. If the take\noff mass is 64280 kg, the Traffic Load is\u2026\u201d",
+        "answer": "17080 kg.",
+        "choicethree": "29280 kg.",
+        "choicetwo": "12200 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "30580 kg",
+        "question": " \u201cAn aeroplane\u2019s weighing schedule indicates that the Basic Empty Mass is\n57320 kg. The Dry Operating Mass is 60120 kg. The Maximum Zero Fuel\nMass is given as 72100 kg. The Take off fuel is 18600 kg.What is the\nmaximum Traffic Load?\u201d",
+        "answer": "11980 kg",
+        "choicethree": "21400 kg",
+        "choicetwo": "14780 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "38 300 kg",
+        "question": " \u201cThe basic empty mass of an aircraft is 30 000 kg. The masses of the\nfollowing items are: catering: 300 kg safety and rescue material: nil fly\naway kit: nil crew inclusive crew baggage : 365 kg fuel at take off: 3 000\nkg unusable fuel: 120 kg passengers, baggage, cargo: 8 000 kg The Dry\nOperating Mass is:\u201d",
+        "answer": "30 665 kg",
+        "choicethree": "30 785 kg",
+        "choicetwo": "30 300 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the take off mass and the basic empty mass plus trip fuel.",
+        "question": " Traffic load is the difference between:",
+        "answer": "the take off mass and the operating mass.",
+        "choicethree": "the operating mass and the basic empty mass.",
+        "choicetwo": "the take off mass and the basic empty mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "6870 kg",
+        "question": " \u201cGiven: The take off mass of an aircraft is 8470 kg. Total fuel on board is\n1600 kg including 450 kg reserve fuel and 29 kg of unusable fuel. The traffic\nload is 770 kg. What is the Zero Fuel Mass is:\u201d",
+        "answer": "6899 kg",
+        "choicethree": "6420 kg",
+        "choicetwo": "6129 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2480 kg.",
+        "question": " \u201cAn aircraft is performance limited to a landing mass of 7550 kg. The Basic\nEmpty Mass is 5200 kg, the Dry Operating Mass is 5500 kg and the Zero Fuel\nMass is 5980 kg. If the take off mass is 7980 kg, the traffic load is\u2026\u201d",
+        "answer": "480 kg.",
+        "choicethree": "2000 kg.",
+        "choicetwo": "2780 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2000 kg",
+        "question": " \u201cGiven: Basic Empty Mass = 5300 kg Dry Operating Mass = 5500 kg\nZero Fuel Mass = 5980 kg Take off Mass = 7980 kg What is the traffic load?\u201d",
+        "answer": "480 kg",
+        "choicethree": "2480 kg",
+        "choicetwo": "2680 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Zero Fuel Mass.",
+        "question": " Take Off Mass minus Trip Fuel Mass results in the:",
+        "answer": "Landing Mass.",
+        "choicethree": "Taxi Mass.",
+        "choicetwo": "Reserve Fuel Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1050 kg",
+        "question": " \u201cAssume that the pilot decides to load 6500 kg and that the flight\nprogresses with no unforeseen circumstances. The Operational Flight Plan\nincludes the fuel figures listed below. What will be the Final Fuel on landing\nat the alternate aerodrome? Trip Fuel: 4200 kg Taxi Fuel: 230 kg\nContingency Fuel: 200 kg Alternate Fuel: 650 kg Final Reserve Fuel: 1050\nkg\u201d",
+        "answer": "1420 kg",
+        "choicethree": "1250 kg",
+        "choicetwo": "1450 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "9084 litres",
+        "question": " \u201c For this question use annex 031 011 rev. April 2008 or Loading Manual\nMRJT 1 Paragraph 4 For the medium range transport aeroplane, from the\nloading manual, determine the maximum total volume of fuel which can be\nloaded into the main wing tanks. conversion: 1 US GALLON = 3.785 LITRES \u201d",
+        "answer": "11347 litres",
+        "choicethree": "5673 litres",
+        "choicetwo": "20102 litres",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "6780 kg",
+        "question": " \u201cGiven the following information, calculate the Zero Fuel Mass. Take Off\nMass: 9000 kg Total fuel on board: 1900 kg Reserve fuel: 300 kg Unusable\nfuel: 20 kg Traffic load: 1000 kg\u201d",
+        "answer": "7120 kg",
+        "choicethree": "6100 kg",
+        "choicetwo": "7100 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "wing loaded trip fuel.",
+        "question": " On an aeroplane without central fuel tank, the maximum Zero Fuel Mass is\nrelated to:",
+        "answer": "the bending moment at the wing root.",
+        "choicethree": "variable equipment for the flight.",
+        "choicetwo": "Maximum Structural Take Off Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Maximum Landing Mass.",
+        "question": " Considering only structural limitations, on very short legs with minimum\ntake off fuel, the traffic load is normally limited by:",
+        "answer": "Maximum Zero Fuel Mass.",
+        "choicethree": "Actual landing mass.",
+        "choicetwo": "Maximum Take off Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The Maximum Zero Fuel Mass plus the Take off Mass.",
+        "question": " Considering only structural limitations, on long distance flights at the\naeroplane\u2019s maximum range , the traffic load is normally limited by:",
+        "answer": "The Maximum Take off Mass.",
+        "choicethree": "The Maximum Zero Fuel Mass.",
+        "choicetwo": "The Maximum Landing Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the Take off Mass minus the wing fuel mass.",
+        "question": " The Zero Fuel Mass of an aeroplane is always:",
+        "answer": "the Take off Mass minus the mass of take off fuel.",
+        "choicethree": "the Maximum Take off Mass minus the take off fuel mass.",
+        "choicetwo": "the Take off Mass minus the fuselage fuel mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The maximum mass authorized for a certain aeroplane not including traffic load and fuel\nload.",
+        "question": " The term \u2018Maximum Zero Fuel Mass\u2019 consists of:",
+        "answer": "The maximum permissible mass of an aeroplane with no usable fuel.",
+        "choicethree": "The maximum mass for some aeroplanes including the fuel load and the traffic load.",
+        "choicetwo": "The maximum mass authorized for a certain aeroplane not including the fuel load and\noperational items.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Basic Empty Mass plus the fuel loaded.",
+        "question": " The actual \u2018Zero Fuel Mas\u2019 is equal to the:",
+        "answer": "Dry Operating Mass plus the traffic load.",
+        "choicethree": "Operating Mass plus all the traffic load.",
+        "choicetwo": "Actual Landing Mass plus trip fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "strength of the fuselage.",
+        "question": " The Maximum Zero Fuel Mass is a mass limitation for the:",
+        "answer": "strength of the wing root.",
+        "choicethree": "allowable load exerted upon the wing considering a margin for fuel tanking.",
+        "choicetwo": "total load of the fuel imposed upon the wing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "traffic load, unusable fuel and crew standard mass.",
+        "question": " The Maximum Zero Fuel Mass is a structural limiting mass. It is made up of\nthe aeroplane Dry Operating Mass plus\u2026",
+        "answer": "traffic load.",
+        "choicethree": "unusable and crew standard mass.",
+        "choicetwo": "traffic load and crew standard mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a variable value which is governed by the traffic load carried.",
+        "question": " For a particular aeroplane, the structural maximum mass without any fuel\non board, other than unusable quantities, is:",
+        "answer": "a fixed value which is stated in the Aeroplane Operating Manual.",
+        "choicethree": "a fixed value which will limit the amount of fuel carried.",
+        "choicetwo": "a variable value which may limit the traffic load carried.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a value which varies with airfield temperature and altitude. Corrections are listed in the\nFlight Manual.",
+        "question": " The maximum certificated taxi or ramp mass is that mass to which an\naeroplane may be loaded prior to engine start. It is:",
+        "answer": "a fixed value which is listed in the Flight Manual.",
+        "choicethree": "a value which is only affected by the outside air temperature. Corrections are calculated\nfrom data given in the Flight Manual.",
+        "choicetwo": "a value which varies only with airfield altitude. Standard corrections are listed in the Flight\nManual.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "maximum regulated take off mass.",
+        "question": " The maximum mass to which an aeroplane may be loaded, prior to engine\nstart, is:",
+        "answer": "maximum certificated taxi ramp mass.",
+        "choicethree": "maximum regulated taxi ramp mass.",
+        "choicetwo": "maximum certificated take off mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "tyre speed and temperature limitations.",
+        "question": " The maximum taxi ramp mass is governed by:",
+        "answer": "structural considerations.",
+        "choicethree": "taxi distance to take off point.",
+        "choicetwo": "bearing strength of the taxiway pavement.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "governed by the traffic load to be carried.",
+        "question": " The Maximum Zero Fuel Mass is:",
+        "answer": "a structural limit listed in the Flight Manual as a fixed value.",
+        "choicethree": "governed by the CG limits.",
+        "choicetwo": "tabulated in the Flight Manual against arguments of airfield elevation and temperature.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "zero fuel mass on landing with a specific crosswind component defined in the Operations\nManual.",
+        "question": " The Maximum Structural Landing Mass means the maximum permissible\u2026",
+        "answer": "total aeroplane mass upon landing under normal circumstances.",
+        "choicethree": "total aeroplane mass on landing with a specific crosswind component defined in the\nOperations Manual.",
+        "choicetwo": "zero fuel mass on landing under normal circumstances.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The Maximum Landing Mass as determined by the aircraft manufacturer.",
+        "question": " \u201cWhich of the following statements best describes the \u201c\u201dRegulated\nLanding Mass\u201d\u201d?\u201d",
+        "answer": "The lowest of the Performance Limited Landing Mass and Structural Limited Landing\nMass.",
+        "choicethree": "The greatest of the Performance Limited Landing Mass and Structural Limited Landing\nMass.",
+        "choicetwo": "The Maximum Landing Mass as approved by the aircraft\u2019s State of Registration.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "maximum permissible total aeroplane mass at the start of the take off run.",
+        "question": " The Performance Limited Take Off Mass PLTOM is defined as the\u2026",
+        "answer": "take off mass subject to departure aerodrome limitations.",
+        "choicethree": "mass subject to the landing aerodrome limitations.",
+        "choicetwo": "maximum permissible mass of an aeroplane but excluding fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Maximum Take Off Mass allowed by European Commission Regulations.",
+        "question": " \u201cWhat is the definition of \u201c\u201dRegulated Take Off Mass\u201d\u201d? It is the\u2026\u201d",
+        "answer": "lower of the Performance Limited Take Off Mass and the Maximum Structural Take Off\nMass.",
+        "choicethree": "higher of the Performance Limited Take Off Mass and the Maximum Structural Take Off\nMass.",
+        "choicetwo": "Maximum Certified Take Off Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Maximum Structural Landing Mass allowed by European Commission Regulations.",
+        "question": " \u201cWhat is the definition of \u201c\u201dRegulated Landing Mass\u201d\u201d? It is the\u2026\u201d",
+        "answer": "lower of the Performance Limited Landing Mass and the Maximum Structural Landing\nMass.",
+        "choicethree": "Regulated Take Off Mass minus the actual fuel consumed during the flight.",
+        "choicetwo": "higher of the Performance Limited Landing Mass and the Maximum Structural Landing\nMass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "32 kg",
+        "question": " \u201cThe floor limit of an aircraft cargo hold is 5 000 N/m?. It is planned to\nload up a cubic container measuring 0.4 m of side. It \u2018s maximum gross\nmass must not exceed: assume g = 10 m/s? \u201d",
+        "answer": "80 kg",
+        "choicethree": "800 kg",
+        "choicetwo": "320 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "G forces applicable on the floor, complying with the certification requirements of CS 25.",
+        "question": " \u201c\u201d\u201dMaximum Floor Load\u201d\u201d is defined as the maximum\u2026\u201d",
+        "answer": "load per unit of area.",
+        "choicethree": "traffic load allowed in the cargo holds.",
+        "choicetwo": "G forces applicable on the floor, complying with the certification requirements of CS 23.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "48 000 kg",
+        "question": " \u201cGiven the following: Maximum structural take off mass: 48 000 kg\nMaximum structural landing mass: 44 000 kg Maximum zero fuel mass: 36\n000 kg Taxi fuel: 600 kg Contingency fuel: 900 kg Alternate fuel: 800 kg\nFinal reserve fuel: 1 100 kg Trip fuel: 9 000 kg The actual TOM can never be\nhigher than:\u201d",
+        "answer": "47 800 kg",
+        "choicethree": "53 000 kg",
+        "choicetwo": "48 400 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "120 900 kg.",
+        "question": " \u201cGiven that: Maximum structural take off mass: 146 000 kg Maximum\nstructural landing mass: 93 900 kg Maximum Zero Fuel Mass: 86 300 kg\nTrip fuel: 27 000 kg Taxi fuel: 1 000 kg Contingency fuel: 1350 kg\nAlternate fuel: 2650 kg Final reserve fuel: 3000 kg Determine the maximum\nactual take off mass in order not to exceed the given limits:\u201d",
+        "answer": "120 300 kg.",
+        "choicethree": "121 300 kg.",
+        "choicetwo": "146 000 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "120 300 kg",
+        "question": " \u201cGiven: Maximum structural take off mass = 146 900 kg Maximum\nstructural landing mass = 93 800 kg Maximum Zero Fuel Mass = 86 400 kg\nTrip fuel = 27 500 kg Block fuel = 35 500 kg Engine starting and taxi fuel = 1\n000 kg The Maximum Take off Mass is equal to:\u201d",
+        "answer": "120 900 kg",
+        "choicethree": "121 300 kg",
+        "choicetwo": "113 900 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2809 lb",
+        "question": " \u201cDetermine the Take off Mass for the following single engine aeroplane.\nGiven: Basic Empty Mass: 1799 lb Pilot + Front seat passenger: 300 lb\nCargo Mass: 350 lb Ramp Fuel = Block Fuel: 60 Gal. Trip Fuel: 35 Gal. Fuel\ndensity: 6 lb/Gal. Taxi Fuel: 10 lb\u201d",
+        "answer": "2799 lb",
+        "choicethree": "2534 lb",
+        "choicetwo": "2449 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "MZFM = Traffic load + DOM",
+        "question": " \u201cWith respect to aeroplane loading in the planning phase, which of the\nfollowing statements is always correct? LM = Landing Mass TOM = Take off\nMass MTOM = Maximum Take off Mass ZFM = Zero Fuel Mass MZFM =\nMaximum Zero Fuel Mass DOM = Dry Operating Mass\u201d",
+        "answer": "LM = TOM Trip Fuel",
+        "choicethree": "MTOM = ZFM + full tank fuel mass",
+        "choicetwo": "Reserve Fuel = TOM Trip Fuel",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "77200 kg and 22200 kg.",
+        "question": " \u201cGiven an aeroplane with: Maximum Structural Landing Mass: 68000 kg\nMaximum Zero Fuel Mass: 70200 kg Maximum Structural Take off Mass:\n78200 kg Dry Operating Mass: 48000 kg Scheduled trip fuel: 7000 kg\nReserve fuel: 2800 kg Assuming performance limitations are not restricting,\nthe maximum permitted take off mass and maximum traffic load are\nrespectively:\u201d",
+        "answer": "75000 kg and 17200 kg.",
+        "choicethree": "75000 kg and 20000 kg.",
+        "choicetwo": "77200 kg and 19400 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "125 500 kg and 21500 kg.",
+        "question": " \u201cGiven an aeroplane with: Maximum Structural Landing Mass: 125 000 kg\nMaximum Zero Fuel Mass: 108 500 kg Maximum Structural Take off Mass: 155\n000 kg Dry Operating Mass: 82000 kg Scheduled trip fuel: 17000 kg\nReserve fuel: 5000 kg Assuming performance limitations are not restricting,\nthe maximum permitted take off mass and maximum traffic load are\nrespectively:\u201d",
+        "answer": "130 500 kg and 26500 kg.",
+        "choicethree": "125 500 kg and 26500 kg.",
+        "choicetwo": "130 500 kg and 31500 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "15200 kg",
+        "question": " \u201cThe following data applies to a planned flight. Dry Operating Mass: 34900\nkg Performance limited Take Off Mass: 66300 kg Performance limited\nLanding Mass: 55200 kg Maximum Zero Fuel Mass: 53070 kg Fuel required\nat ramp: Taxi fuel: 400 kg Trip fuel: 8600 kg Contingency fuel: 430 kg\nAlternate fuel: 970 kg Final reserve fuel: 900 kg Traffic load: 16600 kg Fuel\ncosts at the departure airfield are such that it is decided to load the maximum\nfuel quantity possible. The total fuel ramp fuel which may be safely loaded\nprior to departure is:\u201d",
+        "answer": "12700 kg",
+        "choicethree": "13230 kg",
+        "choicetwo": "10730 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "39 105 kg.",
+        "question": " \u201cAn aeroplane is to depart from an airfield at a take off mass of 30 2550 kg.\nFuel on board at take off including contingency and alternate of 19 450 kg is\n121 450 kg. The Dry Operating Mass is 161 450 kg. The traffic load will be\u2026\u201d",
+        "answer": "19 650 kg.",
+        "choicethree": "141 100 kg.",
+        "choicetwo": "121 450 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "25800 kg.",
+        "question": " \u201cGiven: Basic Empty Mass: 61300 kg Special operational equipment:\n1200 kg Crew: 1100 kg Take off fuel: 43800 kg If the Take off Mass is\n132000 kg the Traffic Load will be:\u201d",
+        "answer": "24600 kg.",
+        "choicethree": "26900 kg.",
+        "choicetwo": "25700 kg.",
+        "source": "ECQB question bank"
+    }
+]

@@ -1,0 +1,2603 @@
+[
+    {
+        "choiceone": "An airborne station forming part of the aeronautical fixed telecommunication network\nAFTN.",
+        "question": " \u201cWhat does the term \u201c\u201daeronautical station\u201d\u201d mean?\u201d",
+        "answer": "A station in the aeronautical mobile service located on land or, in certain instances, on\nboard of a ship or on a platform at sea.",
+        "choicethree": "Any station established to exchange radiotelephony communications.",
+        "choicetwo": "A station in the aeronautical telecommunication service located on land or on board of an\naircraft to exchange radiotelephony communications.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A transmission of messages relating to enroute weather information which may affect the\nsafety of aircraft operations that is not addressed to a specific station or stations.",
+        "question": " \u201cWhat does the term \u201c\u201dblind transmission\u201d\u201d mean?\u201d",
+        "answer": "A transmission from one station to another station in circumstances where twoway\ncommunication cannot be established but it is believed that the called station is able to\nreceive the transmission.",
+        "choicethree": "A transmission of information relating to air navigation that is not addressed to a specific\nstation or stations.",
+        "choicetwo": "A transmission where no reply is required from the receiving station.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "oneway communication and thus duplex.",
+        "question": " Airground communication is considered to be\u2026",
+        "answer": "twoway communication and thus duplex.",
+        "choicethree": "twoway communication and thus simplex.",
+        "choicetwo": "oneway communication and thus simplex.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Oneway communication from aircraft to stations or locations on the surface of the Earth.",
+        "question": " \u201cWhat does the term \u201c\u201dsimplex communication\u201d\u201d mean?\u201d",
+        "answer": "Communication between two stations which takes place in one direction at a time.",
+        "choicethree": "Any transmission, emission, or reception of signs, signals, writing, images, and sounds.",
+        "choicetwo": "Communication between two stations that can take place in both directions\nsimultaneously.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Communication relating to air navigation that is for all aircraft and stations within range.",
+        "question": " \u201cWhat does the term \u201c\u201dduplex communication\u201d\u201d mean?\u201d",
+        "answer": "Communication between two stations that can take place in both directions\nsimultaneously.",
+        "choicethree": "Oneway communication from aircraft to stations or locations on the surface of the Earth.",
+        "choicetwo": "Oneway communication from stations or locations on the surface of the Earth to aircraft.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 3, 4, and 6",
+        "question": " \u201cWhich of the items listed below are characteristics of interpilot airtoair\ncommunication?1. It is a twoway communication.2. It has a specific\ndesignated channel.3. It is used over remote areas.4. It can be used on any\nVHF frequency.5.It is used where circumstances prevent the establishment of\ntwoway communication.6. It is used to exchange operational information.\u201d",
+        "answer": "1, 2, 3, and 6",
+        "choicethree": "2, 4, 5, and 6",
+        "choicetwo": "1, 2, 4, and 5",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Transponder mandatory area",
+        "question": " What does the abbreviation TMA stand for?",
+        "answer": "Terminal control area",
+        "choicethree": "Telecommunication media for aviation",
+        "choicetwo": "Terminal with medical assistance",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "only upon prior request.",
+        "question": " The abbreviation HJ indicates that the facility or service operates\u2026",
+        "answer": "from sunrise to sunset.",
+        "choicethree": "24hours.",
+        "choicetwo": "during night time.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Aircraft Identification Surveillance",
+        "question": " What does the abbreviation AIS stand for?",
+        "answer": "Aeronautical Information Services",
+        "choicethree": "Approach Intermediate Segment",
+        "choicetwo": "Aerodrome Information System",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Planned Aircraft Personnel Instructions",
+        "question": " What does the abbreviation PAPI mean?",
+        "answer": "Precision Approach Path Indicator",
+        "choicethree": "Precise Aircraft Power Indications",
+        "choicetwo": "Perform Aerodrome Pattern if Instructed",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "CTA.",
+        "question": " \u201cWhich abbreviation is used for the term \u201c\u201dcontrol zone\u201d\u201d?\u201d",
+        "answer": "CTR.",
+        "choicethree": "CTZ.",
+        "choicetwo": "CZ.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Automatic flight information service.",
+        "question": " \u201cWhat does the abbreviation \u201c\u201dAFIS\u201d\u201d mean?\u201d",
+        "answer": "Aerodrome flight information service.",
+        "choicethree": "Aerodrome flashing identification signal.",
+        "choicetwo": "Aeronautical flight information system.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Flight information radar.",
+        "question": " \u201cWhat does the abbreviation \u201c\u201dFIR\u201d\u201d mean?\u201d",
+        "answer": "Flight information region.",
+        "choicethree": "Flow information received.",
+        "choicetwo": "Flight information required.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "COUT.",
+        "question": " \u201cWhich abbreviation is used for \u201c\u201dCoordinated universal time\u201d\u201d?\u201d",
+        "answer": "UTC.",
+        "choicethree": "CUT.",
+        "choicetwo": "GMT.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Visual Flight Regulations.",
+        "question": " \u201cThe abbreviation \u201c\u201dVFR\u201d\u201d stands for\u2026\u201d",
+        "answer": "Visual Flight Rules.",
+        "choicethree": "Visual Frequency Range.",
+        "choicetwo": "Visual Flight Range.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "True bearing from the station.",
+        "question": " What does QDM mean?",
+        "answer": "Magnetic heading to the station no wind.",
+        "choicethree": "True heading to the station no wind.",
+        "choicetwo": "Magnetic bearing from the station.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Magnetic bearing from the station.",
+        "question": " What does QTE mean?",
+        "answer": "True bearing from the station.",
+        "choicethree": "Magnetic heading to the station.",
+        "choicetwo": "True heading to the station no wind.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "True heading to the station.",
+        "question": " What does QDR mean?",
+        "answer": "Magnetic bearing from the station.",
+        "choicethree": "True bearing from the station.",
+        "choicetwo": "Magnetic heading to the station no wind.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QFE.",
+        "question": " \u201cWhat is the Qcode for \u201c\u201dmagnetic bearing from the station\u201d\u201d?\u201d",
+        "answer": "QDR.",
+        "choicethree": "QTE.",
+        "choicetwo": "QDM.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QSY",
+        "question": " \u201cWhich Qcode stands for: \u201c\u201dWill you indicate the TRUE track to reach\nyou?\u201d\u201d\u201d",
+        "answer": "QUJ",
+        "choicethree": "QGE",
+        "choicetwo": "QFU",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QGH.\u201d\u201d\u201d",
+        "question": " As the pilot of GACME, you need to know your magnetic bearing from the\naerodrome at Karlsgrab. What message should you transmit to the aerodrome\nATS unit?",
+        "answer": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QDR.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QNH.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QDM.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QDM",
+        "question": " You suspect that the FMS may be affected by erroneous inputs from some\nreceivers. To confirm your position you propose to plot true bearings from two\nradio stations with VDF facilities. What should you request from each station?",
+        "answer": "QTE",
+        "choicethree": "QNH",
+        "choicetwo": "QDR",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QDM.\u201d\u201d\u201d",
+        "question": " As the pilot of GACME, you need to know your true bearing from the\naerodrome at Karlsgrab. What message should you transmit to the aerodrome\nATS unit?",
+        "answer": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QTE.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QDR.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QGH.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QTE.\u201d\u201d\u201d",
+        "question": " As the pilot of GACME, you need to know your magnetic track to the\naerodrome at Karlsgrab. What message should you transmit to the aerodrome\nATS unit?",
+        "answer": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QDM.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dKarlsgrab Homer, Golf Alfa Charlie Mike Echo request QDR.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dKarlsgrab Approach, Golf Alfa Charlie Mike Echo request QFE.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QBI",
+        "question": " If you are requested to report your height, to which Qcodesetting would\nyou refer?",
+        "answer": "QFE",
+        "choicethree": "QDM",
+        "choicetwo": "QNH",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QNJ",
+        "question": " Which Qcode is used to report altitude?",
+        "answer": "QNH",
+        "choicethree": "QFF",
+        "choicetwo": "QFE",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QTE",
+        "question": " \u201cWhat is the Qcode for \u201c\u201dmagnetic heading to the station no wind?\u201d",
+        "answer": "QDM",
+        "choicethree": "QNE",
+        "choicetwo": "QDR",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QDR",
+        "question": " \u201cWhat is the Qcode for \u201c\u201dtrue bearing from the station\u201d\u201d?\u201d",
+        "answer": "QTE",
+        "choicethree": "QDM",
+        "choicetwo": "QFE",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QFE and QDM",
+        "question": " Which of the following Q codes are used to communicate pressure settings\nin RTF airground communications?",
+        "answer": "QFE and QNH",
+        "choicethree": "QNH and QDR",
+        "choicetwo": "QDM and QDR",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Urgency",
+        "question": " \u201c\u201d\u201dOOIMC, Lille Tower, number 2, turn right heading 050 for delaying\naction.\u201d\u201dWhat type of message is this?\u201d",
+        "answer": "Flight safety",
+        "choicethree": "Direction finding",
+        "choicetwo": "Flight regularity",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 6, 3, 5, 4, 2.",
+        "question": " \u201cICAO Annex 10, Aeronautical Telecommunications, establishes different\ncategories of airground messages. What is their order of priority?1. Distress\nmessages2. Flight regularity messages3. Flight safety messages4. Messages\nrelated to direction finding5. Meteorological messages6. Urgency messages\u201d",
+        "answer": "1, 6, 4, 3, 5, 2.",
+        "choicethree": "1, 3, 6, 2, 5, 4.",
+        "choicetwo": "1, 6, 3, 4, 5, 2.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "EMERGENCY",
+        "question": " Each category of airground radio telecommunication messages is\nassociated with specific message types. Which of the following is a specific\nexample of an urgency message?",
+        "answer": "PAN PAN",
+        "choicethree": "MAYDAY",
+        "choicetwo": "LEVEL OFF",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "a flight safety message.",
+        "question": " A message concerning aircraft parts and material urgently required is\u2026",
+        "answer": "a flight regularity message.",
+        "choicethree": "an urgency message.",
+        "choicetwo": "a flight security message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "messages relating to direction finding.",
+        "question": " Flight safety messages are\u2026",
+        "answer": "air traffic control messages.",
+        "choicethree": "messages concerning the safety of an aircraft, a vessel, any other vehicle or a person.",
+        "choicetwo": "operation messages concerning nonroutine landings.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "class B message.",
+        "question": " A message concerning an aircraft being threatened by grave and imminent\ndanger, requiring immediate assistance is called\u2026",
+        "answer": "distress message.",
+        "choicethree": "urgency message.",
+        "choicetwo": "flight safety message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "a message relating to direction finding.",
+        "question": " \u201cThe message addressed to an Area Control Centre \u201c\u201drequest radar\nvectors to circumnavigate adverse weather\u201d\u201d is\u2026\u201d",
+        "answer": "a flight safety message.",
+        "choicethree": "a meteorological message.",
+        "choicetwo": "an urgency message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "flight regularity messages.",
+        "question": " Air traffic control messages clearances, instructions, etc. belong to the\ncategory of\u2026",
+        "answer": "flight safety messages.",
+        "choicethree": "class B messages.",
+        "choicetwo": "service messages.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "a flight regularity message.",
+        "question": " \u201cThe clearance \u201c\u201dcleared for immediate takeoff runway 03?\u201d is\u2026\u201d",
+        "answer": "a flight safety message.",
+        "choicethree": "an urgency message.",
+        "choicetwo": "an unauthorized message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201csame as \u201c\u201dlatest QNH 1018?\u201d.\u201d",
+        "question": " \u201cThe priority of the pilot`s message \u201c\u201drequest QDM\u201d\u201d is\u2026\u201d",
+        "answer": "\u201cgreater than \u201c\u201dturn left heading\u2026\u201d\u201d.\u201d",
+        "choicethree": "\u201cless than \u201c\u201drequest climb to flight level\u2026\u201d\u201d.\u201d",
+        "choicetwo": "\u201cless than \u201c\u201ddescend to flight level\u2026\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cthe same as \u201c\u201dGCD request QDM\u201d\u201d.\u201d",
+        "question": " \u201cYou receive the following instruction: \u201c\u201dGCD runway 27 cleared for\ntakeoff\u201d\u201d. The priority is\u2026\u201d",
+        "answer": "\u201cthe same as \u201c\u201dGCD leave control zone via November\u201d\u201d.\u201d",
+        "choicethree": "\u201chigher than \u201c\u201dGCD line up runway 27?\u201d.\u201d",
+        "choicetwo": "\u201cless than \u201c\u201dGCD taxi to holding point runway 27?\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Flight regularity message, distress message, meteorological message.",
+        "question": " What is the order of priority of the following messages in the aeronautical\nmobile service?",
+        "answer": "Flight safety message, meteorological message, flight regularity message.",
+        "choicethree": "Meteorological message, direction finding message, flight safety message.",
+        "choicetwo": "Flight safety message, direction finding message, urgency message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Meteorological message, direction finding message, flight regularity message.",
+        "question": " What is the order of priority of the following messages in the aeronautical\nmobile service?",
+        "answer": "Distress message, urgency message, direction finding message.",
+        "choicethree": "Distress message, flight safety message, urgency message.",
+        "choicetwo": "Direction finding message, distress message, urgency message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Yes, because this is information for a representative of the aircraft`s operating agency\nand may be relayed by the ATSU.",
+        "question": " \u201cPrior to commencing the approach, the pilot of an aircraft says to the Air\nTraffic Services Unit ATSU at the planned destination aerodrome:\u201d\u201dPlease, call\na taxi for us. We will arrive on schedule at 10:45.\u201d\u201dCan this be considered a\nFlight Regularity Message?\u201d",
+        "answer": "No, because individual requirements of passengers or crew shall NOT be admissible in\nthis type of message.",
+        "choicethree": "No, because this type of message can only be passed once the aircraft is on the ground\nand passed onto the DELIVERY controller.",
+        "choicetwo": "Yes, provided the ATSU has responsibility for ground handling services at the planned\ndestination aerodrome.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cgreater than \u201c\u201dcaution, construction work left of taxiway\u201d\u201d.\u201d",
+        "question": " \u201cThe priority of the instruction \u201c\u201dtaxi to runway 05?\u201d is\u2026\u201d",
+        "answer": "\u201cthe same as \u201c\u201dlineup runway 07 and wait\u201d\u201d.\u201d",
+        "choicethree": "\u201cless than \u201c\u201drunway 07 cleared to land\u201d\u201d.\u201d",
+        "choicetwo": "\u201cgreater than \u201c\u201dtransmit for QDM\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Urgency, Flight safety, Direction finding, Meteorological.",
+        "question": " Which option correctly lists, in descending order of priority, the message\ncategories handled by the aeronautical mobile service?",
+        "answer": "Urgency, Direction finding, Flight safety, Meteorological.",
+        "choicethree": "Urgency, Flight Safety, Meteorological, Direction finding.",
+        "choicetwo": "Flight safety, Urgency, Direction finding, Meteorological.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Any time it is a call sign or instruction to proceed directly to the specified waypoint.",
+        "question": " When should words be spelt out according to the Radiotelephony Spelling\nAlphabet in a radio transmission?",
+        "answer": "If the spelling of proper names, service abbreviations, and words is doubtful.",
+        "choicethree": "Any time it is a waypoint or VOR.",
+        "choicetwo": "When the crew is unfamiliar with the area.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Hector Bravo Fox Papa Tango",
+        "question": " \u201cWhat is the correct letter code for the call sign \u201c\u201dHBFPT\u201d\u201d?\u201d",
+        "answer": "Hotel Bravo Foxtrot Papa Tango",
+        "choicethree": "Hector Bravo Foxtrot Papa Tango",
+        "choicetwo": "Hotel Bravo Fox Papa Tango",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Using the Morse Codes.",
+        "question": " How shall a pilot ask for a QFE ?",
+        "answer": "Normally speaking using the constituent letters.",
+        "choicethree": "Normally speaking the letters as a complete word.",
+        "choicetwo": "Using the spelling phoneticalphabet.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Hotel Bravo India Victor Charlie.",
+        "question": " What is the correct way of spelling out HBJYC in a radio message?",
+        "answer": "Hotel Bravo Juliett Yankee Charlie.",
+        "choicethree": "Hotel Bravo Juliett India Kilo.",
+        "choicetwo": "Hotel Bravo India Yankee Charlie.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Hotel Bravo Foxy Romeo Oscar",
+        "question": " What is the phonetic spelling of HBFRO?",
+        "answer": "Hotel Bravo Foxtrot Romeo Oscar",
+        "choicethree": "Hotel Bravo Fox Roma Olka",
+        "choicetwo": "Hector Brazil Foxtrot Romeo Oscar",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Since all words used in radiotelephony are clear, it is needless to spell them out.",
+        "question": " When should words be spelt out in radiotelephony?",
+        "answer": "Whenever the spelling of proper names, service abbreviations and words is doubtful.",
+        "choicethree": "Whenever so requested by the responsible aeronautical reporting and service office.",
+        "choicetwo": "Words, names and abbreviations must be spelt out unless exempted to do so.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QNH 1009 DCURE",
+        "question": " \u201cDCURE receives the following information from the Tower:\u201d\u201dRunway10 in\nuse, wind 110 degrees 4 knots, cloud and visibility OK, QNH 1009,temperature\n6 degrees, dew point2 degrees\u201d\u201dWhat is the correct readback?\u201d",
+        "answer": "Runway 10 QNH 1009 DRE",
+        "choicethree": "Runway 10 QNH 1009",
+        "choicetwo": "Runway 10 DCURE",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cThe message was preceded by: \u201c\u201dFPO, ready for immediate departure\u201d\u201d. Following the\nmessage, the pilot\u2019s read back is: \u201c\u201dBehind the Airbus, lining up and waiting runway 26\nbehind, FPO\u201d\u201d.\u201d",
+        "question": " \u201cA pilot is departing from Lille, in FGTPO, where runways 26 and 20 are in\nuse. The pilot receives the following message: \u201c\u201dFPO, behind the landing\nAirbus, line up and wait runway 26 behind\u201d\u201d.Which one of the following is\ncorrect?\u201d",
+        "answer": "\u201cThe message was preceded by: \u201c\u201dFPO, report the Airbus on final in sight\u201d\u201d and the pilot\u2019s\nreply \u201c\u201dFPO, Airbus in sight\u201d\u201d. Following the message, the pilot\u2019s read back is: \u201c\u201dBehind the\nAirbus, lining up and waiting runway 26 behind, FPO\u201d\u201d.\u201d",
+        "choicethree": "\u201cThe pilot\u2019s read back is: \u201c\u201dBehind the Airbus, lining up and waiting, FPO\u201d\u201d.\u201d",
+        "choicetwo": "\u201cThe message was preceded by: \u201c\u201dFPO, report the Airbus on final in sight\u201d\u201d and the pilot\u2019s\nreply \u201c\u201dFPO, Airbus in sight\u201d\u201d. Following the message, the pilot\u2019s read back is: \u201c\u201dBehind the\nAirbus, lining up and waiting, FPO\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "No, if the content of the ATC clearance is clear and no confusion is likely to arise.",
+        "question": " Shall an ATC route clearance always be read back?",
+        "answer": "Yes, unless authorized otherwise by theATS authority concerned.",
+        "choicethree": "No, if the communication channel is overloaded.",
+        "choicetwo": "No, if the ATC route clearance is transmitted in a published form e.g. Standard Instrument\nDeparture Route/SID.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Roger.",
+        "question": " \u201cAn aircraft is instructed to hold short of the runwayinuse. What is the\ncorrect phraseology to indicate it will follow this instruction?\u201d",
+        "answer": "Holding short.",
+        "choicethree": "Will stop before.",
+        "choicetwo": "Wilco.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Straight ahead, 2500 feet right turn, wind west 6 knots, cleared for takeoff, XBC.",
+        "question": " \u201cCherokee XYABC receives the following instruction: \u201c\u201dXBC, climb straight\nahead until 2500 feet before turning right, wind 270 degrees 6 knots, cleared\nfor takeoff\u201d\u201d. What is the correct read back?\u201d",
+        "answer": "Straight ahead, at 2500 feet right turn, cleared for takeoff, XBC.",
+        "choicethree": "Right turn after 2500, roger, XBC.",
+        "choicetwo": "Wilco, cleared for takeoff, XBC.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cWith the word \u201c\u201dwilco\u201d\u201d.\u201d",
+        "question": " How should a pilot terminate the readback of an ATC clearance?",
+        "answer": "With his own aircraft call sign.",
+        "choicethree": "With the ATC ground station call sign.",
+        "choicetwo": "\u201cWith the word \u201c\u201droger\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Time check, runwayinuse, altimeter settings, level instructions, SSR codes.",
+        "question": " Which elements of instructions or information shall always be read back?",
+        "answer": "Runwayinuse, altimeter settings, SSR codes, level instructions, heading and speed\ninstructions.",
+        "choicethree": "Surface wind, visibility, ground temperature, runwayinuse, altimeter settings, heading and\nspeed instructions.",
+        "choicetwo": "Runwayinuse, visibility, surface wind, heading instructions, altimeter settings.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dTURNING RIGHT, LEAVING CONTROL ZONE VIA ROUTE ECHO, GCD.\u201d\u201d\u201d",
+        "question": " \u201cWhat is the correct way of reading back the following\nclearance?\u201d\u201dGABCD, WHEN AIRBORNE, TURN RIGHT, LEAVE CONTROL\nZONE VIA ROUTE ECHO.\u201d\u201d\u201d",
+        "answer": "\u201c\u201d\u201dRIGHT TURN VIA ROUTE ECHO, GABCD.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dWHEN AIRBORNE RIGHT TURN, ROUTE ECHO, GCD.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dAFTER TAKEOFF TURNING RIGHT, GABCD.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "AFTER THE LANDING AIRBUS, VIA SIERRA 1, CLEARED TO CROSS RUNWAY 05\nLEFT, BIGJET 544.",
+        "question": " \u201cTaxiing to the departure runway, ATC instructs you to hold short of a\nparallel runway at intersection Sierra 1 due to landing traffic.\u201d\u201dBIGJET 544,\nBEHIND THE LANDING A319, VIA SIERRA 1, CROSS RUNWAY 05 LEFT,\nBEHIND\u201d\u201dYour read back is\u2026\u201d",
+        "answer": "BEHIND THE LANDING A319, VIA SIERRA 1, CROSSING RUNWAY 05 LEFT, BEHIND,\nBIGJET 544.",
+        "choicethree": "BEHIND THE LANDING AIRCRAFT, VIA SIERRA 1 CROSSING RUNWAY 05 LEFT,\nBIGJET 544.",
+        "choicetwo": "LINING UP RUNWAY 05 LEFT AND REPORTING BEHIND THE LANDING A319,\nBIGJET 544.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "3 and 4",
+        "question": " \u201cFor which of the following clearances is a read back mandatory?1.\n\u201c\u201dBIGJET 133, cleared via EPSOM two Charlie SID.\u201d\u201d2. \u201c\u201dBIGJET 157, cleared\nto start, temperature 13.\u201d\u201d3. \u201c\u201dBIGJET 566, traffic crossing 8 miles ahead.\u201d\u201d4.\n\u201c\u201dBIGJET 889, climb now flight level 170.\u201d\u201d\u201d",
+        "answer": "1 and 4",
+        "choicethree": "1 and 2",
+        "choicetwo": "2 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Advice SSR.",
+        "question": " What is the correct phraseology to determine the capability of the SSR\nequipment of an aircraft?",
+        "answer": "Advise Transponder Capability.",
+        "choicethree": "Report SSR Capability.",
+        "choicetwo": "Report Transponder Capability.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c1. Transponder Bravo2. Altimeter 1008 altitude 2000ft3. Left immediately heading 050\u201d",
+        "question": " \u201cIn contact with a radar Air Traffic Services unit, an aircraft receives the\nthree following messages call signs are omitted.Which option lists correct\nresponses to all of these messages?1. \u201c\u201dAdvise type of transponder\ncapability\u201d\u201d2. \u201c\u201dCheck altimeter setting and confirmlevel\u201d\u201d3. \u201c\u201dTurn left\nimmediately heading 050 to avoid traffic 12 o\u2019clock 3 miles\u201d\u201d\u201d",
+        "answer": "\u201c1. Transponder Sierra2. Altimeter 1008 altitude 2000ft3. Left heading 050\u201d",
+        "choicethree": "\u201c1. Transponder Charlie2. Altimeter 1008 flight level 1103. Left immediately 050\u201d",
+        "choicetwo": "\u201c1. Transponder Alpha2. Altimeter 1008 flight level 1103. Left immediately 050\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Heading 45 at 2500 feet.",
+        "question": " An aircraft is flying northeast at 2500 feet. TOWER requests heading and\nlevel. What is the correct response?",
+        "answer": "Heading 045 at 2500 feet.",
+        "choicethree": "045 and 2500.",
+        "choicetwo": "Heading northeast at level 25.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Standby on frequency 123.4 MHz.",
+        "question": " \u201cWhat does the phrase \u201c\u201dSquawk 1234?\u201d mean?\u201d",
+        "answer": "Select code 1234 on the SSR transponder.",
+        "choicethree": "Make a test transmission on 123.4 MHz.",
+        "choicetwo": "Give a short count for DF direction finder.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "XBC should operate the IDENTbutton.",
+        "question": " \u201cRADAR informs aircraft XBC: \u201c\u201dXBC identified\u201d\u201d. What does this mean?\u201d",
+        "answer": "Radar identification has been achieved.",
+        "choicethree": "XBC should perform an identification turn.",
+        "choicetwo": "XBC is not visible on the radar screen.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "XBC shall reselect his assigned mode and code.",
+        "question": " \u201cRADAR instructs aircraft XBC:\u201d\u201dXBC squawk ident\u201d\u201d. What does this\nmean?\u201d",
+        "answer": "XBC shall operate the IDENT button.",
+        "choicethree": "Radar identification has been achieved by correlating an observed radar blip with aircraft\nXYABC.",
+        "choicetwo": "XBC should perform an identification turn of at least 020 degrees.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "XBC is requested to standby as the radar controller is busy.",
+        "question": " \u201cRADAR instructs aircraft XBC:\u201d\u201dXBC squawk standby \u201c\u201d. What does this\nmean?\u201d",
+        "answer": "XBC is requested to switch to standby position.",
+        "choicethree": "XBC is requested to standby on the frequency.",
+        "choicetwo": "XBC is requested to standby for radar vectors.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "XBC has been identified at 10:15 UTC.",
+        "question": " \u201cRADAR instructs aircraft XYABC: \u201c\u201dXBC reset squawk 1015?\u201d. What does\nthis mean?\u201d",
+        "answer": "XBC is requested to reselect SSR code 1015.",
+        "choicethree": "XBC is requested to set new code 1015.",
+        "choicetwo": "XBC has been identified by SSR code 1015.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "No SSR.",
+        "question": " How shall a pilot inform a radar control unit that the aircraft is not equipped\nwith transponder?",
+        "answer": "Negative transponder.",
+        "choicethree": "Transponder not available.",
+        "choicetwo": "Negative squawk.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The controller requests the registration of the aircraft.",
+        "question": " \u201cThe radar controller is transmitting: \u201c\u201dConfirm squawk\u201d\u201d. What does he\nmean?\u201d",
+        "answer": "The controller wants to know which code is set on the transponder.",
+        "choicethree": "The controller wants you to repeat your last transmission once again.",
+        "choicetwo": "The controller wants you to transmit your bearing.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cZERO NINE ZERO ONE ZERO BIERFELD.\u201d\u201d\u201d",
+        "question": " \u201cTo assist a radar controller to identify your aircraft you are asked for your\nposition. The aerodrome at Bierfeld is 10 miles east of you. How do you report\nyour position in relation to it?\u201d\u201dGACZG, \u2026\u201d",
+        "answer": "\u201cPOSITION TEN MILES WEST OF BIERFELD.\u201d\u201d\u201d",
+        "choicethree": "\u201cBIERFELD TEN MILES ZERO NINE ZERO.\u201d\u201d\u201d",
+        "choicetwo": "\u201cPOSITION BIERFELD TEN MILES EAST.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "wants you to switch off your transponder completely.",
+        "question": " \u201cThe controller instructs you to \u201c\u201dSTOP SQUAWK CHARLIE, WRONG\nINDICATION\u201d\u201d. This means that the controller\u2026\u201d",
+        "answer": "wants you to deselect the altitude reporting function on your transponder.",
+        "choicethree": "is informing you that he/she can only determine your bearing within 10 degrees.",
+        "choicetwo": "has an incorrect position indication for your aircraft on his/her primary radar.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dTRAFFIC SEEN, FBVZG.\u201d\u201d\u201d",
+        "question": " \u201cWhile you are receiving Flight Information Service, the controller advises\nyou \u201c\u201dFBVZG, TRAFFIC ELEVEN OCLOCK SIX MILES, CLOSING, 500 FEET\nBELOW, DESCENDING\u201d\u201d. What do you reply if you can see that traffic?\u201d",
+        "answer": "\u201c\u201d\u201dTRAFFIC IN SIGHT, FBVZG.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dCONTACT TRAFFIC, FBVZG.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dVISUAL WITH TRAFFIC, FBVZG.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cELEVEN O\u2019CLOCK, SIX MILES, CLOSING, 500 FEET BELOW DESCENDING.\u201d\u201d\u201d",
+        "question": " \u201cRadar controllers can give traffic information. Which of the following\ntransmissions is likely to require the pilot to alter heading in the near\nfuture?\u201d\u201dFBVZG, TRAFFIC\u2026\u201d",
+        "answer": "\u201cTWELVE O`CLOCK, FIVE MILES, OPPOSITE DIRECTION, SAME LEVEL.\u201d\u201d\u201d",
+        "choicethree": "\u201cONE O\u2019CLOCK, THREE MILES, CROSSING LEFT TO RIGHT, SAME LEVEL.\u201d\u201d\u201d",
+        "choicetwo": "\u201cTWO O\u2019CLOCK, SIX MILES, SAME DIRECTION, 500 FEET ABOVE, CLIMBING.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dNO REPORTED TRAFFIC, FBVZG.\u201d\u201d\u201d",
+        "question": " \u201cWhile you are receiving Flight Information Service, the controller advises\nyou \u201c\u201dFBVZG, TRAFFIC ELEVEN O`CLOCK SIX MILES, CLOSING, 500 FEET\nBELOW, DESCENDING\u201d\u201d. What do you reply if you have difficulties seeing that\ntraffic?\u201d",
+        "answer": "\u201c\u201d\u201dNEGATIVE CONTACT, FBVZG.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dTRAFFIC IN SIGHT, FBVZG.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dNOT VISUAL, FBVZG.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "wants you to switch off your transponder.",
+        "question": " \u201cThe controller instructs you to \u201c\u201dSQUAWK CHARLIE\u201d\u201d. What does that\nmean?The controller\u2026\u201d",
+        "answer": "is requesting transmission of your pressure altitude from your transponder.",
+        "choicethree": "is unable to see your aircraft on his/her primary radar.",
+        "choicetwo": "is informing you that he/she can only determine your bearing within 10 degrees.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dOOIMC, Lille information, squawk sixtyone twenty, QNH one zero two five, ceiling\nbroken two thousand five hundred feet.\u201d\u201d\u201d",
+        "question": " \u201c\u201d\u201dOOIMC, Lille information, squawk 6120, QNH 1025, ceiling broken 2500\nfeet.\u201d\u201dHow would those numbers be transmitted by an Air Traffic Services\nunit?\u201d",
+        "answer": "\u201c\u201d\u201dOOIMC, Lille information, squawk six one two zero, QNH one zero two five, ceiling\nbroken two thousand five hundred feet.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dOOIMC, Lille information, squawk sixtyone twenty, QNH one zero two five, ceiling\nbroken two five zero zero feet.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dOOIMC, Lille information, squawk six one two zero, QNH one zero two five, ceiling\nbroken two five zero zero feet.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Visibility 4000 m",
+        "question": " Which of these has to be transmitted by pronouncing each digit\nseparately?",
+        "answer": "QNH 1000",
+        "choicethree": "Altitude 2500 ft",
+        "choicetwo": "Ceiling overcast 1300 ft",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Three five double zero.",
+        "question": " What is the correct way of transmitting the number 3500 when indicating\nan altitude or an height?",
+        "answer": "Three thousand five hundred.",
+        "choicethree": "Three five hundred.",
+        "choicetwo": "Three five zero zero.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QNH one double zero one.",
+        "question": " What is the correct way of transmitting 1001 as a QNH?",
+        "answer": "QNH one zero zero one.",
+        "choicethree": "\u201cQNH one double \u201c\u201dO\u201d\u201d one.\u201d",
+        "choicetwo": "QNH one thousand and one.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "must be spoken only if followed by three digits.",
+        "question": " During the transmission of numbers containing a decimal point the term\nDECIMAL\u2026",
+        "answer": "must always be transmitted.",
+        "choicethree": "can be omitted if no chance of misunderstanding exists.",
+        "choicetwo": "can be omitted with friendly ATS units only.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Request right turn to heading onedouble0.",
+        "question": " In order to avoid a CB a pilot wants to turn right to a magnetic heading of\n100 degrees. What is the correct way to ask the ATC unit for permission?",
+        "answer": "Request right turn, heading onezerozero.",
+        "choicethree": "Request right turn to heading onepointzerozero.",
+        "choicetwo": "Request right turn to heading onehundred degrees.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "We would like to start descent to flight level onezerozero.",
+        "question": " From your cruising altitude at FL 240, you want to descend to flight level\n100. What is your transmission to the radar controller?",
+        "answer": "Request descent to flight level onezerozero.",
+        "choicethree": "Request to descend onehundred.",
+        "choicetwo": "Request flight level onehundred.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Time check two three three seven UTC",
+        "question": " It is now 23:37 local time in London Gatwick on 20 December. A pilot\nrequests a time check before start up. What will be the answer of the\ncontroller, omitting the call sign?",
+        "answer": "Time two three three seven",
+        "choicethree": "Time one one three seven papa mike",
+        "choicetwo": "Time check three seven UTC",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Local time LT A.M. and P.M.",
+        "question": " When transmitting time, which time system shall be used?",
+        "answer": "Coordinated universal time UTC.",
+        "choicethree": "Local time LT, 24hour clock.",
+        "choicetwo": "No specific system, as only the minutes are normally required.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Nine twenty A.M.",
+        "question": " The time is 9:20 A.M. What is the correct way of transmitting this time if\nthere is no possibility of confusion about the hour?",
+        "answer": "Two zero.",
+        "choicethree": "Two zero this hour.",
+        "choicetwo": "Twenty.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Greenwich time.",
+        "question": " Regardless of your position, with what reference are time figures\ntransmitted?",
+        "answer": "UTC.",
+        "choicethree": "Local time.",
+        "choicetwo": "Winter time.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Six fifteen.",
+        "question": " It is 06:15 UTC. What is the correct way of transmitting the time if there is\nno possibility of confusion about the hour?",
+        "answer": "One five.",
+        "choicethree": "Fifteen.",
+        "choicetwo": "Zero six one five.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "stress the beginning of every message.",
+        "question": " In radiotelephony communication the message will be more effective and\nunderstandable, if the operators\u2026",
+        "answer": "maintain the speaking volume at a constant level.",
+        "choicethree": "stress the end of message.",
+        "choicetwo": "use the words twice method.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Transmit long messages without interruption in order to avoid blocking the frequency for a\nlong time.",
+        "question": " What does good transmitting technique mean?",
+        "answer": "Use a normal conversation tone, speak clearly and distinctly.",
+        "choicethree": "Keep the microphone far away since it improves the readability.",
+        "choicetwo": "Speak very loudly into the microphone.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "30 sec.",
+        "question": " You have been calling a station without getting an answer. How long time\nat least is recommended to wait before making a second call?",
+        "answer": "10 sec.",
+        "choicethree": "Wait until the station calls you.",
+        "choicetwo": "3 sec.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "by using appropriate subsidiary phraseologies in preference to ICAO phraseology\nwhenever possible.",
+        "question": " \u201cComplete the following statement regarding transmission technique:\nMessages accepted for transmission should be transmitted, without altering\nthe sense of the message in any way,\u2026\u201d",
+        "answer": "in plain language or ICAO phraseologies.",
+        "choicethree": "in English language only.",
+        "choicetwo": "by using abbreviations with phonetic spelling to expedite communication.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "I hereby indicate that all stations shall omit readbacks.",
+        "question": " \u201cWhat is the meaning of the phrase \u201c\u201dBreak Break\u201d\u201d when used by an Air\nTraffic Services unit?\u201d",
+        "answer": "I hereby indicate the separation between messages transmitted to different aircraft in a\nvery busy environment.",
+        "choicethree": "I hereby indicate that an incident has occurred and that I will shortly cease to provide Air\nTraffic Services.",
+        "choicetwo": "I hereby indicate that an urgent message has to be transmitted by any receiving station to\nanother station with which radiocommunication has previously been broken.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Roger",
+        "question": " \u201cAn aircraft is cruising with reduced thrust at Mach 0.80 and is able to fly at\nMach0.85. What is the correct reply if ATC asks \u201c\u201dAre you able to increase to\nMach 0.85?\u201d?\u201d",
+        "answer": "Affirm",
+        "choicethree": "Negative",
+        "choicetwo": "Wilco",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "No",
+        "question": " \u201cAn aircraft has a maximum climb rate of 1500 ft/min. What is the correct\nreply if ATC asks \u201c\u201dAre you able to increase your rate of climb to 2000 ft/min\nor greater?\u201d\u201d\u201d",
+        "answer": "Unable",
+        "choicethree": "Disregard",
+        "choicetwo": "Cancel",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "QNH 1017, negative I say again 1016.",
+        "question": " \u201cWhich phrase shall be used if you want to say: \u201c\u201dAn error has been made\nin this transmission or message indicated. The correct version is \u2026\u201d\u201d?\u201d",
+        "answer": "QNH 1017, correction QNH 1016.",
+        "choicethree": "QNH 1017, negative 1016.",
+        "choicetwo": "QNH 1017, negative QNH 1016.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Repeat your last transmission.",
+        "question": " Which phrase shall be used if the repetition of an entire message is\nrequired?",
+        "answer": "Say again.",
+        "choicethree": "Repeat your message.",
+        "choicetwo": "What was your message?",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Roger.",
+        "question": " \u201cWhich phrase shall be used if you want to say \u201c\u201dI understand your\nmessage and will comply with it\u201d\u201d?\u201d",
+        "answer": "Wilco.",
+        "choicethree": "Will comply with your instruction.",
+        "choicetwo": "OK, will do it.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Affirmative.",
+        "question": " \u201cWhich phrase shall be used if you want to say \u201c\u201dYes\u201d\u201d?\u201d",
+        "answer": "Affirm.",
+        "choicethree": "Yes.",
+        "choicetwo": "Roger.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Ready to lineup.",
+        "question": " How shall a pilot inform the control tower that he is prepared for takeoff?",
+        "answer": "Ready.",
+        "choicethree": "Ready to go.",
+        "choicetwo": "Ready for takeoff.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Overtake the aircraft ahead.",
+        "question": " \u201cWhat does the instruction \u201c\u201dGo around\u201d\u201d mean?\u201d",
+        "answer": "Carry out a missed approach.",
+        "choicethree": "Make a 360\u00c2\u00b0 turn.",
+        "choicetwo": "Proceed with your message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Leave the runway to the right.",
+        "question": " \u201cWhat does the instruction \u201c\u201dOrbit right\u201d\u201d mean?\u201d",
+        "answer": "Make 360\u00c2\u00b0 turns to the right.",
+        "choicethree": "Righthand circuits are in use.",
+        "choicetwo": "Turn right to avoid other traffic.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Give way to aircraft from the right.",
+        "question": " \u201cWhat does the instruction \u201c\u201dvacate runway\u201d\u201d mean?\u201d",
+        "answer": "Leave the runway.",
+        "choicethree": "Clear the runway immediately.",
+        "choicetwo": "Hold position at the side of the runway.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Yes.",
+        "question": " \u201cWhat does the phrase \u201c\u201dGo ahead\u201d\u201d mean?\u201d",
+        "answer": "Proceed with your message.",
+        "choicethree": "Pass me the following information\u2026",
+        "choicetwo": "Taxi on.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A direct answer in the affirmative.",
+        "question": " \u201cWhat does the phrase \u201c\u201dRoger\u201d\u201d mean?\u201d",
+        "answer": "I have received all of your last transmission.",
+        "choicethree": "A direct answer in the negative.",
+        "choicetwo": "Cleared for takeoff or cleared to land.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Continue on present heading and listen out.",
+        "question": " \u201cWhich of these statements best describes the meaning of the phrase\n\u201c\u201dStandby\u201d\u201d?\u201d",
+        "answer": "Wait and I will call you.",
+        "choicethree": "Permission granted for action proposed.",
+        "choicetwo": "Select STANDBY on the SSR transponder.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Check and confirm with originator.",
+        "question": " \u201cWhat does the phrase \u201c\u201dRead back\u201d\u201d mean?\u201d",
+        "answer": "Repeat all, or the specified part, of this message back to me exactly as received.",
+        "choicethree": "Did you correctly receive this message?",
+        "choicetwo": "Let me know that you have received and understood this message.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "That is affirmative.",
+        "question": " Which phrase shall be used to confirm that a message has been repeated\ncorrectly?",
+        "answer": "Correct.",
+        "choicethree": "Affirm.",
+        "choicetwo": "That is right.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Wilco.",
+        "question": " \u201cWhich word or phrase shall be used if you want to say \u201c\u201dWait and I will\ncall you\u201d\u201d?\u201d",
+        "answer": "Standby.",
+        "choicethree": "Roger.",
+        "choicetwo": "Go ahead.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Proceed with your message.",
+        "question": " \u201cWhat does the word \u201c\u201dreport\u201d\u201d mean?\u201d",
+        "answer": "Pass me the following information.",
+        "choicethree": "Listen out on frequency.",
+        "choicetwo": "Repeat all of this message back to me exactly as received.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Check.",
+        "question": " \u201cWhich phrase shall be used if you want to say \u201c\u201dPass me the following\ninformation\u2026\u201d\u201d?\u201d",
+        "answer": "Report.",
+        "choicethree": "Say again.",
+        "choicetwo": "Request.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Acknowledge.",
+        "question": " \u201cWhich phrase shall be used if you want to say \u201c\u201dI should like to\nknow\u2026\u201d\u201d or \u201c\u201dI wish to obtain\u2026\u201d\u201d?\u201d",
+        "answer": "Request.",
+        "choicethree": "Report.",
+        "choicetwo": "Confirm.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Examine a system or procedure to identify an obvious or possible problem.",
+        "question": " \u201cIn accordance with ICAO radiotelephony communication procedures\nwhat is the meaning of the phrase \u201c\u201dCONFIRM\u201d\u201d?\u201d",
+        "answer": "I request verification of: a clearance, instruction, action, information.",
+        "choicethree": "My last transmission is ended, and I expect a response from you in due time.",
+        "choicetwo": "I have received your: clearance, instruction, action, information.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2, 4, and 6",
+        "question": " \u201cWhich statements are correct regarding VFR arrivals?1. The pilot may be\nrequired to establish contact with approach control and request joining\ninstructions.2. Where there is an ATIS, the pilot should acknowledge and\nreceive it.3. Pilots must inform ATC of the SID designator and passing\naltitude.4. Where ATIS is NOT provided, the controller will pass on aerodrome\ndata.5. Where ATIS is NOT provided, pilots must utilise VOLMET to obtain\ndata.6. Pilots flying under VFR will be given a special squawk code.\u201d",
+        "answer": "1, 2, and 4",
+        "choicethree": "1, 3, and 5",
+        "choicetwo": "3, 5, and 6",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "ALL RECEIVERS",
+        "question": " In radiotelephony, which words should be used to preface a general call\nmade by a ground station?",
+        "answer": "ALL STATIONS",
+        "choicethree": "ALL AIRPLANES",
+        "choicetwo": "ALL AIRCRAFT",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "As soon as the aircraft is on the exit taxiway and at taxi speed.",
+        "question": " \u201cAfter landing, when should the pilot report \u201c\u201drunway vacated\u201d\u201d?\u201d",
+        "answer": "When the entire aircraft is beyond the runwayholding position.",
+        "choicethree": "When the aircraft starts turning to take the exit taxiway.",
+        "choicetwo": "As soon as the aircraft has crossed the runwayedge line.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cacknowledged with the word \u201c\u201dROGER\u201d\u201d.\u201d",
+        "question": " In radiotelephony, instructions to enter, hold short of, cross, or backtrack\nany runway shall be\u2026.",
+        "answer": "read back exactly as received.",
+        "choicethree": "\u201cconfirmed twice by asking \u201c\u201dSAY AGAIN\u201d\u201d.\u201d",
+        "choicetwo": "\u201cacknowledged with the word \u201c\u201dWILCO\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dAIRPLANE CALLING, RUNWAY 27 CLEARED TO LAND, WIND 260 DEGREES AT\n12 KNOTS.\u201d\u201d\u201d",
+        "question": " \u201cAn aircraft is on the approach to land and has just reported \u201c\u201dCLIPPER\n347, FINAL\u201d\u201d. Which of the following transmissions can it expect to hear\nnext?\u201d",
+        "answer": "\u201c\u201d\u201dCLIPPER 347, RUNWAY 27 CLEARED TO LAND, WIND 290 DEGREES AT 10\nKNOTS.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dCLIPPER, CLEARED TO LAND, WIND CALM.\u201d\u201d \u201c",
+        "choicetwo": "\u201c\u201d\u201dCLIPPER 347, LAND ON RUNWAY 27.\u201d\u201d \u201c",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Georgetown Ground, Fastair 345, VFR to Stephenville, request current ATIS information.",
+        "question": " Where no ATIS is provided the pilot may ask for current aerodrome\ninformation before requesting start up. What is the correct phraseology for\nmaking the request?",
+        "answer": "Georgetown Ground, Fastair 345, VFR to Stephenville, request departure information.",
+        "choicethree": "Georgetown Departure, Fastair 345, VFR to Stephenville, request starting instructions.",
+        "choicetwo": "Georgetown Departure, Fastair 345, VFR to Stephenville, request aerodrome information.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The controller would never issue taxi instructions where these would take the aircraft to a\nclearance limit which would involve crossing a runway.",
+        "question": " ATC clearance for taxi issued by a controller will always contain a\nclearance limit. This is the point at which the aircraft must stop, unless further\npermission to proceed is given. Which of the following statements is correct\nregarding this type of clearance?",
+        "answer": "When a taxi instruction contains a taxi limit beyond a runway, it shall contain an explicit\nclearance to cross, or an instruction to hold short of that runway.",
+        "choicethree": "Taxi instructions never contain a clearance to cross a runway, even if the clearance limit\nis beyond that runway.",
+        "choicetwo": "In the case the taxi instruction requires the crossing of a runway, the clearance limit will\nexplicitly be to hold short of that runway.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Aeronautical publications on requirements regarding the use of the aerodrome.",
+        "question": " Which option most accurately describes essential aerodrome\ninformation?",
+        "answer": "Any information to ensure safe operation of an aircraft on the movement area.",
+        "choicethree": "Specific information about an intended flight or portion of a flight.",
+        "choicetwo": "Elements of the special position report to be transmitted to the aerodrome information\nservice.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Will make another approach.",
+        "question": " Which of these phrases is used to inform the control tower that a pilot\nperforms a missed approach?",
+        "answer": "Going around.",
+        "choicethree": "Overshooting.",
+        "choicetwo": "Pulling up.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dCLEARED TO LAND, WIND CALM, BIGJET.\u201d\u201d\u201d",
+        "question": " \u201cAfter receiving the following landing clearance \u201c\u201dBIGJET 591, RUNWAY\n09 CLEARED TO LAND, WIND CALM\u201d\u201d, how shall the aircraft acknowledge the\nclearance?\u201d",
+        "answer": "\u201c\u201d\u201dRUNWAY 09 CLEARED TO LAND, BIGJET 591.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dBIGJET 591 IS CLEARED TO LAND ON 09.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dBIGJET 591 LANDING RUNWAY 09, WIND CALM.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "can automatically contact the next ATC unit.",
+        "question": " After departure as a special VFR flight, when approaching the control\nzone boundary you\u2026",
+        "answer": "will be cleared to leave the control zone in accordance with established procedures.",
+        "choicethree": "should broadcast a position report and the inflight visibility on the current frequency.",
+        "choicetwo": "\u201cshould report passing the control zone boundary to ATC and include the phrase\n\u201c\u201dCANCELLING SPECIAL VFR\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 5, 6, 2",
+        "question": " \u201cThe departure aerodrome ATIS is unserviceable. In your message to\nrequest departure information, which of the following items must be used and\nin what sequence?1. Station being addressed.2. Planned altitude or level.3.\nRegional QNH.4. Route intentions.5. Information request.6. Aircraft call sign.7.\nAircraft type.\u201d",
+        "answer": "1, 6, 4, 5",
+        "choicethree": "6, 1, 7, 2",
+        "choicetwo": "6, 7, 3, 4",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "report the intended route of the flight and when he/she will make a position report.",
+        "question": " A departing VFR flight is being handled by approach control. Upon\nreaching the boundary of the area over which the approach control has\nresponsibility, the pilot should\u2026",
+        "answer": "report that he/she is leaving the area of jurisdiction.",
+        "choicethree": "freecall the enroute frequency requesting an appropriate level of ATC service.",
+        "choicetwo": "request a clearance to leave controlled airspace.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "BARCELONA APPROACH, THIS IS ECIOS APPROACHING FROM SOUTH ON 3000\nFEET, REQUEST LATEST WEATHER INFORMATION AND RUNWAYINUSE.",
+        "question": " As the pilot of an arriving VFR flight, you are approaching your\ndestination aerodrome, where an ATIS broadcast is provided. After initiating\ncontact with the approach control unit, how do you request instructions before\nentering its area of jurisdiction?",
+        "answer": "ECIOS, PA28, VFR FROM MADRID TO BARCELONA, 3000 FEET, CONTROL ZONE\nBOUNDARY 08, BARCELONA 12, INFORMATION WHISKEY.",
+        "choicethree": "ECIOS, INBOUND FROM MADRID, 3000 FEET, INFORMATION WHISKEY.",
+        "choicetwo": "ECIOS, INFORMATION WHISKEY, PA28, 3000 FEET, ESTIMATES BARCELONA AT\n1312, DEPARTED MADRID.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dZONE BOUNDARY PASSED, ECIOS.\u201d\u201d\u201d",
+        "question": " You depart for a VFR flight from Duckford airport. What should you\ntransmit to ATC?",
+        "answer": "\u201c\u201d\u201dAPPROACH, ECIOS, PASSING THE CONTROL ZONE BOUNDARY.\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dAPPROACH, ECIOS, OUT OF CONTROL ZONE.\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dDUCKFORD APPROACH, ECIOS, CLEAR FROM CONTROL ZONE.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2 and 4",
+        "question": " \u201cWhich statements are correct regarding regular VFR departures?1. Pilots\nshall report the standard departure route designator.2. Pilots should report at\nthe zone boundary.3. ATC may pass information about relevant known traffic\nto the pilot.4. Pilots will be given specific instructions to leave the control\nzone.\u201d",
+        "answer": "2 and 3",
+        "choicethree": "1 and 4",
+        "choicetwo": "1 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Behind the landing C172, line up runway 13, ECANB.",
+        "question": " \u201cWhat is the correct read back to the following conditional\nclearance?\u201d\u201dECANB, behind the landing C172, line up runway 13 behind.\u201d\u201d\u201d",
+        "answer": "Behind the landing C172, line up runway 13 behind, ECANB.",
+        "choicethree": "Line up runway 13, ECANB.",
+        "choicetwo": "Line up runway 13, behind, ECANB.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "in some countries instead of the word DEPARTURE.",
+        "question": " \u201cIn radiotelephony, the words \u201c\u201dTAKE OFF\u201d\u201d can only be used\u2026\u201d",
+        "answer": "in a takeoff clearance or when cancelling it.",
+        "choicethree": "to advise ATC that the aircraft is AIRBORNE.",
+        "choicetwo": "to advise ATC that the aircraft is ready for takeoff.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "BIGJET 192, ABANDON TAKEOFF NOW.",
+        "question": " An aircraft has been given a proper clearance and has commenced the\ntakeoff roll. But a dangerous traffic situation must be averted. Which of the\nfollowing instructions must the controller issue for the aircraft to abandon\ntakeoff?",
+        "answer": "BIGJET 192, STOP IMMEDIATELY, BIGJET 192, STOP IMMEDIATELY.",
+        "choicethree": "BIGJET 192, TAKEOFF CLEARANCE CANCELED, STOP IMMEDIATELY.",
+        "choicetwo": "BIGJET 192, DISREGARD TAKEOFF CLEARANCE, BIGJET 192, STOP NOW.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "STRAIGHTIN APPROACH",
+        "question": " Which report should the pilot make during an approach when the aircraft\nis 15 km from touchdown?",
+        "answer": "LONG FINAL",
+        "choicethree": "EXTEND DOWNWIND",
+        "choicetwo": "LONG APPROACH",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "SPEEDBIRD 192, REPORT FINAL RUNWAY 32, WIND 360 DEGREES 18 KNOTS.",
+        "question": " An aircraft is on an ILS approach in poor visibility and is less than 4NM\naway from the threshold of runway 32 of Georgetown International Airport.\nWhich of the following radio transmissions should the pilot expect to hear\nnext?",
+        "answer": "SPEEDBIRD 192, CLEARED TO LAND RUNWAY 32, WIND 360DEGREES 18 KNOTS.",
+        "choicethree": "SPEEDBIRD 192, REPORT RUNWAY 32 IN SIGHT, WIND 360 DEGREES 18 KNOTS.",
+        "choicetwo": "SPEEDBIRD 192, ILS APPROACH TO RUNWAY 32, CLEARED TO LAND.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "ENGINES READY",
+        "question": " \u201cThe crew of Fastair 345on stand 24 at Georgetown airport, having\nreceived their ATC clearance from DELIVERY, are advised to contact GROUND\nwhen they are ready. What phrase must be added to correctly complete the\nmessage below?\u201d\u201dGEORGETOWN GROUND, FASTAIR 345, STAND 24, ___,\nINFORMATION BRAVO.\u201d\u201d\u201d",
+        "answer": "REQUEST START UP",
+        "choicethree": "REQUEST DEPARTURE",
+        "choicetwo": "READY TO START ENGINES",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "I am standing by to receive your message.",
+        "question": " \u201cWhat is the correct meaning of the standard word \u201c\u201dROGER\u201d\u201d?\u201d",
+        "answer": "I have received all of your last transmission.",
+        "choicethree": "I shall reply later.",
+        "choicetwo": "I shall comply with your instruction.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "APPROVED",
+        "question": " What standard word should you use to reply to an ATS message to\nindicate that you have understood the message, and will carry out the\ninstructions contained in it?",
+        "answer": "WILCO",
+        "choicethree": "CLEARED",
+        "choicetwo": "ACKNOWLEDGE",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "STANDING BY, DELTA MIKE TANGO ALFA YANKEE.",
+        "question": " \u201cYou have sent a message to an ATS unit, which has replied \u201c\u201dDELTA\nMIKE TANGO ALFA YANKEE, STANDBY\u201d\u201d. What should you now say?\u201d",
+        "answer": "Say nothing, just wait.",
+        "choicethree": "STANDBY, DELTA ALFA YANKEE.",
+        "choicetwo": "DELTA MIKE TANGO ALFA YANKEE STANDING BY.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "READ BACK AFTER\u2026",
+        "question": " What standard phrase should you use to reply to an ATS message to\nindicate that you have understood only the first part of the message?",
+        "answer": "SAY AGAIN ALL AFTER\u2026",
+        "choicethree": "CONFIRM ALL AFTER\u2026",
+        "choicetwo": "CHECK MESSAGE AFTER\u2026",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cspecial VFR to LEMD, passing Wicken VOR, climbing 3000 feet.\u201d\u201d\u201d",
+        "question": " \u201cRegarding special VFR departures, which of the following phrases can\nyou expect to hear?\u201d\u201dECIOS\u2026\u201d",
+        "answer": "\u201cleave control zone special VFR via route Whiskey, 3000 feet or below, report Whiskey\none.\u201d\u201d\u201d",
+        "choicethree": "\u201ccleared to leave the control zone, VFR under special routing conditions via route\nWhiskey, 3000 feet or below, report Whiskey one.\u201d\u201d\u201d",
+        "choicetwo": "\u201cvia route Whiskey, cleared 3000 feet or below, report Whiskey one as special VFR.\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dBacktrack clearance\u201d\u201d.\u201d",
+        "question": " Which phraseology is to be used to ask the control tower for permission\nto taxi on a runway in the direction opposite to that in use?",
+        "answer": "\u201c\u201d\u201dRequest backtrack\u201d\u201d.\u201d",
+        "choicethree": "\u201c\u201d\u201dClearance to backtrack\u201d\u201d.\u201d",
+        "choicetwo": "\u201c\u201d\u201dTo enter back runway\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dOver\u201d\u201d has to be used at the end of every VHF transmission to indicate that the\ntransmission is over and that an answer is expected.\u201d",
+        "question": " \u201cWhich of the following is correct as regards the use of the words\n\u201c\u201dOver\u201d\u201d and/or \u201c\u201dOut\u201d\u201d?\u201d",
+        "answer": "\u201c\u201d\u201dOver\u201d\u201d and \u201c\u201dout\u201d\u201d are NOT normally used in VHF communications.\u201d",
+        "choicethree": "\u201c\u201d\u201dOver\u201d\u201d and \u201c\u201dout\u201d\u201d are NOT normally used in HF communications if SELCAL is\navailable.\u201d",
+        "choicetwo": "\u201c\u201d\u201dOut\u201d\u201d at the end of a transmission indicates that you are leaving a VHF frequency.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "TOWER",
+        "question": " Three of the following callsigns suffixes indicate that you are in contact\nwith an Air Traffic Services unit. Which call sign indicates contact with\nsomething other than an ATS unit?",
+        "answer": "DISPATCH",
+        "choicethree": "GROUND",
+        "choicetwo": "INFORMATION",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "AIR TRAFFIC CENTRE",
+        "question": " Select the air traffic service in charge of control of local traffic, takeoffs\nand landings at an airport.",
+        "answer": "TOWER",
+        "choicethree": "CONTROL",
+        "choicetwo": "RADAR",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "APRON",
+        "question": " What is the radiotelephony call sign suffix for the aeronautical station\nproviding air traffic control service to controlled flights arriving at, or\ndeparting from, one or more aerodromes?",
+        "answer": "APPROACH",
+        "choicethree": "TOWER",
+        "choicetwo": "CONTROL",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "CONTROL.",
+        "question": " What is the radiotelephony call sign for the aeronautical station providing\nflight information service?",
+        "answer": "INFORMATION.",
+        "choicethree": "FLIGHT CENTRE.",
+        "choicetwo": "FLIGHT INFORMATION CENTRE.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "APPROACH.",
+        "question": " What is the radiotelephony call sign for the aeronautical station providing\nsurface movement control of aircraft on the manoeuvring area?",
+        "answer": "GROUND.",
+        "choicethree": "TOWER.",
+        "choicetwo": "CONTROL.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2 and 3",
+        "question": " \u201cIn which cases can the name of a location or call sign suffix be\nomitted?1. If communication has been established.2. If it will NOT cause any\nconfusion.3. If it is allowed by the Authority.4.If a VFR flight plan has been\nfiled.\u201d",
+        "answer": "1 and 2",
+        "choicethree": "1 and 4",
+        "choicetwo": "3 and 4",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "In dense traffic during rush hours.",
+        "question": " When may the name of the location or the call sign suffix in the call sign\nof an aeronautical station be omitted?",
+        "answer": "When satisfactory communication has been established and provided it will not be\nconfusing to do so.",
+        "choicethree": "Only after the aeronautical station has used the abbreviated call sign.",
+        "choicetwo": "The call sign suffix should be used in radiotelephony communication under any\ncircumstances when calling an aeronautical station.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Robin FPO",
+        "question": " FGTPO is a Robin HR200 aeroplane. Which of the options below is a\ncorrect abbreviation of its call sign?",
+        "answer": "FPO",
+        "choicethree": "TPO",
+        "choicetwo": "Robin 200",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Cherokee XABC.",
+        "question": " Which of the following abbreviated call signs of Cherokee XYABC is\ncorrect?",
+        "answer": "Cherokee BC.",
+        "choicethree": "Cherokee XBC.",
+        "choicetwo": "Cherokee XYBC.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "In dense traffic.",
+        "question": " When is an aircraft station allowed to use its abbreviated call sign?",
+        "answer": "After it has been addressed in this manner by the aeronautical ground station.",
+        "choicethree": "Provided no confusion is likely to result.",
+        "choicetwo": "Only after satisfactory communication has been established.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The first three characters of the aircraft registration marking.",
+        "question": " Which form shall be used when first contacting a ground station, if the\naircraft registration marking is used as a call sign?",
+        "answer": "All characters of the aircraft registration marking.",
+        "choicethree": "The last three characters of the aircraft registration marking.",
+        "choicetwo": "The first letter and the last two characters of the aircraft registration marking.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "3 and 5",
+        "question": " \u201cConsider the following initial transmission after a frequency\nchange:A6ETT: \u201c\u201dChester radar, alpha six tango tango, maintaining 3000 feet,\nheading 310.\u201d\u201dChester radar: \u201c\u201dAlpha tango tango, roger, maintain\nheading.\u201d\u201dWhich of the following statements are correct?1. The pilot was\npremature in abbreviating the call sign.2. It is the pilot`s prerogative to\nabbreviate the call sign.3. Both the pilot and the air traffic controller\nabbreviated the call sign properly.4.The abbreviations by both the pilot and the\nair traffic controller are wrong.5. The air traffic controller abbreviated the call\nsign properly.\u201d",
+        "answer": "1 and 5",
+        "choicethree": "1 and 4",
+        "choicetwo": "2 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "VIRGINVGAL",
+        "question": " For which of the following call signs is it prohibited to use an abbreviated\nform?",
+        "answer": "SPEEDBIRD165",
+        "choicethree": "FABCD",
+        "choicetwo": "Cessna DGLMF",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "BC",
+        "question": " Which of the following abbreviated call signs of aircraft XYABC is\ncorrect?",
+        "answer": "XBC",
+        "choicethree": "ABC",
+        "choicetwo": "XYBC",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 3, and 4",
+        "question": " \u201cWhich statements are correct regarding the abbreviation of a call\nsign?1.An abbreviation is used only after communication has been\nestablished. 2.An abbreviation is used only after ATC has abbreviated it.3. The\ncall sign BIGJET 334 may be abbreviated.4. An abbreviation can be used even\nwith similar call signs on frequency.5. The call sign CESSNA GBOSH may be\nabbreviated.6. An abbreviation is used after any station has previously\nabbreviated the call sign.\u201d",
+        "answer": "1, 2, and 5",
+        "choicethree": "3, 5, and 6",
+        "choicetwo": "2, 4,and 6",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "abbreviate your call sign to GCD.",
+        "question": " If you are using the call sign GIICD and there is another station using the\ncall sign GZYCD on the same frequency, ATC will\u2026",
+        "answer": "use the full call signs to avoid any possible confusion.",
+        "choicethree": "use the full call signs, as abbreviating this type of call sign is impossible.",
+        "choicetwo": "abbreviate the call signs at the controller`s discretion.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201d126.475, FPO\u201d\u201d\u201d",
+        "question": " \u201cA pilot is flying FGTPO. The controller says: \u201c\u201dFPO, when passing 1500\nft, contact Lille Approach 126.475?\u201d. What will be the reply?\u201d",
+        "answer": "\u201c\u201d\u201dWhen passing 1500 ft, 126.475, FPO\u201d\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dWhen passing 1500 ft, contacting 126.475, FPO\u201d\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dContacting 126.475, FPO\u201d\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Cessna BCD contact Centre on 129.125 now.",
+        "question": " Which phraseology will a ground station use to instruct the pilot of a\nCessna 152 registered GABCD, in order to transfer communication to Donlon\narea control centre?",
+        "answer": "Cessna GABCD contact Donlon Control 129.125.",
+        "choicethree": "Aircraft calling, please contact Donlon Centre on 129.125.",
+        "choicetwo": "GCD call Donlon Control Centre.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "BIGJET 347 contact Donlon on 119.725 upon reaching FL120.",
+        "question": " A controller instructs an aircraft call sign BIGJET 347 to transfer\ncommunication to another aeronautical station upon reaching a specified\nlevel. Which of the following phraseology is in accordance with agreed\nprocedures?",
+        "answer": "BIGJET 347 when reaching FL120 contact Donlon Control 119.725.",
+        "choicethree": "BIGJET 347 at FL120 call Donlon Centre on 119.725.",
+        "choicetwo": "BIGJET 347 when flying at Level 120 contact Donlon on 119.725.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dFGTPO, Bigjet 347, Lille Approach requests you to call 128.055?\u201d\u201d",
+        "question": " \u201cFGTPO is out of radiorange of Lille Approach. Lille Approach has asked\nBigjet 347 to relay FGTPO`s transfer of communications to the Paris Area\nControl Centre on 128.055 MHz.What is the message of Bigjet 347?\u201d",
+        "answer": "\u201c\u201d\u201dFGTPO, Bigjet 347, Lille Approach requests you to contact Paris Control 128.055?\u201d\u201d",
+        "choicethree": "\u201c\u201d\u201dBigjet 347 relaying Lille Approach for FGTPO, call Paris Control 128.055?\u201d\u201d",
+        "choicetwo": "\u201c\u201d\u201dBigjet 347 relaying Lille Approach for FGTPO, contact Paris Control 128.05?\u201d\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cRead back: \u201c\u201dContacting 118.550, FPO\u201d\u201d, switch to 118.550 MHz, and wait for Lille\nTower to initiate communications on this frequency.\u201d",
+        "question": " \u201cA pilot is departing from Lille in FGTPO approaching the holding point\nwith three aircraft ahead. The pilot receives the following message: \u201c\u201dFPO,\ncontact Lille Tower 118.550?\u201d. What course of action must the pilot take?\u201d",
+        "answer": "\u201cRead back: \u201c\u201d118.550, FPO\u201d\u201d, switch to 118.550 MHz, and call Lille Tower to notify\nhis/her presence on this frequency.\u201d",
+        "choicethree": "\u201cRead back: \u201c\u201dCalling 118.550, FPO\u201d\u201d, switch to 118.550 MHz, and call Lille Tower to\nnotify his/her presence on this frequency.\u201d",
+        "choicetwo": "\u201cRead back: \u201c\u201d118.550, FPO\u201d\u201d, switch to 118.550 MHz, and wait for Lille Tower to initiate\ncommunications on this frequency.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Fastair 345 contacting Donlon Control on 129.1",
+        "question": " \u201cATC issues the following instruction to an aircraft: \u201c\u201dFastair 345 contact\nDonlon Control 129.1.\u201d\u201d What is the correct phraseology for the pilot to\nacknowledge the instruction? \u201c",
+        "answer": "129.1 Fastair 345",
+        "choicethree": "Contact Donlon Control 129.1, Fastair 345",
+        "choicetwo": "Donlon Centre 129.1 for Fastair 345",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "TOWER XYABC.",
+        "question": " How should aircraft XYABC call Stephenville TOWER on initial call?",
+        "answer": "Stephenville TOWER XYABC.",
+        "choicethree": "Stephenville TOWER XBC.",
+        "choicetwo": "Stephenville XYABC.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Stephenville TOWER, XBC.",
+        "question": " Aircraft XBC has been instructed to contact Stephenville TOWER on\nfrequency 118.7. What is the correct response to indicate that it will follow this\ninstruction?",
+        "answer": "118.7, XBC.",
+        "choicethree": "Changing over, XBC.",
+        "choicetwo": "Will change to TOWER, XBC.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Checking 123.25, XBC.",
+        "question": " Aircraft XBC has been instructed to listen on ATIS frequency 123.25, on\nwhich information is being broadcast. What is the correct response to indicate\nthat it will follow this instruction?",
+        "answer": "Monitoring 123.25, XBC.",
+        "choicethree": "Changing to 123.25, XBC.",
+        "choicetwo": "Will contact 123.25, XBC.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "One two zero three seven.",
+        "question": " What is the correct way to transmit and read back frequency 120.375 MHz\nVHF channel separated by 25 KHz?",
+        "answer": "One two zero decimal three seven.",
+        "choicethree": "One two zero decimal three seven five.",
+        "choicetwo": "One twenty decimal three seven.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Hamburg Ground DCURE read you 5.",
+        "question": " Aircraft DCURE is doing a test transmission with Hamburg Ground\non121.8. What is the correct answer to reply to the test transmission if it is\nperfectly readable?",
+        "answer": "DCURE Hamburg Ground read you 5.",
+        "choicethree": "DCURE Hamburg Ground on 121.8 read you 5.",
+        "choicetwo": "Hamburg Ground on 121.8 DCURE read you perfectly.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201cLille Approach is receiving a call from another station called \u201c\u201dOne two three four\u201d\u201d.\u201d",
+        "question": " \u201cWhen in contact with Lille Approach on 118.550 MHz, a pilot receives an\nodd transmission: \u201c\u201dOne two three four, Lille Approach\u201d\u201d. What is the reason\nfor this transmission?\u201d",
+        "answer": "Lille Approach has just conducted a test transmission.",
+        "choicethree": "Lille Approach has just provided a time check to all stations.",
+        "choicetwo": "Lille Approach is asking all stations to change frequency to 123.400 MHz.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Stephenville TOWER, XYABC frequency check.",
+        "question": " Aircraft XYABC is making a test transmission with Stephenville TOWER\non frequency 118.7. What is the correct phrasing for this transmission?",
+        "answer": "Stephenville TOWER, XYABC radio check 118.7.",
+        "choicethree": "Stephenville TOWER, XYABC signal check.",
+        "choicetwo": "Stephenville TOWER, XYABC preflight check.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Unreadable.",
+        "question": " \u201cOn the readability scale what does \u201c\u201dReadability 3?\u201d mean?\u201d",
+        "answer": "Readable but with difficulty.",
+        "choicethree": "Loud and clear.",
+        "choicetwo": "No problem to understand.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Problem to understand.",
+        "question": " \u201cOn the readability scale what does \u201c\u201dReadability 5?\u201d mean?\u201d",
+        "answer": "Perfectly readable.",
+        "choicethree": "Unreadable.",
+        "choicetwo": "Readable but with difficulty.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Wind direction 210 degrees magnetic and speed of 10 knots, QFE 1020.",
+        "question": " \u201cLSGG 241420Z 21001KT 2200 SN FEW003 BKN010 01/00 Q1020\nBLSNWhich of the following statements is correct?\u201d",
+        "answer": "Visibility 2200 meters, QNH 1020, blowing snow.",
+        "choicethree": "Visibility 2200 meters, broken 10000 FT, QFE 1020.",
+        "choicetwo": "Wind direction 210 degrees true and speed of 10 knots, QNH 1020.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "mmHg",
+        "question": " What is the measured unit for atmospheric pressure and the computed\nand reported unit for QNH and QFE?",
+        "answer": "hPa",
+        "choicethree": "psi",
+        "choicetwo": "atm",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "More than half but less than the full sky is covered5 to 7 octas.",
+        "question": " \u201cWhen the term \u201c\u201dScattered\u201d\u201d is used in an aviation routine weather\nreport METAR, what is the amount of cloud covering the sky?\u201d",
+        "answer": "Half or less than half of the sky is covered3 or 4 octas.",
+        "choicethree": "The sky is clear below 5000 feet/GND.",
+        "choicetwo": "The sky is entirely covered 8 octas.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Clear sky below 5000 feet.",
+        "question": " \u201cWhen the term \u201c\u201dBroken\u201d\u201d is used in an aviation routine weather report\nMETAR, what is the amount of cloud covering the sky?\u201d",
+        "answer": "5 to 7 octas.",
+        "choicethree": "1 to 4 octas.",
+        "choicetwo": "8 octas below 10000 feet.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "50 or more.",
+        "question": " \u201cWhen the term \u201c\u201dOvercast\u201d\u201d is used in an aviation routine weather report\nMETAR, what is the amount of clouds covering the sky?\u201d",
+        "answer": "100.",
+        "choicethree": "Less than 50.",
+        "choicetwo": "It means poor ground visibility.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Visibility more than 5000 m, no cloud below 1500 m/GND.",
+        "question": " \u201cWhen the term \u201c\u201dCAVOK\u201d\u201d is used in an aviation routine weather report\nMETAR, what are the values of visibility and cloud?\u201d",
+        "answer": "Visibility 10 km or more, no cloud below 5000 feet/GND.",
+        "choicethree": "Visibility 10 km or more, no cloud below 1500 feet/GND.",
+        "choicetwo": "Visibility more than 8 km, no cloud below 3000 feet/GND.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "In feet and nautical miles.",
+        "question": " How is the visibility in an aviation routine weather report METAR\nexpressed in plain language?",
+        "answer": "Up to 5000 m in metres, above in kilometres.",
+        "choicethree": "Up to 1500 m in metres, above in kilometres.",
+        "choicetwo": "In nautical miles only.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Visibility 1.2 kilometres.",
+        "question": " What is the correct way of expressing visibility?",
+        "answer": "Visibility 1200 metres.",
+        "choicethree": "Visibility 1200 feet.",
+        "choicetwo": "Visibility 1.2 nautical miles.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A device used for measuring cloud base.",
+        "question": " \u201cWhat is \u201c\u201dVOLMET\u201d\u201d?\u201d",
+        "answer": "Meteorological information for aircraft in flight.",
+        "choicethree": "Volume control meter.",
+        "choicetwo": "Meteorological station.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Degrees Kelvin K",
+        "question": " \u201cAfter requesting departure information on an airport where no ATIS is\nprovided, the following information is transmitted:\u201d\u201dFASTAIR 345,\nDEPARTURE RUNWAY 32, WIND 290 DEGREES 4 KNOTS, QNH 1022,\nTEMPERATURE 10, DEWPOINT 5, RVR 550 METRES, TIME 27.\u201d\u201dWhat is the\nunit used to report the air temperature in this meteorological report?\u201d",
+        "answer": "Degrees Celsius \u00c2\u00b0 C",
+        "choicethree": "Degrees Fahrenheit \u00c2\u00b0 F",
+        "choicetwo": "Total Air Temperature TAT units",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "RVR runway onetwo, under onethousand metres.",
+        "question": " \u201cThe latest METREPORT for UUDY states:UUDY 291200Z 14006G11MPS\n0600 R12/1000U FG SCT010 OVC020 03/M04 Q1003.The pilot of an aircraft\napproaching UUDY asks ATC for the latest RVR. Based on the current METAR,\nwhat is the controller\u2019s response?\u201d",
+        "answer": "RVR runway onetwo, onethousand metres upward tendency.",
+        "choicethree": "RVR runway onetwo, onethousand metres upper limit.",
+        "choicetwo": "RVR runway onetwo, onethousand metres unchanged.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Kilometres per hour km/h.",
+        "question": " What units of measurement shall be used for surface wind speed in\naerodrome weather reports in accordance with ICAO Annex 3?",
+        "answer": "Metres per second m/s or knots kt.",
+        "choicethree": "Feet per second ft/sec.",
+        "choicetwo": "Statute miles per hour MPH or natural units.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "compass.",
+        "question": " \u201cIn METAR and SPECI reports, the wind direction is reported in degrees\ntrue. The wind passed by the tower to aircraft for landing or takeoff purposes\nis reported in degrees\u2026\u201d",
+        "answer": "magnetic.",
+        "choicethree": "grid.",
+        "choicetwo": "true.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "mean sea level.",
+        "question": " In aerodrome meteorological reports, cloud base information e.g. BKN040\nis measured above\u2026.",
+        "answer": "aerodrome elevation.",
+        "choicethree": "the radio altimeter datum.",
+        "choicetwo": "the GPS WGS84 geoid.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The time of the report is 15:05 UTC, there are scattered clouds at 1600 ft AMSL, and the\ndew point is 9\u00c2\u00b0 Fahrenheit.",
+        "question": " \u201cConsider the following METAR:LFPG 150505Z 27015KT 9999 SCT016\nOVC024 M09/M12 Q1006 NOSIGWhich option is correct?\u201d",
+        "answer": "The wind is westerly at 15 kt, the temperature is 9\u00c2\u00b0 Celsius below zero, and the QNH is 7\nhPa less than ISA International Standard Atmosphere.",
+        "choicethree": "The time of the report is 05:05 UTC, the temperature is 9\u00c2\u00b0 Celsius, and the weather is\nexpected to remain the same.",
+        "choicetwo": "Visibility is greater than 10 km, the cloud base is at 2400 ft, and the temperature is 6\u00c2\u00b0\nCelsius less than ISA International Standard Atmosphere.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c5000 m, and the lowest visibility is not reported",
+        "question": " \u201cIn aerodrome weather reports, the term \u201c\u201dCAVOK\u201d\u201d indicates that the\nvisibility is or greater than\u2026\u201d",
+        "answer": "\u201c10000 m, and the lowest visibility is not reported",
+        "choicethree": "and there is no weather of significance to aviation.\u201d",
+        "choicetwo": "and no clouds below 10000 ft / 3000 m or below the highest MSA, whichever is greater",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "201020Z 36004KT1000 R23RAFEW015 SCT020 BKN040 13/11 Q1014 NOSIG=",
+        "question": " \u201cA pilot has just noted the latest ATIS for the destination aerodrome on\nthe 20th day of the month.\u201d\u201dDusseldorf Information Bravo, MET report time\none zero two zero, expect ILS approach, runway in use two three left and two\nthree right, new procedures for localiser critical areas apply, expect short time\nILS interference, transition level six zero, wind three six zero degrees four\nknots, visibility one zero kilometres, present weather light rain, cloud few one\nthousand five hundred feet, scattered two thousand feet, broken four thousand\nfeet, temperature one three, dew point one one, QNH one zero one four\nhectopascal, trend NOSIG, information Bravo out. \u201c\u201dFrom which of the\nfollowing METARs has this ATIS message been created?\u201d",
+        "answer": "201020Z 36004KT 9999 RAFEW015 SCT020 BKN040 13/11 Q1014 NOSIG=",
+        "choicethree": "201020Z 36004KT 9999 RAFEW015 SCT020 BKN040 13/11 Q1014=",
+        "choicetwo": "201020Z T06036004KT 9999 RAFEW015 SCT020 BKN040 13/11 Q1014=",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "wind direction 210 degrees magnetic and speed of 10 knots.",
+        "question": " \u201cThe following is a METAR:EGLL080120Z 21010KT 9999 SCT030 07/04\nQ1023 NOSIG=The wind is reported as\u2026\u201d",
+        "answer": "wind direction 210 degrees true and speed of 10 knots.",
+        "choicethree": "wind direction 210 degrees magnetic and speed of 10 statute miles per hour.",
+        "choicetwo": "wind direction 210 degrees true and speed of 10 statute miles per hour.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Digital Automated Terminal Information Service.",
+        "question": " DATIS is defined as\u2026",
+        "answer": "Data link Automatic Terminal Information Service.",
+        "choicethree": "Data Auto Transfer Integrated System.",
+        "choicetwo": "Downgraded Automatic Terminal Information Service.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Area transmitting information service",
+        "question": " Approaching your destination, you need to set the appropriate ATIS\nfrequency in order to receive relevant weather and airfield operation\ninformation. What does ATIS stand for?",
+        "answer": "Automatic terminal information service",
+        "choicethree": "Airport traffic information service",
+        "choicetwo": "Air traffic information service",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Request SIGMET on the international guard frequency.",
+        "question": " The aircraft, a pilot is flying, is not fitted with ACARS. How can the pilot\nobtain routine weather reports METARsfor specific airports?",
+        "answer": "Maintain listening watch on the VOLMET frequency.",
+        "choicethree": "Enquire via voice on the frequency allocated to ATIS.",
+        "choicetwo": "Maintain listening watch on the AFIS frequency.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "DME voice channel.",
+        "question": " What is normally used for ATIS broadcasts?",
+        "answer": "Discrete VHF frequency or/and VOR.",
+        "choicethree": "Voice channel of an ILS.",
+        "choicetwo": "NDB frequencies.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "SIGMET",
+        "question": " How can aviation routine weather reports METAR of specific airports be\nobtained by aircraft in flight?",
+        "answer": "VOLMET",
+        "choicethree": "ATIS",
+        "choicetwo": "AFIS",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Runway reports.",
+        "question": " Which information can aircraft in flight obtain by VOLMET?",
+        "answer": "Aviation routine weather reports METAR of specific airports.",
+        "choicethree": "SPECI and TAF.",
+        "choicetwo": "SIGMET.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "distress.",
+        "question": " A pilot has set the transponder code to 7600. This indicates\u2026",
+        "answer": "radio failure.",
+        "choicethree": "loss of position.",
+        "choicetwo": "unlawful interference.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "7700.",
+        "question": " When an aircraft is unable to establish communication due to airborne\nequipment failure it shall, when so equipped, squawk\u2026",
+        "answer": "7600.",
+        "choicethree": "7500.",
+        "choicetwo": "2000.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "7600 Distress.",
+        "question": " ICAO has reserved a set of SSR codes for pilots to use in certain\nconditions. Which of the following is correct?",
+        "answer": "7600 Communication Failure.",
+        "choicethree": "7500 Communication Failure.",
+        "choicetwo": "7700 Unlawful Interference.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "aircraft interception.",
+        "question": " An air traffic controller observes an aircraft`s SSR code to be 7600. This\nindicates\u2026",
+        "answer": "loss of communication.",
+        "choicethree": "an emergency.",
+        "choicetwo": "a hijacking.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Transmit on the international guard frequency.",
+        "question": " You are tuning in a new frequency as assigned by ATC. After making\nmultiple calls there is no reply and you notice the frequency is silent. What\nshould you do next?",
+        "answer": "Attempt to establish contact on the previous frequency.",
+        "choicethree": "Attempt to contact other traffic on the current frequency.",
+        "choicetwo": "Declare a state of Urgency.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "To operate the aircraft lights.",
+        "question": " If twoway communication with Air Traffic Services is lost, the aircraft will\nbe instructed to acknowledge by making a specified manoeuvre, or to make\nSSR code and/or ADSB transmission changes. What other instructions could\nthe aircraft receive to determine whether the receiver is functioning or not?",
+        "answer": "To operate IDENT.",
+        "choicethree": "To contact the Air Traffic Services unit by phone.",
+        "choicetwo": "To operate altimeter reference changes.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The time of the next intended transmission.",
+        "question": " All but one of the following elements are required to be transmitted when\nan aircraft station is unable to establish communication due to receiver failure.\nWhich element can be excluded?",
+        "answer": "The frequency on which the message is transmitted.",
+        "choicethree": "A complete repetition of the intended message.",
+        "choicetwo": "\u201cThe phrase \u201c\u201dtransmitting blind due to receiver failure\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 2, 5, and 7.",
+        "question": " \u201cShould a pilot lose communication during a flight, which are the correct\nways of trying to reestablish airground communication?1.Use the company\nground frequency2.Contact other aircraft 3.Use the previous frequency4.Use\nthe pilottopilot frequency5.Use another frequency appropriate to the\nroute.6.Contact other aeronautical stations7. Use the designated standby\nfrequency\u201d",
+        "answer": "2, 3, 5, and 6.",
+        "choicethree": "1, 3, 4, and6.",
+        "choicetwo": "4, 5, 6, and 7.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "6700",
+        "question": " What is the transponder code for radio communication failure?",
+        "answer": "7600",
+        "choicethree": "7700",
+        "choicetwo": "7500",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "It is requesting immediate level change.",
+        "question": " An aircraft is squawking 7600. What does it indicate?",
+        "answer": "It is unable to establish communication due to radio equipment failure.",
+        "choicethree": "It is diverting to the alternate aerodrome.",
+        "choicetwo": "It is about to make a forced landing.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Continue the flight to the destination airport without any communication.",
+        "question": " An aircraft station fails to establish radio contact with an aeronautical\nstation on the designated frequency. What action is required by the pilot?",
+        "answer": "Attempt to establish contact with the station on an alternative frequency.",
+        "choicethree": "Land at the nearest airport without an ATC unit.",
+        "choicetwo": "Return to the airport of departure.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Squawk mode A code 7500.",
+        "question": " What action is required by the pilot of an aircraft station if he/she is\nunable to establish radio contact with an aeronautical station?",
+        "answer": "Try to establish communication with other aircraft or aeronautical stations.",
+        "choicethree": "Divert to the alternate airport.",
+        "choicetwo": "Land at the nearest aerodrome appropriate to the route of flight.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "When flying over desert areas.",
+        "question": " Under which of the following circumstances shall an aircraft station\nsquawk 7600?",
+        "answer": "In case of radio communication failure.",
+        "choicethree": "When entering bad weather areas.",
+        "choicetwo": "When approaching a prohibited area.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "When entering a CTR.",
+        "question": " When shall the pilot of an aircraft experiencing communications failure\nkeep a watch for instructions passed by visual signals?",
+        "answer": "When the aircraft is forming part of the aerodrome traffic at a controlled aerodrome.",
+        "choicethree": "When crossing a FIR boundary.",
+        "choicetwo": "When flying within a control area.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "land without delay and vacate the runway and report the termination of the flight.",
+        "question": " During radio communication failure, an aircraft forming part of the\naerodrome traffic at a controlled aerodrome, shall amongst other\nrequirements\u2026",
+        "answer": "keep a watch for such instructions as may be issued by visual signals.",
+        "choicethree": "leave the aerodrome traffic and divert to the next suitable aerodrome.",
+        "choicetwo": "watch such instructions as may be issued by other aircraft of the aerodrome traffic.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Blind transmission.",
+        "question": " What phrase shall be used in the event of a disruption of communication\nfor which it has been identified that the receiver is the cause of the\nmalfunction?",
+        "answer": "Transmitting blind due to receiver failure.",
+        "choicethree": "Blind emission.",
+        "choicetwo": "Communicating blind due to radio failure.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "on the international emergency frequency.",
+        "question": " \u201cA message preceded by the phrase \u201c\u201dtransmitting blind due to receiver\nfailure\u201d\u201d shall be transmitted\u2026\u201d",
+        "answer": "on the frequency in use at the time.",
+        "choicethree": "on the regional guard frequency.",
+        "choicetwo": "to all available aeronautical stations.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "\u201c\u201d\u201dRead you one, read you one\u201d\u201d.\u201d",
+        "question": " If all attempts to establish radio contact with a ground station fail, the\npilot of an aeroplane shall transmit messages preceded by the phrase\u2026",
+        "answer": "\u201c\u201d\u201dTransmitting blind\u201d\u201d.\u201d",
+        "choicethree": "\u201c\u201d\u201dPAN PAN, PAN PAN, PAN PAN\u201d\u201d.\u201d",
+        "choicetwo": "\u201c\u201d\u201dHow do you read?\u201d\u201d.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "on the emergency frequency only.",
+        "question": " In the event that a pilot is required to make a blind transmission, this\nshould be made\u2026",
+        "answer": "twice on the designated frequency.",
+        "choicethree": "only once on the designated frequency.",
+        "choicetwo": "during VFR flights only.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "join base leg when approaching the airfield for landing.",
+        "question": " \u201cWhen transmitting a message preceded by the phrase \u201c\u201dTransmitting\nblind due to receiver failure\u201d\u201d during an enroute flight, the aircraft station shall\nalso\u2026\u201d",
+        "answer": "advise the time of its next intended transmission.",
+        "choicethree": "return to the airport of departure.",
+        "choicetwo": "land at the nearest airfield/airport.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Change to frequency 121.5 MHZ and squawk 7700.",
+        "question": " When an aircraft station is unable to establish communication due to\nreceiver failure, what procedure should be taken?",
+        "answer": "\u201cTransmit reports at scheduled times or positions, preceded by the phrase \u201c\u201dTransmitting\nblind due to receiver failure\u201d\u201d.\u201d",
+        "choicethree": "\u201cTransmit at regular times or positions, the phrase \u201c\u201dTransmitting blind due to receiver\nfailure\u201d\u201d.\u201d",
+        "choicetwo": "Land at the nearest uncontrolled airfield.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 3, 4, 5",
+        "question": " \u201cA pilot is flying in airspace where no Air Traffic Control service or\nadvisory service is provided. Should the pilot suffer a receiver failure, apart\nfrom preceding all transmissions with \u201c\u201dTransmitting blind due to receiver\nfailure\u201d\u201d, which of the following actions must be taken?1. Transmit reports at\nscheduled times2. Repeat each message after transmitting it3. Advise the time\nof the next intended transmission4. Transmit information regarding the\npilotincommand\u2019s intention for continuation of the flight5. Set the appropriate\nSSR code6. Attempt to reestablish communications using the company\nfrequency\u201d",
+        "answer": "1, 2, 3, 5",
+        "choicethree": "2, 3, 5, 6",
+        "choicetwo": "2, 4, 5, 6",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1 and4",
+        "question": " \u201cFollowing a radio failure, the pilot tries to reestablish communications.\nAll transmissions are preceded with \u201c\u201dTransmitting blind. \u201c\u201dWhat must the\npilot do after this phrase?1. Set the SSR code to 75002. Repeat the message\ntwice on the designated channels3. Include the name of the station being\naddressed4. Deviate from the assigned route by at least 45\u00c2\u00b0\u201d",
+        "answer": "2 and 3",
+        "choicethree": "1 and 2",
+        "choicetwo": "3 and 4",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1 and 3",
+        "question": " \u201cHere is an extract of an exchange of radiocommunication between the\npilot of FGTPO and Lille Tower:\u201d\u201dFPO, squawk 6101.\u201d\u201d\u201d\u201d6101, FPO.\u201d\u201d\u201d\u201dFPO,\nradar identified, cleared to Lille via route SA then leave controlled airspace via\nroute N.\u201d\u201d\u201d\u201dCleared to Lille via route SA then leave controlled airspace via\nroute N, FPO.\u201d\u201dAfter a short while, FPO is entering controlled airspace.\u201d\u201dFPO,\nLille Tower, radio check 118.550.\u201d\u201dNo answer.\u201d\u201dFPO, Lille Tower, if you read\nme, squawk IDENT.\u201d\u201dNo answer but the controller`s radar shows that IDENT\nhas been operated.Assume that specific procedures for communication failure\nprocedures have NOT been established for Lille Tower. Which of the following\nstatements are correct?1. FPO shall exit controlled airspace as soon as\npossible because he/she has a communication failure.2. FPO is a controlled\nflight and must continue its transit to follow its clearance, unless this is\nincompatible with the regulation applicable for communication failure.3. FPO\nwill NOT receive any instruction from Lille Tower that will alter its transit\nclearance, other traffic will be instructed away from FPO to maintain\nseparation as applicable.4. FPO may receive additional instructions from Lille\nTower and the clearances can be acknowledged by operating the\ntransponder.\u201d",
+        "answer": "2 and 4",
+        "choicethree": "1 and 4",
+        "choicetwo": "2 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2 and 4",
+        "question": " \u201cIn the event of a communication failure, which of the following\nstatements are correct? 1. Before transmitting blind, the aircraft station shall\nattempt to establish communication on the emergency frequency. 2. After\nrecognising the voice communications failure, the aircraft station shall attempt\nto establish contact on the previous channel used. 3. An aircraft operating\nwithin a network shall monitor the appropriate VHF channel for calls from\nnearby aircraft. 4. In case all other attempts fail to establish contact, the\naircraft station shall make blind transmissions on the emergency frequency.\u201d",
+        "answer": "2 and 3",
+        "choicethree": "1 and 4",
+        "choicetwo": "1 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "If aircraft B is a VFR flight above the clouds, it may descend through the clouds to land at\nthe nearest suitable aerodrome.",
+        "question": " Two aircraft are experiencing communication failure. Aircraft A is on a\nVFR flight on the downwind leg to land at a controlled aerodrome. Aircraft B is\nalso on a VFR flight cruising atFL55. Which of the following statements is\ncorrect?",
+        "answer": "A watch shall be kept by the pilot of aircraft A as instructions may be issued by visual\nsignals.",
+        "choicethree": "The arrival report can be omitted by the pilot of aircraft A, as there is an ATC unit at the\naerodrome, but one must still be filed at the aerodrome reporting office at the aerodrome of\ndeparture.",
+        "choicetwo": "\u201cFor both aircraft, the general communication failure procedures of the ICAO \u201c\u201dRules of\nthe Air\u201d\u201d override any published local procedures.\u201d",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2,4, and 6",
+        "question": " \u201cWhen a controlled VFR flight transiting a Control Zone suffers a\ncommunications failure, what shall the pilot do?1. Continue to fly in either\nVMC or IMC as meteorological conditions dictate.2. Continue to fly in VMC.3.\nLeave the Control Zone by the shortest route taking into account the weather\nconditions, obstacles and known areas of high traffic density4. Land as soon\nas possible at the nearest controlled aerodrome in the Control Zone, watching\nfor visual signals when in the aerodrome traffic circuit.5. Land at the nearest\nsuitable aerodrome.6. Report the aircraft`s arrival by the most expeditious\nmeans to the appropriate ATS Unit.\u201d",
+        "answer": "2, 3, 5, and 6",
+        "choicethree": "1, 3, 4, and 6",
+        "choicetwo": "1, 5, and 6",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "3",
+        "question": " \u201cIn case of radio communication failure, which of the following\nstatements is/are correct?1. A VFR flight can fly in Instrument Meteorological\nConditions, as an exception.2. A VFR flight may, under certain circumstances,\nenter the relevant control zones.3. A VFR flight shall squawk 7600.\u201d",
+        "answer": "2 and 3",
+        "choicethree": "1, 2, and 3",
+        "choicetwo": "1 and 3",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 2, 3, and 6",
+        "question": " \u201cA pilot is flying VFR in controlled airspace when he/she notices a\nreceiver failure.Which of the following actions must the pilot take?1. Squawk\n7500 and IDENT.2. Transmit reports at the scheduled times or positions.3.\nPrecede the transmitted reports with the phrase \u201c\u201dTRANSMITTING BLIND DUE\nTO RECEIVER FAILURE\u201d\u201d.4. Transmit the reports on the frequency in use.5.\nDuplicate the reports on the emergency frequency 121.5 MHz.6. Exit the\ncontrolled airspace as soon as practicable.\u201d",
+        "answer": "2, 3, and 4",
+        "choicethree": "1 and 6",
+        "choicetwo": "2, 3, 4, and 5",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Return to the previous assigned frequency.",
+        "question": " When distress communications are in progress, what action should all\nother stations on the concerned frequency take?",
+        "answer": "Stop transmitting on the frequency.",
+        "choicethree": "Change to the next sector frequency.",
+        "choicetwo": "Relay distress messages to the ground station.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "MAYDAY on 121.5 MHz.",
+        "question": " You are concerned that you are in serious and imminent danger during\nflight. You are in radio contact with Midfeld Approach. What should you prefix\nyour initial emergency message with, and on what frequency should you send\nit?",
+        "answer": "MAYDAY on Midfeld approach frequency.",
+        "choicethree": "PAN on 121.5 MHz.",
+        "choicetwo": "PAN PAN on Midfeld approach frequency.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 3, 4.",
+        "question": " \u201cA distress communication is in progress and the ATS unit has already\nacknowledged the distress message. Which of the following conditions must\nbe met in order for you to transmit on the concerned frequency?1. The\ndistress is cancelled.2. The distress traffic has been transferred to other\nfrequencies.3. The ATS unit gives you permission to transmit.4. You reach\nyour next reporting point.\u201d",
+        "answer": "1, 2, 3.",
+        "choicethree": "2, 3, 4.",
+        "choicetwo": "1, 2, 4.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "that requires a PAN PAN broadcast.",
+        "question": " Regarding radiotelephony procedures, a distress condition is one\u2026",
+        "answer": "of serious and/or imminent danger requiring immediate assistance.",
+        "choicethree": "concerning the safety of an aircraft, but which does not require immediate assistance.",
+        "choicetwo": "that requires setting the transponder code 7600.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "EMERGENCY TRAFFIC TERMINATED",
+        "question": " When an aircraft has cancelled a distress, what would the station\ncontrolling the communications transmit?",
+        "answer": "DISTRESS TRAFFIC ENDED",
+        "choicethree": "EMERGENCY TRAFFIC ENDED",
+        "choicetwo": "MAYDAY TRAFFIC TERMINATED",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Transmit to the distress aircraft, giving his/her position, and offer to help.",
+        "question": " A pilot hears the start of a distress message from another aircraft to an\nATS unit. What should he/she do immediately?",
+        "answer": "Stop transmitting, write the message down, and listen to check if assistance is provided.",
+        "choicethree": "Leave the frequency and call the ATS unit on another frequency.",
+        "choicetwo": "Transmit to the ATS unit, giving his/her position, and offer to help.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "PAN PAN.",
+        "question": " When an aircraft is in distress, what radiotelephony signal is it to use\nbefore transmitting its message to ATC?",
+        "answer": "MAYDAY, preferably spoken three times.",
+        "choicethree": "PAN, preferably spoken three times.",
+        "choicetwo": "ALERFA, mandatory, spoken three times.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "5, 4, 1, 2, 3",
+        "question": " \u201cA pilot needs to transmit a message to ATC that starts with\n\u201c\u201dMAYDAY\u201d\u201d, preferably spoken three times. The elements of the message are\nlisted below. What is the preferred sequence for transmitting the elements of\nthe message?1. Current position, 2 NM south of Trent VOR, 5000 feet, heading\n320\u00c2\u00b02. Engine fire3. Scottish Control4. Returning back to EGNX5. GABFF\u201d",
+        "answer": "3, 5, 2, 4, 1",
+        "choicethree": "3, 2, 5, 1, 4",
+        "choicetwo": "4, 2, 3, 1, 5",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "PAN PAN, PAN PAN, PAN PAN",
+        "question": " Which signal should a radiotelephony distress message start with?",
+        "answer": "MAYDAY, MAYDAY, MAYDAY",
+        "choicethree": "URGENCY, URGENCY, URGENCY",
+        "choicetwo": "DISTRESS, DISTRESS, DISTRESS",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A condition concerning the attitude of an aircraft when intercepting the localizer during an\nILS approach.",
+        "question": " What is the definition of distress?",
+        "answer": "A condition of being threatened by serious and/or imminent danger and requiring\nimmediate assistance.",
+        "choicethree": "A condition concerning the safety of a person on board of an aircraft, or within sight, and\nrequiring immediate assistance.",
+        "choicetwo": "A condition concerning the safety of an aircraft or of a person on board, but which does\nnot require immediate assistance.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Any other international emergency frequency.",
+        "question": " \u201cWhich frequency shall be used for the first transmission of a\n\u201c\u201dMAYDAY\u201d\u201d call?\u201d",
+        "answer": "The frequency currently in use.",
+        "choicethree": "Any frequency at pilot`s discretion.",
+        "choicetwo": "The distress frequency 121.5 MHz.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "122.500 MHz",
+        "question": " Which of the following frequencies is an international emergency\nfrequency?",
+        "answer": "121.500 MHz",
+        "choicethree": "121.050 MHz",
+        "choicetwo": "6500 KHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "7600.",
+        "question": " An aircraft in state of emergency shall squawk\u2026",
+        "answer": "7700.",
+        "choicethree": "7500.",
+        "choicetwo": "6700.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "When following a SID.",
+        "question": " Under which circumstances shall an aircraft squawk 7700?",
+        "answer": "In distress.",
+        "choicethree": "When flying within controlled airspace.",
+        "choicetwo": "When passing the transition level.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Ask the station to change to frequency 121.5 MHZ.",
+        "question": " What action should be taken by the aircraft station first receiving a\ndistress message?",
+        "answer": "Immediately acknowledge the distress message.",
+        "choicethree": "Request position of the station in distress.",
+        "choicetwo": "Request the nature of emergency in progress, and request further intentions.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Nature of distress, aircraft call sign, aerodrome of departure, position and level, pilot`s\nintention.",
+        "question": " Which option lists the contents of a distress message and in a correct\norder?",
+        "answer": "Aircraft call sign, nature of distress, pilot`s intention, present position, level and heading.",
+        "choicethree": "Nature of distress, aircraft call sign, present position, aerodrome of destination,\nassistance required",
+        "choicetwo": "Aircraft call sign, route of flight, destination airport, nature of distress, level and heading.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Emergency transmissions shall always be made on 121.500 MHz, and the position report\nshall be placed just after the call sign of the aircraft transmitting, if possible.",
+        "question": " \u201cShortly after the initial contact the following transmission is heard on\n118.550 MHz, the Lille Tower frequency:\u201d\u201dMayday, Mayday, Mayday, Lille\nTower, FGTPO, complete engine failure, attempting a forced landing on a\ngrass strip parallel to runway 20, currently right hand downwind for runway 20,\n1000 ft.\u201d\u201dIs the transmission following the standards for declaring an\nemergency?\u201d",
+        "answer": "The necessary elements are transmitted in the specified order and on the frequency in\nuse at the time.",
+        "choicethree": "Even if the necessary elements are transmitted in the specified order, emergency\ntransmissions shall be made on 121.500 MHz.",
+        "choicetwo": "Even if the transmission is made on the frequency in use at the time, the position report\nshall be placed just after the call sign of the aircraft transmitting, if possible.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Present position and level",
+        "question": " \u201cAccording to ICAO Annex 10, an aircraft in distress shall, if possible,\ninclude in its distress signal or message specified elements in a specified\norder. Which option contains an element that can definitely be omitted from\nsuch a message in Annex 10 it is marked with \u201c\u201dtime and circumstances\npermitting\u201d\u201d?\u201d",
+        "answer": "Name of the station addressed",
+        "choicethree": "Heading",
+        "choicetwo": "Intention of the person in command",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "121.5 MHz.",
+        "question": " Which frequency should be used by an aircraft to send an urgency\nmessage?",
+        "answer": "The airground frequency in use at the time.",
+        "choicethree": "The local SearchandRescue frequency.",
+        "choicetwo": "125.1 MHz.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1, 3, 5, 2, 4.",
+        "question": " \u201cAn urgency message shall be preceded by the signal PAN PAN. It shall\nalso contain as many of the following items as required. According to ICAO\nAnnex 10, what is the ideal order for reporting these items?1: Aircraft\nidentification2: Intention of the PIC.3: Name of the station addressed.4: Nature\nof the urgency condition.5: Present position level and heading.\u201d",
+        "answer": "3, 1, 4, 2, 5.",
+        "choicethree": "3, 1, 5, 4, 2.",
+        "choicetwo": "1, 3, 4, 5, 2.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Return to the previous frequency to avoid interfering with urgency communications.",
+        "question": " A pilot in flight hears an urgency message but does not hear any station\nreplying. What action must the pilot take?",
+        "answer": "Acknowledge the urgency message.",
+        "choicethree": "Stop transmitting on the frequency until the Air Traffic Services provide replies.",
+        "choicetwo": "Squawk 7700 and retransmit all urgency messages received on the emergency frequency\n121.5 MHz.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "retransmit the urgency message as it was originally transmitted on the frequency with\nwhich you are in communication with ATC, but do not communicate directly with the aircraft\nthat made the original transmission.",
+        "question": " You receive an urgency message on the international distress frequency,\nbut no other station answers. You are required, amongst other actions, to\u2026",
+        "answer": "acknowledge the message to the aircraft in the state of urgency, then take immediate\naction to make all necessary information available to the appropriate Air Traffic Service unit.",
+        "choicethree": "acknowledge the message to the aircraft in the state of urgency, and await any\ninstructions the pilot might give you.",
+        "choicetwo": "retransmit the urgency message as it was originally transmitted on the international\ndistress frequency using your own call sign, but do not communicate directly with the aircraft\nthat made the original transmission.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Write down the information being transmitted and retransmit it on the emergency\nfrequency 121.5 MHz.",
+        "question": " A pilot in flight hears an urgency message on an area control frequency\nthat is acknowledged by the area controller. What action must the pilot take?",
+        "answer": "Take care not to interfere with the transmission of the urgency traffic.",
+        "choicethree": "Immediately stop all transmissions on the frequency being used by the urgency traffic.",
+        "choicetwo": "Immediately inform the controller of his/her position in order to provide assistance if\nnecessary.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A Distress message on the emergency frequency 121.5 MHz.",
+        "question": " You have a problem in the air while in communication with an Air Traffic\nService unit, and consider you need assistance. You do not feel in serious and\nimminent danger. What do you send?",
+        "answer": "An Urgency message on the frequency in use.",
+        "choicethree": "A Flight Regularity message on the emergency frequency 121.5 MHz.",
+        "choicetwo": "A Flight Safety message on the frequency in use.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "of being threatened by serious and/or imminent danger and of requiring immediate\nassistance.",
+        "question": " \u201cWhat is the definition of urgency?A condition\u2026\u201d",
+        "answer": "concerning the safety of an aircraft other vehicles or of a person on board, but which does\nnot require immediate assistance.",
+        "choicethree": "concerning the safety of a person on board or within sight and requiring immediate\nassistance.",
+        "choicetwo": "concerning the attitude of an aircraft when intercepting the localizer during an ILS\napproach which does not require immediate assistance.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "URGENCY, spoken three times.",
+        "question": " An urgency message shall be preceded by the radiotelephony urgency\nsignal\u2026",
+        "answer": "PAN PAN, spoken three times.",
+        "choicethree": "ALERFA, spoken three times.",
+        "choicetwo": "MAYDAY, spoken three times.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Any frequency at pilot`s discretion.",
+        "question": " Which frequency shall be used for the first transmission of an urgency\ncall?",
+        "answer": "The airground frequency in use at the time.",
+        "choicethree": "The international emergency frequency.",
+        "choicetwo": "The regional guard frequency.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The order of the elements in this emergency message is incorrect, if possible, the present\nposition shall follow the intentions of the person in command.",
+        "question": " \u201cFGTPO has already been in contact with Lille Tower, and sends the\nfollowing message:\u201d\u201dPAN PAN, PAN PAN, PAN PAN, Lille Tower, FHDJF,\nsmoke on board, right hand base for runway 20,requesting immediate landing\nrunway 20.\u201d\u201dWhich of the following statements is correct as regards the\ncompliance of the message with the standards for urgency and emergency\ntransmissions?\u201d",
+        "answer": "The order of the elements in this urgency message is incorrect, if possible, the present\nposition shall follow the intentions of the person in command.",
+        "choicethree": "The order of the elements in this urgency message is correct.",
+        "choicetwo": "The order of the elements in this emergency message is correct.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "ALEXANDER CONTROL, FASTAIR 789, 20 MILES WEST OF WALDEN, ESTIMATED\nTIME EN ROUTE 20 MINUTES, ESTIMATED ARRIVAL 35, FL150, TRANSPONDER\nCHARLIE, ONE SICK PASSENGER ON BOARD, RETURNING TO WALDEN.",
+        "question": " \u201cShortly after takeoff for a crosscountry flight from Walden, with the call\nsign Fastair 789,one of your passengers informs you about feeling unwell. You\nare already in the control area of Alexander Control. A message must be sent\nto Alexander Control. Which option is most accurately in compliance with the\nstandards for messages on this type of situation? \u201c\u201dPAN PAN, PAN PAN, PAN\nPAN\u2026\u201d",
+        "answer": "ALEXANDER CONTROL, FASTAIR 789, A PASSENGER IS FEELING UNWELL,\nRETURNING TO WALDEN, 20 MILES WEST OF WALDEN, FL150, HEADING 280.",
+        "choicethree": "MEDICAL, FASTAIR 789, 20 MILES WEST OF WALDEN, ONE SICK PASSENGER ON\nBOARD, RETURNING TO WALDEN, ESTIMATED TIME EN ROUTE 20 MINUTES,\nESTIMATED ARRIVAL 35, FL150, TRANSPONDER CHARLIE.",
+        "choicetwo": "MEDICAL, FASTAIR 789, A PASSENGER IS FEELING UNWELL, RETURNING TO\nWALDEN, 20 MILES WEST OF WALDEN, FL150, HEADING 280.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "In urgency transmissions the name of the station addressed shall be omitted or\nabbreviated to save time.",
+        "question": " \u201cFGTPO is already in contact with Lille Tower and sends the following\nmessage:\u201d\u201dPAN PAN, PAN PAN, PAN PAN, Lille, FGTPO, losing engine power,\nrequesting immediate landing runway 20, right hand base for runway\n20.\u201d\u201dWhich of the following statements is correct as regards the compliance of\nthe message with the standards for urgency transmissions?\u201d",
+        "answer": "Urgency transmissions shall be made on the airground frequency in use at the time.",
+        "choicethree": "Urgency transmissions shall be made on the 121.500 MHz frequency.",
+        "choicetwo": "The urgency standard phrase is MAYDAY instead of PAN PAN.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Increasing the altitude of the receiving aircraft.",
+        "question": " Which of the following can be expected to reduce the range at which an\naircraft can receive VHF transmissions from a ground station?",
+        "answer": "Vehicles parked close to the ground transmitter.",
+        "choicethree": "A temperature inversion above the aircraft`s altitude.",
+        "choicetwo": "Changing frequency to one at the lower end of the VHF band.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A groundtoair message to an aircraft flying at 30000 feet.",
+        "question": " Radio signals are attenuated as they pass through the troposphere.\nAssuming they are transmitted at the same strength, which of the following\nVHF signals is likely to suffer least attenuation?",
+        "answer": "An airtoair communication between two aircraft flying at 30000 feet.",
+        "choicethree": "An airtoground message from an aircraft flying at 30000 feet.",
+        "choicetwo": "An airtoair communication between two aircraft flying at 10000 feet.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "8 times as strong",
+        "question": " Assuming the VHF signal has no other attenuation factors, compared to\nthe signal strength received 100 NM from the transmitter, the strength received\n50 NM from the transmitter will be\u2026",
+        "answer": "4 times as strong.",
+        "choicethree": "10 times as strong.",
+        "choicetwo": "twice as strong.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "frequencymodulated direct waves in the VHF band.",
+        "question": " Voice communication transmissions in the Aeronautical Mobile Service\nare received mainly as \u2026",
+        "answer": "amplitudemodulated direct waves in the VHF band.",
+        "choicethree": "amplitudemodulated surface waves in the UHF band.",
+        "choicetwo": "frequencymodulated surface waves in the UHF band.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "200NM",
+        "question": " Flying at 24000 feet over the ocean, you receive distress messages on the\nVHF distress frequency from an aircraft as it prepares to ditch. The final\ntransmission you receive fades as the pilot transmits the aircraft\u2019s altitude to\nbe 2000 feet. Assuming no attenuation factors, at approximately what range\nfrom you would you expect the distress aircraft to be?",
+        "answer": "246 NM",
+        "choicethree": "200 km",
+        "choicetwo": "246 km",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "120NM away whose antenna is at an elevation of 200 feetAMSL.",
+        "question": " Because of overcast cloud, you are unable to climb above an altitude of\n1000 feet over the sea, but you need to pass an urgent message to an\naeronautical station by VHF. Assuming fuel is not a problem, there is no wind,\nand the signal has no attenuation factors, towards which of these stations\nshould you fly to pass your message as soon as possible? A station\u2026",
+        "answer": "130NM away whose antenna is at an elevation of 550 feet AMSL.",
+        "choicethree": "110NM away whose antenna is at an elevation of 30 feet AMSL.",
+        "choicetwo": "140 NM away whose antenna is at an elevation of 800 feet AMSL.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "197 km",
+        "question": " You are flying over the sea towards the coast at 20000 ft. What is the\nmaximum range at which you should expect to achieve VHF communications\nwith an aeronautical station situated on a 360 ft cliff on the coast, assuming no\nattenuation factors?",
+        "answer": "197 NM",
+        "choicethree": "160 NM",
+        "choicetwo": "160 km",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "UHF, 8.33 MHz spacing.",
+        "question": " What is the frequency band, and the spacing between allocated\nfrequencies, used for voice communications by the Aeronautical Mobile\nService?",
+        "answer": "VHF, 8.33 kHz spacing.",
+        "choicethree": "UHF, 25 kHz spacing.",
+        "choicetwo": "VHF, 25 MHz spacing.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "2.5kHz",
+        "question": " Which is the minimum separation between assignable frequencies in the\nAeronautical Mobile Service VHF band?",
+        "answer": "8.33 kHz",
+        "choicethree": "83.3kHz",
+        "choicetwo": "25 kHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "3 MHz to 30 MHz",
+        "question": " The radio frequency spectrum is divided into various bands. What is the\nrange of frequencies that corresponds to the Very High Frequency VHF band?",
+        "answer": "30 MHz to 300 MHz",
+        "choicethree": "300 MHz to 3000 MHz",
+        "choicetwo": "300 kHz to 3000 kHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "25 MHz",
+        "question": " What is the radio equipment channel spacing requirement for aircraft\noperating above FL 195 in the ICAO European Region?",
+        "answer": "8.33 kHz",
+        "choicethree": "8.33 MHz",
+        "choicetwo": "25 kHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "300 kHz to 3000 kHz",
+        "question": " Which is the High Frequency HF radio frequency band?",
+        "answer": "3 MHz to 30 MHz",
+        "choicethree": "300 MHz to 3000 MHz",
+        "choicetwo": "30 MHz to 300 MHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "MF Medium Frequency.",
+        "question": " To which frequency band does the frequency 118.075 MHz correspond?",
+        "answer": "VHF Very High Frequency.",
+        "choicethree": "HF High Frequency.",
+        "choicetwo": "UHF Ultra High Frequency.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "scatter propagation.",
+        "question": " Under normal conditions, the VHF propagation path is achieved by means\nof\u2026",
+        "answer": "the direct wave line of sight.",
+        "choicethree": "duct propagation.",
+        "choicetwo": "sky wave reflection by the ionosphere.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Duct propagation, also called superrefraction.",
+        "question": " Which factor reduces the effective range of groundtoair VHF\ntransmissions?",
+        "answer": "High terrain interrupting the line of sight.",
+        "choicethree": "Increasing the aircraft`s altitude.",
+        "choicetwo": "Raising the height of the ground transmitter aerial.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "duct propagation.",
+        "question": " If two radio waves from the same transmitter reach the receiver by\ndifferent paths at the same time, there will be phase differences between the\nsignals. These phase differences will cause changes in signal strength, so\nproducing the effect known as\u2026",
+        "answer": "fading.",
+        "choicethree": "superrefraction.",
+        "choicetwo": "scatter propagation.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "LF and VHF.",
+        "question": " Which are the radio frequency bands normally used for aeronautical radio\ncommunications?",
+        "answer": "VHF and HF.",
+        "choicethree": "UHF and VHF.",
+        "choicetwo": "VHF and MF.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "1 and 3.",
+        "question": " \u201cUnder normal conditions, which of the following limit the effective VHF\ntransmission range?1. The Earth\u2019s curvature2.Line of sight3. Height of the\nionosphere4. Angle of the radio wave with the vertical\u201d",
+        "answer": "1 and 2.",
+        "choicethree": "3 and 4.",
+        "choicetwo": "2 and 3.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "VHF band, which includes higher frequencies than the UHF band.",
+        "question": " The frequencies normally used for voice communications in the\nAeronautical Mobile Service are in the.",
+        "answer": "VHF band, which includes lower frequencies than the SHF band.",
+        "choicethree": "UHF band, which includes higher frequencies than the SHF band.",
+        "choicetwo": "UHF band, which includes lower frequencies than the SHF band.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "108.000 117.975 MHz",
+        "question": " Which is the frequency band containing frequencies of the Aeronautical\nMobile Service?",
+        "answer": "118.000 136.975 MHZ",
+        "choicethree": "11650 13200 KHz",
+        "choicetwo": "1810 2850 KHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Medium frequency",
+        "question": " To which frequency bands do the frequencies 118.000 136.975 MHz of the\nAeronautical Mobile Service belong?",
+        "answer": "Very high frequency",
+        "choicethree": "Very low frequency",
+        "choicetwo": "Low frequency",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "50 KHz",
+        "question": " Which is the frequency separation between consecutive frequencies in\nthe VHF band?",
+        "answer": "25 KHz",
+        "choicethree": "250 KHz",
+        "choicetwo": "75 KHz",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Similar to short waves with practically no atmospheric disturbance.",
+        "question": " What are the propagation characteristics of VHF?",
+        "answer": "Practically straightline similar to light waves.",
+        "choicethree": "The waves are reflected at the ionosphere at the height of about 100 km and reach the\nearth surface in the form of skywaves.",
+        "choicetwo": "The waves travel along the surface of the earth and penetrate into valleys in a way that\ntopographical obstacles have no influence.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "The ionosphere.",
+        "question": " Which phenomena will normally influence the reception of VHF\ntransmission?",
+        "answer": "Level of aircraft and terrain elevations.",
+        "choicethree": "Day and night effect.",
+        "choicetwo": "Electrical discharges as they happen frequently in thunderstorms.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Aircraft at low level, far away from the ground station, in the radio shadow zone of a hill.",
+        "question": " Under which circumstances may you expect a solid reception of the\nTOWER frequency 118.2 MHz?",
+        "answer": "Aircraft at high level in the vicinity of the ground station.",
+        "choicethree": "Aircraft at low level but far away from the ground station.",
+        "choicetwo": "Aircraft at low level, in the vicinity of the ground station, in the radio shadow zone of a hill.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "About 8 NM.",
+        "question": " Which is the maximum distance at which you might expect solid VHF\ncontact over flat terrain at flight level 50?",
+        "answer": "About 85 NM.",
+        "choicethree": "About 150 NM.",
+        "choicetwo": "About 15 NM.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "About 30 NM.",
+        "question": " Which is the maximum distance at which you might expect solid VHF\ncontact over flat terrain at flight level 100?",
+        "answer": "About 120 NM.",
+        "choicethree": "About 300 NM.",
+        "choicetwo": "About 12 NM.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Time of day.",
+        "question": " Which of the following can change the effective range of VHF radio\ntransmissions?",
+        "answer": "Transmitter power.",
+        "choicethree": "Aurora borealis.",
+        "choicetwo": "Doppler effect.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "diffraction of ground waves and ionospheric attenuation.",
+        "question": " The effective range and quality of radio transmissions are reduced at\nbands of VHF and above due to\u2026",
+        "answer": "tropospheric conditions and attenuation as a result of atmospheric absorption.",
+        "choicethree": "ionospheric attenuation and the tropospheric conditions.",
+        "choicetwo": "attenuation as a result of atmospheric absorption and diffraction of ground waves.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "It is often subject to ionospheric reflection.",
+        "question": " Which option best describes VHF propagation?",
+        "answer": "It can be modelled as lineofsight propagation.",
+        "choicethree": "Its propagation is unaffected by land or mountains.",
+        "choicetwo": "It is similar to HF propagation.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "A rapid temperature decrease.",
+        "question": " Which of the factors given below is most likely to degrade the quality of\nradio transmission on approach?",
+        "answer": "Mountainous terrain.",
+        "choicethree": "Strong headwind.",
+        "choicetwo": "A solid layer of clouds.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    },
+    {
+        "choiceone": "Initiate a descent.",
+        "question": " A pilot of an aircraft has difficulties hearing a VHF radio transmission due\nto its distance from the transmitter. What action is most likely to help the pilot\nto improve the reception?",
+        "answer": "Initiate a climb.",
+        "choicethree": "Initiate a turn.",
+        "choicetwo": "Set the transponder on standby.",
+        "source": "ECQB question bank",
+        "level": "CPL"
+    }
+]

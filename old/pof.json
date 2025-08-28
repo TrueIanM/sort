@@ -1,0 +1,2002 @@
+[
+    {
+        "choiceone": "I N / m, II kg.",
+        "question": " The units of wing loading I W / S and II dynamic pressure q are:",
+        "answer": "I N / m?, II N / m?.",
+        "choicethree": "I N / m?, II kg / m?.",
+        "choicetwo": "I kg / m, II N / m?.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "F = m / a",
+        "question": " Which formula or equation describes the relationship between force F ,\nacceleration a and mass m ?",
+        "answer": "F = m a",
+        "choicethree": "a = F m",
+        "choicetwo": "m = F a",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "only in the direction of the total pressure.",
+        "question": " Static pressure acts:",
+        "answer": "in all directions.",
+        "choicethree": "only in the direction of the flow.",
+        "choicetwo": "only perpendicular to the direction of the flow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "not change.",
+        "question": " If in a two dimensional incompressible and subsonic flow, the streamlines\nconverge the static pressure in the flow will:",
+        "answer": "decrease.",
+        "choicethree": "increase.",
+        "choicetwo": "increase initially, then decrease.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "pt = q ps",
+        "question": " \u201cBernoulli\u2019s equation can be written as: pt = total pressure, ps = static\npressure and q = dynamic pressure \u201d",
+        "answer": "pt = ps + q",
+        "choicethree": "pt = ps / q",
+        "choicetwo": "pt = ps q",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "kg/cm?.",
+        "question": " The SI unit of measurement for density is:",
+        "answer": "kg/m?.",
+        "choicethree": "bar.",
+        "choicetwo": "psi.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "static pressure minus dynamic pressure.",
+        "question": " \u201cTotal pressure is: rho = density \u201d",
+        "answer": "static pressure plus dynamic pressure.",
+        "choicethree": "? rho V?.",
+        "choicetwo": "measured at a small hole in a surface, parallel to the local stream.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is the pressure in a point at which the velocity has become zero.",
+        "question": " The subsonic static pressure:",
+        "answer": "decreases in a flow in a tube when the diameter decreases.",
+        "choicethree": "increases in a flow in a tube when the diameter decreases.",
+        "choicetwo": "is the total pressure plus the dynamic pressure.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increases with increasing cross sectional area.",
+        "question": " \u201cAssuming subsonic incompressible flow, how will air density change as air\nflows through a tube of increasing cross sectional area? The air density:\u201d",
+        "answer": "does not vary.",
+        "choicethree": "depends upon the shape of the tube alone and not its cross sectional area.",
+        "choicetwo": "decreases with increasing cross sectional area.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "pt + ps = q.",
+        "question": " \u201cBernoulli\u2019s equation can be written as: pt = total pressure, ps = static\npressure, q = dynamic pressure \u201d",
+        "answer": "pt q = ps.",
+        "choicethree": "pt = ps q.",
+        "choicetwo": "pt = q ps.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decreases.",
+        "question": " For a subsonic flow the continuity equation states that if the cross\nsectional area of a tube decreases, the speed of the flow:",
+        "answer": "increases.",
+        "choicethree": "first decreases then increases.",
+        "choicetwo": "does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The mass of an object depends on the acceleration due to gravity.",
+        "question": " Which of these statements about weight or mass is correct?",
+        "answer": "The weight of an object depends on the acceleration due to gravity.",
+        "choicethree": "In the SI system the unit of measurement for weight is the kilogram.",
+        "choicetwo": "Mass = weight volume.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Dynamic pressure is maximum at the stagnation point.",
+        "question": " Which of these statements about Bernoulli\u2019s equation is correct?",
+        "answer": "Total pressure is equal to static pressure when the flow velocity is zero.",
+        "choicethree": "Dynamic pressure decreases as static pressure decreases.",
+        "choicetwo": "Dynamic pressure increases as static pressure increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is lower than in the\nundisturbed airflow.2. The speed of the airflow in the throat is the same as in\nthe undisturbed airflow.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is lower than in the\nundisturbed airflow.2. The speed of the airflow in the throat is higher than in\nthe undisturbed airflow.\u201d",
+        "answer": "1 is correct, 2 is correct.",
+        "choicethree": "1 is incorrect, 2 is incorrect.",
+        "choicetwo": "1 is incorrect, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is the same as in the\nundisturbed airflow.2. The speed of the airflow in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct? 1. The static pressure in the throat is the same as in the\nundisturbed airflow. 2. The speed of the airflow in the throat is higher than in\nthe undisturbed airflow.\u201d",
+        "answer": "1 is incorrect, 2 is correct.",
+        "choicethree": "1 is correct, 2 is incorrect.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is higher than in the\nundisturbed airflow.2. The speed of the airflow in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is higher than in the\nundisturbed airflow.2. The speed of the airflow in the throat is the same as in\nthe undisturbed airflow.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is higher than in the\nundisturbed airflow.2. The speed of the airflow in the throat is higher than in\nthe undisturbed airflow.\u201d",
+        "answer": "1 is incorrect, 2 is correct.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the undisturbed airflow is the\nsame as in the throat.2. The speed in the undisturbed airflow is higher than in\nthe throat.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the undisturbed airflow is higher\nthan in the throat.2. The speed in the undisturbed airflow is the same as in the\nthroat.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is incorrect.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the undisturbed airflow is higher\nthan in the throat.2. The speed in the undisturbed airflow is higher than in the\nthroat.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?1. The static pressure in the throat is lower than in the\nundisturbed airflow.2. The speed of the airflow in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure decreases as the streamlines converge.2. The\nvelocity increases as the streamlines converge.\u201d",
+        "answer": "1 is correct, 2 is correct.",
+        "choicethree": "1 is correct, 2 is incorrect.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure increases as the streamlines converge.2. The\nvelocity decreases as the streamlines converge.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure decreases as the streamlines converge.2. The\nvelocity decreases as the streamlines converge.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure increases as the streamlines diverge.2. The\nvelocity increases as the streamlines diverge.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure does not change as the streamlines diverge.2.\nThe velocity increases as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure decreases as the streamlines diverge.2. The\nvelocity increases as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure increases as the streamlines diverge.2. The\nvelocity does not change as the streamlines diverge.\u201d",
+        "answer": "1 is correct, 2 is incorrect.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure does not change as the streamlines diverge.2.\nThe velocity does not change as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is the\nsame as in the throat.II. The total pressure in the undisturbed airflow is lower\nthan in the throat.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is the\nsame as in the throat.II. The total pressure in the undisturbed airflow is higher\nthan in the throat.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is correct, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is\nhigher than in the throat.II. The total pressure in the undisturbed airflow is\nlower than in the throat.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is\nhigher than in the throat.II. The total pressure in the undisturbed airflow is the\nsame as in the throat.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is lower than in the\nundisturbed airflow.II. The total pressure in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is lower than in the\nundisturbed airflow.II. The total pressure in the throat is the same as in the\nundisturbed airflow.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is lower than in the\nundisturbed airflow.II. The total pressure in the throat is higher than in the\nundisturbed airflow.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is correct, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is the same as in\nthe undisturbed airflow.II. The total pressure in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is the same as in\nthe undisturbed airflow.II. The total pressure in the throat is higher than in the\nundisturbed airflow.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is higher than in the\nundisturbed airflow.II. The total pressure in the throat is lower than in the\nundisturbed airflow.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is higher than in the\nundisturbed airflow.II. The total pressure in the throat is the same as in the\nundisturbed airflow.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the throat is higher than in the\nundisturbed airflow.II. The total pressure in the throat is higher than in the\nundisturbed airflow.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is correct.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure decreases as the streamlines diverge.2. The\nvelocity does not change as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is incorrect.",
+        "choicethree": "1 is correct, 2 is correct.",
+        "choicetwo": "1 is correct, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is correct, 2 is incorrect.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure increases as the streamlines diverge.2. The\nvelocity decreases as the streamlines diverge.\u201d",
+        "answer": "1 is correct, 2 is correct.",
+        "choicethree": "1 is incorrect, 2 is correct.",
+        "choicetwo": "1 is incorrect, 2 is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is incorrect.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure does not change as the streamlines diverge.2.\nThe velocity decreases as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is correct.",
+        "choicethree": "1 is correct, 2 is incorrect.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 is incorrect, 2 is incorrect.",
+        "question": " \u201cWhich of these statements about a steady subsonic flow are correct or\nincorrect?1. The static pressure decreases as the streamlines diverge.2. The\nvelocity decreases as the streamlines diverge.\u201d",
+        "answer": "1 is incorrect, 2 is correct.",
+        "choicethree": "1 is correct, 2 is incorrect.",
+        "choicetwo": "1 is correct, 2 is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is the\nsame as in the throat.II. The total pressure in the undisturbed airflow and in the\nthroat is the same.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is\nlower than in the throat.II. The total pressure in the undisturbed airflow is\nlower than in the throat.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is\nlower than in the throat.II. The total pressure in the undisturbed airflow and in\nthe throat is the same.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cConsidering subsonic incompressible airflow through a Venturi, which\nstatement is correct?I. The dynamic pressure in the undisturbed airflow is\nlower than in the throat.II. The total pressure in the undisturbed airflow is\nhigher than in the throat.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "kg/m? and kg.",
+        "question": " The SI units of air density and force are respectively\u2026",
+        "answer": "kg/m? and N.",
+        "choicethree": "N/m? and N.",
+        "choicetwo": "N/kg and kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "N",
+        "question": " What is the SI unit of measurement for power?",
+        "answer": "W",
+        "choicethree": "J",
+        "choicetwo": "Pa",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "joule.",
+        "question": " The following unit of measurement: kgm/s? is expressed in the SI system\nas\u2026",
+        "answer": "newton.",
+        "choicethree": "watt.",
+        "choicetwo": "pascal.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "bar/dm?.",
+        "question": " The pascal is the SI derived unit of pressure. It is equivalent to\u2026",
+        "answer": "N/m?.",
+        "choicethree": "lb/gal.",
+        "choicetwo": "kg/m?.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Dynamic pressure decreases as static pressure decreases.",
+        "question": " Which of these statements is correct with regard to Bernoulli\u2019s equation?",
+        "answer": "Dynamic pressure is zero when the flow velocity is zero.",
+        "choicethree": "Total pressure is zero when the flow velocity is zero.",
+        "choicetwo": "Dynamic pressure increases as static pressure increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "lower and the speed is higher than in the throat.",
+        "question": " Considering subsonic incompressible airflow through a Venturi, in the\nundisturbed airflow the static pressure is\u2026",
+        "answer": "higher and the speed is lower than in the throat.",
+        "choicethree": "higher and the speed is higher than in the throat.",
+        "choicetwo": "lower and the speed is lower than in the throat.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "first increases then decreases.",
+        "question": " For a subsonic flow, the continuity equation states that if the cross\nsectional area of a stream tube increases, the speed of the flow\u2026",
+        "answer": "decreases.",
+        "choicethree": "increases.",
+        "choicetwo": "does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase as air density increases.",
+        "question": " The difference between IAS and TAS will\u2026",
+        "answer": "decrease as altitude decreases.",
+        "choicethree": "increase as temperature decreases.",
+        "choicetwo": "decrease as speed increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "p x T / rho = constant",
+        "question": " \u201cWhich formula expresses the relationship between pressure, density, and\nabsolute temperature of a given mass of air?The following mathematical\nsymbols are used:p: pressurerho: densityT: absolute temperaturex: multiplied\nby/: divided by\u201d",
+        "answer": "p / rho x T = constant",
+        "choicethree": "p x rho / T = constant",
+        "choicetwo": "rho / T x p = constant",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "and static pressure are both higher than in the throat.",
+        "question": " Considering subsonic incompressible airflow through a Venturi, in the\nundisturbed airflow, the dynamic pressure\u2026",
+        "answer": "is lower and the static pressure is higher than in the throat.",
+        "choicethree": "is higher and the static pressure is lower than in the throat.",
+        "choicetwo": "and static pressure are both lower than in the throat.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The static pressure increases as the streamlines converge.",
+        "question": " For a steady subsonic airflow, which statement is correct?",
+        "answer": "The static pressure decreases as the streamlines converge.",
+        "choicethree": "The velocity decreases as the streamlines converge.",
+        "choicetwo": "The velocity does not change as the streamlines converge.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase the mass flow.",
+        "question": " Consider a steady, low subsonic flow through a stream tube. An increase\nin the temperature of the airflow will\u2026",
+        "answer": "not affect the mass flow.",
+        "choicethree": "decrease the mass flow.",
+        "choicetwo": "increase the mass flow when the tube is divergent in the direction of the flow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The speed of the airflow in the throat is lower than in the undisturbed airflow.",
+        "question": " In relation to subsonic incompressible airflow through a Venturi, which of\nthe following statements is correct?",
+        "answer": "The speed in the undisturbed airflow is lower than in the throat.",
+        "choicethree": "The static pressure in the undisturbed airflow is lower than in the throat.",
+        "choicetwo": "The static pressure in the throat is the same as in the undisturbed airflow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "after the passing through the throat falls.",
+        "question": " \u201cIn relation to subsonic incompressible airflow through a Venturi, which of\nthe following statements is correct?The static pressure\u2026\u201d",
+        "answer": "in the throat is lower than in the undisturbed airflow.",
+        "choicethree": "in the throat is higher than in the undisturbed airflow.",
+        "choicetwo": "in the throat is equal to that of the undisturbed airflow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the chord line of the aerofoil and the fuselage centreline.",
+        "question": " The angle of attack of a two dimensional wing section is the angle\nbetween:",
+        "answer": "the chord line of the aerofoil and the free stream direction.",
+        "choicethree": "the chord line and the camber line of the aerofoil.",
+        "choicetwo": "the fuselage centreline and the free stream direction.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "climb path angle.",
+        "question": " The angle between the direction of the undisturbed airflow relative wind\nand the chord line of an aerofoil is the:",
+        "answer": "angle of attack.",
+        "choicethree": "glide path angle.",
+        "choicetwo": "same as the angle between chord line and fuselage axis.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "horizon.",
+        "question": " Drag is in the direction of and lift is perpendicular to the:",
+        "answer": "relative wind/airflow.",
+        "choicethree": "chord line.",
+        "choicetwo": "longitudinal axis.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "are normal to each other at just one angle of attack.",
+        "question": " The lift and drag forces, acting on an aerofoil:",
+        "answer": "depend on the pressure distribution around the aerofoil.",
+        "choicethree": "are proportional to each other, independent of angle of attack.",
+        "choicetwo": "vary linearly with the angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increases, proportional to the angle of attack until 40 degrees.",
+        "question": " \u201cThe lift force, acting on an aerofoil: no flow separation \u201d",
+        "answer": "is mainly caused by reduced pressure on the upper surface.",
+        "choicethree": "is maximum at an angle of attack of 2 degrees.",
+        "choicetwo": "is mainly caused by overpressure at the underside of the aerofoil.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "vertical component of the total aerodynamic force, perpendicular to the undisturbed\nairflow.",
+        "question": " Lift is the:",
+        "answer": "component of the total aerodynamic force, perpendicular to the undisturbed airflow.",
+        "choicethree": "component of the total aerodynamic force, perpendicular to the mean aerodynamic chord.",
+        "choicetwo": "component of the total aerodynamic force, perpendicular to the local airflow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "undisturbed airflow and the mean camber line.",
+        "question": " The angle of attack of an aerofoil section is defined as the angle between\nthe:",
+        "answer": "undisturbed airflow and the chord line.",
+        "choicethree": "local airflow and the mean camber line.",
+        "choicetwo": "local airflow and the chord line.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "neither lift nor drag.",
+        "question": " A flat plate, when positioned in the airflow at a small angle of attack, will\nproduce:",
+        "answer": "both lift and drag.",
+        "choicethree": "drag but no lift.",
+        "choicetwo": "lift but no drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "chord line.",
+        "question": " The forces of lift and drag on an aerofoil are, respectively, normal and\nparallel to the\u2026",
+        "answer": "relative airflow.",
+        "choicethree": "horizontal.",
+        "choicetwo": "longitudinal axis.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "negative.",
+        "question": " When the lift coefficient of a symmetrical aerofoil section is zero, the\npitching moment is\u2026",
+        "answer": "zero.",
+        "choicethree": "positive.",
+        "choicetwo": "maximum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "zero.",
+        "question": " When the lift coefficient of a positively cambered aerofoil section is zero,\nthe pitching moment is\u2026",
+        "answer": "negative.",
+        "choicethree": "positive.",
+        "choicetwo": "maximum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "negative.",
+        "question": " When the lift coefficient of a negatively cambered aerofoil section is zero,\nthe pitching moment is\u2026",
+        "answer": "positive.",
+        "choicethree": "maximum.",
+        "choicetwo": "zero.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "camber line and the horizontal.",
+        "question": " The angle of attack of an aerofoil section is the angle between the\u2026",
+        "answer": "chord line and the relative undisturbed airflow.",
+        "choicethree": "camber line and the downwash.",
+        "choicetwo": "chord line and the bottom surface of the aerofoil.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "between the aeroplane flight path and the horizon.",
+        "question": " The term Angle of Attack in a two dimensional flow is defined as the\nangle\u2026",
+        "answer": "between the chord line and the relative airflow.",
+        "choicethree": "for maximum lift/drag ratio.",
+        "choicetwo": "formed by the longitudinal axis of the aeroplane and the chord line of the wing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "camber.",
+        "question": " The relative thickness of an aerofoil is expressed in:",
+        "answer": "chord.",
+        "choicethree": "degrees cross section tail angle.",
+        "choicetwo": "meters.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the upper surface of the aerofoil is curved.",
+        "question": " An aerofoil is cambered when:",
+        "answer": "the line, which connects the centres of all inscribed circles, is curved.",
+        "choicethree": "the chord line is curved.",
+        "choicetwo": "the maximum thickness is large compared with the length of the chord.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "upper camber line.",
+        "question": " A line connecting the leading and trailing edge midway between the upper\nand lower surface of an aerofoil, is the definition of the\u2026",
+        "answer": "camber line.",
+        "choicethree": "mean aerodynamic chord line.",
+        "choicetwo": "chord line.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "glide angle.",
+        "question": " The angle between the aeroplane longitudinal axis and the wing root chord\nline is the:",
+        "answer": "angle of incidence.",
+        "choicethree": "flight path angle.",
+        "choicetwo": "angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "tip chord and the wing span.",
+        "question": " The aspect ratio of a wing is the ratio between the:",
+        "answer": "wing span and the mean geometric chord.",
+        "choicethree": "chord and root chord.",
+        "choicetwo": "wing span and the root chord.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the leading edge of the wing and the lateral axis.",
+        "question": " Wing sweep angle is the angle between:",
+        "answer": "the quarter chord line of the wing and the lateral axis.",
+        "choicethree": "the wing plane and the horizontal with the aeroplane in an unbanked, level condition.",
+        "choicetwo": "the quarter chord line of the wing and the normal axis.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the average chord of the aeroplane\u2019s wing, which is used to determine the pitching\nmoment and lift characteristic of the whole wing.",
+        "question": " The Mean Aerodynamic Chord MAC for a given wing of any planform is\u2026",
+        "answer": "the chord of an equivalent untwisted, rectangular wing with the same pitching moment\nand lift characteristics as the actual wing.",
+        "choicethree": "the chord of a equivalent rectangular wing with the same leading and trailing edge\npositions as the actual wing half way between the wing root and wing tip.",
+        "choicetwo": "determined by dividing the actual aeroplane\u2019s wing area by the wing span.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "net wing area over wing span.",
+        "question": " Aspect ratio of a tapered wing, is the ratio of\u2026",
+        "answer": "wing span squared over gross wing area.",
+        "choicethree": "wing tip chord over wing root chord.",
+        "choicetwo": "average wing chord over wingspan.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "fin chord line and the horizontal plane.",
+        "question": " An aeroplane\u2019s angle of incidence is defined as the angle between the\u2026",
+        "answer": "longitudinal axis and the wing root chord line.",
+        "choicethree": "horizontal stabiliser chord line and the normal axis.",
+        "choicetwo": "lateral axis and the wing tip chord line.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "wing area divided by the mean aerodynamic chord.",
+        "question": " The mean geometric chord of a wing is the\u2026",
+        "answer": "wing area divided by the wing span.",
+        "choicethree": "wingspan squared divided by the wing area.",
+        "choicetwo": "wingspan divided by the gross wing area.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "mean geometric chord and average chord.",
+        "question": " The taper ratio of a wing is the ratio between the\u2026",
+        "answer": "tip chord and root chord.",
+        "choicethree": "root chord and tip chord.",
+        "choicetwo": "average chord and mean geometric chord.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Wing area: 18.75 m2 Aspect ratio: 10",
+        "question": " \u201cFor this question use annex ECQB FCL 081 00002.Given the wing\nplanform represented in the diagram and the following dimensions:Span 12.5\nm Root chord 1.5 m Tip chord 1.0 mThe correct values of wing area and taper\nratio or aspect ratio are:\u201d",
+        "answer": "Wing area: 15.625 m2 Taper ratio: 0.666",
+        "choicethree": "Wing area: 18.75 m2 Taper ratio: 1.5",
+        "choicetwo": "Wing area: 15.625 m2 Aspect ratio: 12.5",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "CL decreases but CD remains unaffected.",
+        "question": " Upon extension of a wing spoiler, if the angle of attack remains constant:",
+        "answer": "CD increases and CL decreases.",
+        "choicethree": "CD increases but CL remains unaffected.",
+        "choicetwo": "both CL and CD increase.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "drag increases but lift remains constant.",
+        "question": " When a wing spoiler is extended at constant angle of attack:",
+        "answer": "drag increases but lift decreases.",
+        "choicethree": "both drag and lift decrease.",
+        "choicetwo": "both drag and lift increase.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "assist the ailerons in obtaining a higher roll rate.",
+        "question": " Wing spoilers are deflected symmetrically in flight in order to:",
+        "answer": "decelerate the aeroplane and/or increase its rate of descent.",
+        "choicethree": "improve glide performance increase lift /drag ratio .",
+        "choicetwo": "prevent aeroplane yaw.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase lift and drag.",
+        "question": " Spoilers mounted on the wing upper surface can be used to:",
+        "answer": "assist the ailerons.",
+        "choicethree": "assist the elevators.",
+        "choicetwo": "prevent aeroplane yaw following engine failure.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Flap extension reduces the maximum lift/drag ratio thus reducing the minimum rate of\ndescent.",
+        "question": " Which statement is correct?",
+        "answer": "Spoiler extension increases the stall speed, the minimum rate of descent and the\nminimum angle of descent.",
+        "choicethree": "Flap extension has no effect on the minimum rate of descent as this is only affected by\nTAS.",
+        "choicetwo": "Flap extension reduces the stall speed, which increases the maximum glide distance.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "for the same CL, the angle of attack must be reduced.",
+        "question": " \u201cWhen \u201c\u201dspoilers\u201d\u201d are used as speed brakes:\u201d",
+        "answer": "at the same angle of attack, CD is increased and CL is decreased.",
+        "choicethree": "at the same angle of attack, CL remains unaffected.",
+        "choicetwo": "the CLMAX is not affected.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The rate of descent will increase and the descent angle will decrease.",
+        "question": " What would happen to an aircraft\u2019s rate of descent and the angle of\ndescent when deploying the speed brakes in flight?",
+        "answer": "Both the rate of descent and the descent angle will increase.",
+        "choicethree": "The rate of descent will decrease and the descent angle will increase.",
+        "choicetwo": "Both the rate of descent and the descent angle will decrease.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "changes in lift due to variations in angle of attack are constant.",
+        "question": " The transition point is the point where:",
+        "answer": "the boundary layer changes from laminar to turbulent.",
+        "choicethree": "the aeroplane becomes longitudinally unstable when the cg is moved beyond it in an aft\ndirection.",
+        "choicetwo": "the velocity of the relative airflow is reduced to zero.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is thinner.",
+        "question": " One important advantage a turbulent boundary layer has over a laminar\nlayer is that the turbulent boundary layer:",
+        "answer": "has less tendency to separate from the surface.",
+        "choicethree": "has a lower skin friction drag.",
+        "choicetwo": "has less energy.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decrease of CLMAX and decrease of drag coefficient.",
+        "question": " The effects of very heavy tropical rain on the aerodynamic characteristics\nof an aeroplane are:",
+        "answer": "decrease of CLMAX and increase of drag coefficient.",
+        "choicethree": "increase of CLMAX and increase of drag coefficient.",
+        "choicetwo": "increase of CLMAX and decrease of drag coefficient.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the upper and lower surfaces on the rear of the wing.",
+        "question": " While flying under icing conditions, the largest ice build up will occur,\nprincipally, on:",
+        "answer": "the frontal areas of the aeroplane.",
+        "choicethree": "the pitot and static probes only.",
+        "choicetwo": "the upper and lower rudder surfaces.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "All phases of the take off are equally critical.",
+        "question": " In which phase of the take off is the aerodynamic effect of ice located on\nthe wing leading edge most critical?",
+        "answer": "The rotation.",
+        "choicethree": "The take off run.",
+        "choicetwo": "During climb with all engines operating.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Stall speed, stalling AOA and controllability will all decrease.",
+        "question": " What will happen to the stall speed, stalling Angle Of Attack AOA and\ncontrollability of an aircraft in flight due to icing?",
+        "answer": "Stall speed will increase but stalling AOA and controllability will both decrease.",
+        "choicethree": "Stall speed will decrease but stalling AOA and controllability will both increase.",
+        "choicetwo": "Stall speed, stalling AOA and controllability will all increase.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Close to the trailing edge.",
+        "question": " When flying in icing conditions, ice build up on an aerofoil will usually\noccur:",
+        "answer": "In the area of the stagnation point.",
+        "choicethree": "On upper surface from leading to trailing edge.",
+        "choicetwo": "Close to the centre of pressure.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Induced drag",
+        "question": " On which type of drag does airframe ageing have the greatest influence?",
+        "answer": "Skin friction drag",
+        "choicethree": "Form drag",
+        "choicetwo": "Wave drag",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 moves forward and 2 decreases.",
+        "question": " \u201cWhen speed is increased in straight and level flight on a positively\ncambered aerofoil, what happens to the: 1. centre of pressure and 2. the\nmagnitude of the total lift force?\u201d",
+        "answer": "1 moves aft and 2 remains constant.",
+        "choicethree": "1 moves aft and 2 increases.",
+        "choicetwo": "1 moves forward and 2 remains constant.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "In front of the stagnation point.",
+        "question": " An aerofoil with positive camber at a positive angle of attack will have the\nhighest flow velocity:",
+        "answer": "on the upper side.",
+        "choicethree": "at the trailing edge.",
+        "choicetwo": "on the lower side.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 moves aft and 2 remains constant.",
+        "question": " \u201cAssuming no flow separation, when speed is decreased in straight and\nlevel flight on a positively cambered aerofoil, what happens to the: 1. centre of\npressure and 2. the magnitude of the total lift force?\u201d",
+        "answer": "1 moves forward and 2 remains constant.",
+        "choicethree": "1 moves forward and 2 decreases.",
+        "choicetwo": "1 moves aft and 2 increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "V1 lt; V2 and V2 lt; V.",
+        "question": " \u201c For this question use annex 081 005 issue date July 2004 .How are the\nspeeds at point 1 and point 2 related in the figure to the relative wind/airflow\nV?\u201d",
+        "answer": "V1 = 0 and V2 gt; V.",
+        "choicethree": "V1 gt; V2 and V2 lt; V.",
+        "choicetwo": "V1 = 0 and V2 = V.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Converging streamlines indicate that the speed of the flow is decreasing and that the\nstatic pressure is increasing.",
+        "question": " Assuming incompressible flow, when considering streamlines in the\nvicinity of an aerofoil, which of the following answers is correct?",
+        "answer": "Converging streamlines indicate that the speed of the flow is increasing and that the static\npressure is decreasing.",
+        "choicethree": "Diverging streamlines indicate that the speed of the flow is decreasing and that the static\npressure is decreasing.",
+        "choicetwo": "Diverging streamlines indicate that the speed of the flow is increasing and that the static\npressure is increasing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Static pressure increases as streamlines converge.",
+        "question": " Select the correct statement in regard to a steady subsonic airflow.",
+        "answer": "Velocity increases as streamlines converge.",
+        "choicethree": "Velocity does not change as streamlines converge.",
+        "choicetwo": "Static pressure does not change as streamlines converge.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Velocity does not change as streamlines converge.",
+        "question": " Select the correct statement in regards to a steady subsonic airflow.",
+        "answer": "Static pressure decreases as streamlines converge.",
+        "choicethree": "Static pressure increases as streamlines converge.",
+        "choicetwo": "Velocity does not change as streamlines diverge.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack increases are correct or incorrect?I.\nThe stagnation point moves down.II. The point of lowest static pressure moves\nforward.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "relative to which the sum of all moments is independent of angle of attack.",
+        "question": " The stagnation point is the point:",
+        "answer": "where the velocity of the relative airflow is reduced to zero.",
+        "choicethree": "of the intersection of the total aerodynamic force and the chord line.",
+        "choicetwo": "of the intersection of the thrust vector and the chord line.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack increases are correct or incorrect?I.\nThe stagnation point moves up. II. The point of lowest static pressure moves\naft.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack increases are correct or incorrect? I.\nThe stagnation point moves up. II. The point of lowest static pressure moves\nforward.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack increases are correct or incorrect? I.\nThe stagnation point moves down. II. The point of lowest static pressure\nmoves aft.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack decreases are correct or incorrect? I.\nThe stagnation point moves down. II. The point of lowest static pressure\nmoves forward.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack decreases are correct or incorrect? I.\nThe stagnation point moves up. II. The point of lowest static pressure moves\naft.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack decreases are correct or incorrect? I.\nThe stagnation point moves down. II. The point of lowest static pressure\nmoves aft.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cAssuming no flow separation, which of these statements about the flow\naround an aerofoil as the angle of attack decreases are correct or incorrect? I.\nThe stagnation point moves up. II. The point of lowest static pressure moves\nforward.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "slightly below the point at which the chord line originates from the leading edge.",
+        "question": " Considering the airflow around a positively cambered aerofoil that is\nproducing lift, the point of minimum static pressure is found\u2026",
+        "answer": "where the streamlines are closest together.",
+        "choicethree": "at the point of maximum camber on the upper surface.",
+        "choicetwo": "at the point where the chord line originates from the leading edge.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "aerodynamic forces are constant.",
+        "question": " The aerodynamic centre of the wing is the point, where:",
+        "answer": "the pitching moment coefficient does not vary with angle of attack.",
+        "choicethree": "the aeroplane\u2019s lateral axis intersects with the centre of gravity.",
+        "choicetwo": "changes of lift due to variations in angle of attack are constant.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the point of maximum thickness of the wing.",
+        "question": " The point, where the aerodynamic lift acts on a wing is:",
+        "answer": "the centre of pressure.",
+        "choicethree": "the suction point of the wing.",
+        "choicetwo": "the CG location.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "not shift.",
+        "question": " The location of the centre of pressure of a positively cambered aerofoil\nsection at increasing angle of attack will:",
+        "answer": "shift forward until approaching the critical angle of attack.",
+        "choicethree": "shift aft until approaching the critical angle of attack.",
+        "choicetwo": "shift in spanwise direction.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "centre of gravity.",
+        "question": " An aeroplane in straight and level flight is subjected to a strong vertical\ngust. The point on the wing, where the instantaneous variation in wing lift\neffectively acts is known as the:",
+        "answer": "aerodynamic centre of the wing.",
+        "choicethree": "centre of thrust.",
+        "choicetwo": "neutral point.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "moves backward when the angle of attack increases.",
+        "question": " Assuming no flow separation and no compressibility effects the location\nof the aerodynamic centre of an aerofoil section:",
+        "answer": "is independent of angle of attack.",
+        "choicethree": "is at approximately 50 chord irrespective of angle of attack.",
+        "choicetwo": "moves forward when the angle of attack increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "moves forward when the angle of attack decreases.",
+        "question": " Assuming no flow separation and no compressibility effects the location\nof the centre of pressure of a symmetrical aerofoil section:",
+        "answer": "is at approximately 25 chord irrespective of angle of attack.",
+        "choicethree": "is at approximately 50 chord irrespective of angle of attack.",
+        "choicetwo": "moves backward when the angle of attack decreases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is independent of angle of attack.",
+        "question": " Assuming no flow separation and no compressibility effects the location\nof the centre of pressure of a positively cambered aerofoil section:",
+        "answer": "moves backward when the angle of attack decreases.",
+        "choicethree": "moves forward when the angle of attack decreases.",
+        "choicetwo": "is at approximately 25 chord irrespective of angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "moves backward when the Angle Of Attack increases.",
+        "question": " Assuming no flow separation and no compressibility effects, the location\nof the Centre of Pressure of a positively cambered aerofoil section\u2026",
+        "answer": "moves forward when the Angle Of Attack increases.",
+        "choicethree": "moves backwards and then forwards when the Angle Of Attack increases.",
+        "choicetwo": "is at approximately 25 chord irrespective of Angle Of Attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the boundary layer changes from laminar to turbulent.",
+        "question": " The aerodynamic centre of a wing is the point relative to which\u2026",
+        "answer": "assuming no flow separation, the pitching moment coefficient does not change with\nvarying Angle Of Attack.",
+        "choicethree": "the aeroplane becomes longitudinally unstable when the CG is moved beyond it in a\nforward direction.",
+        "choicetwo": "the velocity of the relative airflow is reduced to zero.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a symmetrical aerofoil is placed in a high velocity air stream at zero angle of attack.",
+        "question": " Lift is generated when:",
+        "answer": "the flow direction of a certain mass of air is changed.",
+        "choicethree": "a certain mass of air is accelerated in its flow direction.",
+        "choicetwo": "a certain mass of air is retarded.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Downwash is caused by the lower surface of the aerofoil deflecting the airflow\ndownwards, producing lift upwards.",
+        "question": " Regarding downwash, which of the following answers is correct?",
+        "answer": "The greater the downwash, the greater the lift being generated by the aerofoil.",
+        "choicethree": "Downwash is caused by the converging airflow above the aerofoil.",
+        "choicetwo": "The greater the downwash, the less lift is being produced by the aerofoil due to energy\nloss.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Increased velocity on the surface of the body.",
+        "question": " Airflow separation is characterised by:",
+        "answer": "Airflow reversal on the surface of the body.",
+        "choicethree": "The transition from laminar to turbulent boundary layer.",
+        "choicetwo": "A reduction in form drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "difference in pressure acting on the aerofoil\u2019s surface in the direction of flight.",
+        "question": " Skin friction drag is caused by the\u2026",
+        "answer": "air\u2019s viscosity producing shear forces within the boundary layer.",
+        "choicethree": "friction between the surface and the air molecules in direct contact with the surface.",
+        "choicetwo": "loss of momentum within an airflow caused by the aerofoil changing the flow direction.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase and the lifting ability of the aerofoil to increase.",
+        "question": " At a constant airspeed, a reduction in an aerofoil\u2019s angle of attack results\nin the speed of the flow over the upper surface to\u2026",
+        "answer": "decrease and the lifting ability of the aerofoil to decrease.",
+        "choicethree": "increase and the lifting ability of the aerofoil to decrease.",
+        "choicetwo": "decrease and the lifting ability of the aerofoil to increase.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "L = CL",
+        "question": " \u201cThe lift formula can be written as: rho = density \u201d",
+        "answer": "L = CL",
+        "choicethree": "L = CL\n2 rho V? S.\n? rho V? S.\n? rho V S.\nrho V? S.",
+        "choicetwo": "L = CL",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 60 kt.",
+        "question": " An aeroplane in straight and level flight at 300 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.21:",
+        "answer": "the speed will have increased by 30 kt.",
+        "choicethree": "the speed will have increased by 60 kt.",
+        "choicetwo": "the speed will have decreased by 30 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "zero lift at zero angle of attack.",
+        "question": " A positively cambered aerofoil will generate:",
+        "answer": "zero lift at a negative angle of attack.",
+        "choicethree": "lift at all angles of attack.",
+        "choicetwo": "zero lift at a positive angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect and II is incorrect.",
+        "question": " \u201cRegarding a positively cambered aerofoil section, which statement is\ncorrect? I. The angle of attack has a negative value when the lift coefficient\nequals zero. II. A nose down pitching moment exists when the lift coefficient\nequals zero.\u201d",
+        "answer": "I is correct and II is correct.",
+        "choicethree": "I is correct and II is incorrect.",
+        "choicetwo": "I is incorrect and II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "negative.",
+        "question": " The lift coefficient of a symmetrical aerofoil section at zero angle of attack\nis:",
+        "answer": "zero.",
+        "choicethree": "positive.",
+        "choicetwo": "positive, if the centre of pressure coincides with the centre of gravity.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a lower TAS for any given angle of attack.",
+        "question": " Assuming standard atmospheric conditions, in order to generate the\nsame amount of lift as altitude is increased, an aeroplane must be flown at:",
+        "answer": "a higher TAS for any given angle of attack.",
+        "choicethree": "a lower TAS and a lower angle of attack.",
+        "choicetwo": "the same TAS regardless of angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "not change.",
+        "question": " Regarding the lift formula, if airspeed doubles, lift will:",
+        "answer": "be 4 times greater.",
+        "choicethree": "halve.",
+        "choicetwo": "also double.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase by the square root of the airspeed.",
+        "question": " If the airspeed is doubled, whilst maintaining the same control surface\ndeflection the aerodynamic force on this control surface will:",
+        "answer": "become four times greater.",
+        "choicethree": "double.",
+        "choicetwo": "become four times smaller.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "IAS is higher at the lower altitude.",
+        "question": " Assuming ISA conditions and no compressibility effects, if an aeroplane\nmaintains straight and level flight at the same angle of attack at two different\naltitudes, the:",
+        "answer": "TAS is lower at the lower altitude.",
+        "choicethree": "IAS is lower at the lower altitude.",
+        "choicetwo": "TAS is higher at the lower altitude.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "zero lift at a negative angle of attack.",
+        "question": " A symmetric aerofoil will generate:",
+        "answer": "zero lift at zero angle of attack.",
+        "choicethree": "lift at all angles of attack.",
+        "choicetwo": "zero lift at a positive angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "lift at all angles of attack.",
+        "question": " A negatively cambered aerofoil will generate:",
+        "answer": "zero lift at a positive angle of attack.",
+        "choicethree": "zero lift at zero angle of attack.",
+        "choicetwo": "zero lift at a negative angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.21.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 10 kt. Assuming the angle of\nattack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 1.10.",
+        "choicethree": "remain unchanged, since the angle of attack does not change.",
+        "choicetwo": "increase to 1.05.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.10.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 20 kt.Assuming the angle of\nattack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 1.21.",
+        "choicethree": "increase to 1.20.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.21.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 40 kt. Assuming the angle of\nattack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 1.44.",
+        "choicethree": "increase to 1.20.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.3.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 60 kt. Assuming the angle of\nattack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 1.69.",
+        "choicethree": "increase to 1.6.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.8.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 80 kt. Assuming the angle of\nattack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 1.96.",
+        "choicethree": "increase to 1.4.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "remain unchanged, since the angle of attack does not change.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 100 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "increase to 2.25.",
+        "choicethree": "increase to 1.5.",
+        "choicetwo": "increase to 2.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "remain unchanged, since the angle of attack does not change.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 10 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.90.",
+        "choicethree": "decrease to 0.95.",
+        "choicetwo": "decrease to 0.99.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decrease to 0.90.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 20 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.81.",
+        "choicethree": "decrease to 0.80.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "remain unchanged, since the angle of attack does not change.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 40 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.64.",
+        "choicethree": "decrease to 0.80.",
+        "choicetwo": "decrease to 0.60.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decrease to 0.60.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 60 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.49.",
+        "choicethree": "decrease to 0.70.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "remain unchanged, since the angle of attack does not change.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 80 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.36.",
+        "choicethree": "decrease to 0.60.",
+        "choicetwo": "decrease to 0.50.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decrease to 0.75.",
+        "question": " \u201cAn aeroplane flying at 200 kt in straight and level flight is subjected to a\ndisturbance that suddenly decreases the speed by 100 kt. Assuming the angle\nof attack remains constant, the load factor will initially:\u201d",
+        "answer": "decrease to 0.25.",
+        "choicethree": "decrease to 0.50.",
+        "choicetwo": "remain unchanged, since the angle of attack does not change.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 40 kt.",
+        "question": " An aeroplane in straight and level flight at 200 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.21:",
+        "answer": "the speed will have increased by 20 kt.",
+        "choicethree": "the speed will have increased by 40 kt.",
+        "choicetwo": "the speed will have decreased by 20 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 10 kt.",
+        "question": " An aeroplane in straight and level flight at 100 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.21:",
+        "answer": "the speed will have increased by 10 kt.",
+        "choicethree": "the speed will have increased by 20 kt.",
+        "choicetwo": "the speed will have decreased by 20 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 20 kt.",
+        "question": " An aeroplane in straight and level flight at 100 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.44:",
+        "answer": "the speed will have increased by 20 kt.",
+        "choicethree": "the speed will have increased by 10 kt.",
+        "choicetwo": "the speed will have decreased by 10 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 40 kt.",
+        "question": " An aeroplane in straight and level flight at 200 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.44:",
+        "answer": "the speed will have increased by 40 kt.",
+        "choicethree": "the speed will have increased by 20 kt.",
+        "choicetwo": "the speed will have decreased by 20 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 60 kt.",
+        "question": " An aeroplane in straight and level flight at 300 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.44:",
+        "answer": "the speed will have increased by 60 kt.",
+        "choicethree": "the speed will have decreased by 30 kt.",
+        "choicetwo": "the speed will have increased by 30 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 90 kt.",
+        "question": " An aeroplane in straight and level flight at 300 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.69:",
+        "answer": "the speed will have increased by 90 kt.",
+        "choicethree": "the speed will have increased by 30 kt.",
+        "choicetwo": "the speed will have decreased by 30 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 60 kt.",
+        "question": " An aeroplane in straight and level flight at 200 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.69:",
+        "answer": "the speed will have increased by 60 kt.",
+        "choicethree": "the speed will have decreased by 30 kt.",
+        "choicetwo": "the speed will have increased by 30 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have decreased by 30 kt.",
+        "question": " An aeroplane in straight and level flight at 100 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.69:",
+        "answer": "the speed will have increased by 30 kt.",
+        "choicethree": "the speed will have increased by 10 kt.",
+        "choicetwo": "the speed will have decreased by 10 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the speed will have increased by 20 kt.",
+        "question": " An aeroplane in straight and level flight at 100 kt is subjected to a sudden\ndisturbance in speed. Assuming the angle of attack remains constant initially\nand the load factor reaches a value of 1.96:",
+        "answer": "the speed will have increased by 40 kt.",
+        "choicethree": "the speed will have decreased by 20 kt.",
+        "choicetwo": "the speed will have decreased by 40 kt.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increase to 1.20.",
+        "question": " An aeroplane flying at 100 kt in straight and level flight is subjected to a\ndisturbance that suddenly increases the speed by 20 kt. Assuming the angle of\nattack remains constant, the load factor will initially\u2026",
+        "answer": "increase to 1.44.",
+        "choicethree": "remain unchanged, since the Angle Of Attack does not change.",
+        "choicetwo": "increase to 1.10.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Total Pressure and wing area only.",
+        "question": " Select the option that lists the variables required for the lift formula.",
+        "answer": "Dynamic Pressure, Lift Coefficient and wing area.",
+        "choicethree": "Square root of wing area, density and wing loading.",
+        "choicetwo": "Angle Of Attack, Aspect Ratio and Dynamic Pressure.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4000 kN.",
+        "question": " If the lift generated by a given wing is 1000 kN, what will be the lift if the\nwing area is doubled?",
+        "answer": "2000 kN.",
+        "choicethree": "6000 kN.",
+        "choicetwo": "8000 kN.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "remain constant provided the coefficient of lift remains constant.",
+        "question": " If the wing area is increased, lift will\u2026",
+        "answer": "increase in direct proportion to wing area.",
+        "choicethree": "increase with the square root of the wing area.",
+        "choicetwo": "increase with the square of the wing area.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The angle of attack will have a positive value when the lift coefficient equals zero.",
+        "question": " Select the correct statement with regard to positively cambered aerofoils.",
+        "answer": "The angle of attack will have a negative value when the lift coefficient equals zero.",
+        "choicethree": "They will always have a positive lift coefficient at all angles of attack.",
+        "choicetwo": "They will always have a negative lift coefficient at all angles of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It will always produce a nose up pitching moment at every Angle Of Attack.",
+        "question": " Regarding a positively cambered aerofoil section, which statement is\ncorrect?",
+        "answer": "A nose down pitching moment exists when the Lift Coefficient equals zero.",
+        "choicethree": "A nose up pitching moment exists when the Lift Coefficient equals zero.",
+        "choicetwo": "It will always produce a nose down pitching moment at every Angle Of Attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "A nose up pitching moment exists when the Lift Coefficient equals zero.",
+        "question": " Select the correct statement in regard to a symmetrical aerofoil section.",
+        "answer": "The Angle Of Attack is zero when the Lift Coefficient equals zero.",
+        "choicethree": "The Angle Of Attack has a positive value when the lift coefficient equals zero.",
+        "choicetwo": "A nose down pitching moment exists when the Lift Coefficient equals zero.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a nose up/down oscillating pitching moment exists.",
+        "question": " \u201cRegarding a symmetrical aerofoil section, which statement is\ncorrect?When the Lift Coefficient equals zero\u2026\u201d",
+        "answer": "no nose pitching moment exists.",
+        "choicethree": "a nose up pitching moment exists.",
+        "choicetwo": "a nose down pitching moment exists.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "equals zero when the Angle Of Attack is positive.",
+        "question": " \u201cRegarding a symmetrical aerofoil section, which statement is\ncorrect?The Lift Coefficient\u2026\u201d",
+        "answer": "equals zero when the Angle Of Attack is zero.",
+        "choicethree": "equals zero when the Angle Of Attack is negative.",
+        "choicetwo": "can never equal zero at any Angle Of Attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "to the right of the origin.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a positive cambered\naerofoil section intersects the vertical axis of the graph\u2026",
+        "answer": "above the origin.",
+        "choicethree": "below the origin.",
+        "choicetwo": "at the origin.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "above the origin.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a symmetrical aerofoil\nsection intersects the vertical axis of the graph\u2026",
+        "answer": "at the origin.",
+        "choicethree": "to the right of the origin.",
+        "choicetwo": "below the origin.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "to the left of the origin.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a negatively\ncambered aerofoil section intersects the vertical axis of the graph\u2026",
+        "answer": "below the origin.",
+        "choicethree": "above the origin.",
+        "choicetwo": "at the origin.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "at no point.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a positively cambered\naerofoil section intersects the horizontal axis of the graph\u2026",
+        "answer": "to the left of the origin.",
+        "choicethree": "to the right of the origin.",
+        "choicetwo": "at the origin.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "at no point.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a symmetrical aerofoil\nsection intersects the horizontal axis of the graph\u2026",
+        "answer": "at the origin.",
+        "choicethree": "to the right of the origin.",
+        "choicetwo": "to the left of the origin.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "at the origin.",
+        "question": " The Lift Coefficient versus Angle Of Attack curve of a negatively\ncambered aerofoil section intersects the horizontal axis of the graph\u2026",
+        "answer": "to the right of the origin.",
+        "choicethree": "to the left of the origin.",
+        "choicetwo": "at no point.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "For an asymmetrical aerofoil section, if the Angle Of Attack is zero, Cl is zero.",
+        "question": " Which statement is correct regarding the Lift Coefficient and Angle Of\nAttack?",
+        "answer": "For a symmetrical aerofoil section, if the Angle Of Attack is zero, Cl is zero.",
+        "choicethree": "For a symmetrical aerofoil section, if the Angle Of Attack is zero, Cl is positive.",
+        "choicetwo": "For an asymmetrical aerofoil section, if the Angle Of Attack is positive, Cl is zero.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "positive when the AOA is negative.",
+        "question": " \u201cRegarding a symmetrical aerofoil section, which statement is\ncorrect?The Lift Coefficient is only\u2026\u201d",
+        "answer": "positive when the AOA is positive.",
+        "choicethree": "zero when the AOA is positive.",
+        "choicetwo": "zero when the AOA is negative.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is positive, the pitching moment is negative, the CL is zero.",
+        "question": " \u201cRegarding a symmetrical aerofoil section, which statement is\ncorrect?When the Angle Of Attack\u2026\u201d",
+        "answer": "and pitching moment are zero, the CL is zero.",
+        "choicethree": "and the pitching moment is positive, the CL is negative.",
+        "choicetwo": "is negative, the pitching moment is positive, the CL is positive.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "point d.",
+        "question": " \u201c For this question use annex 081 006 issue date July 2004 .The point in\nthe annex corresponding to CL for minimum horizontal flight speed is:\u201d",
+        "answer": "point c.",
+        "choicethree": "point a.",
+        "choicetwo": "point b.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "point b.",
+        "question": " \u201c For this question use annex 081 006 issue date July 2004 .The point in\nthe annex showing zero lift is:\u201d",
+        "answer": "point a.",
+        "choicethree": "point d.",
+        "choicetwo": "point c.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "9.",
+        "question": " \u201cThe frontal area of a body, placed in a certain airstream is increased by a\nfactor 3. If the shape does not alter, the form drag will increase by a factor of:\u201d",
+        "answer": "3.",
+        "choicethree": "6.",
+        "choicetwo": "1.5.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the weight of the body.",
+        "question": " The aerodynamic drag of a body, placed in a certain airstream depends\namongst others on:",
+        "answer": "the airstream velocity.",
+        "choicethree": "the CG location of the body.",
+        "choicetwo": "the specific mass of the body.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4.",
+        "question": " A body is placed in a certain airstream. If the airstream velocity increases\nby a factor of 4, the parasite drag will increase by a factor of:",
+        "answer": "16.",
+        "choicethree": "8.",
+        "choicetwo": "12.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "CL is much lower than CD.",
+        "question": " Comparing the lift coefficient and drag coefficient for conventional\naeroplanes:",
+        "answer": "CL is much greater than CD.",
+        "choicethree": "CL has approximately the same value as CD.",
+        "choicetwo": "CL is lower than CD.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "total drag decreases across the whole speed range.",
+        "question": " Increasing dynamic pressure will have the following effect on the total\ndrag of an aeroplane:",
+        "answer": "at speeds above the minimum drag speed, total drag increases.",
+        "choicethree": "total drag increases across the whole speed range.",
+        "choicetwo": "at speeds below the minimum drag speed, total drag increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the drag is only affected by the ground speed.",
+        "question": " Increasing air density will have the following effect on the drag of a body\nin an airstream angle of attack and TAS are constant :",
+        "answer": "the drag increases.",
+        "choicethree": "the drag decreases.",
+        "choicetwo": "this has no effect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "minimum angle of attack.",
+        "question": " Minimum drag of an aeroplane in straight and level flight occurs at the:",
+        "answer": "maximum CL CD ratio.",
+        "choicethree": "minimum speed.",
+        "choicetwo": "minimum CD value.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Frontal wing area, density and wing loading.",
+        "question": " Which of these variables are required to calculate drag from the drag\nformula?",
+        "answer": "Dynamic pressure, drag coefficient and wing area.",
+        "choicethree": "Angle of attack, aspect ratio and dynamic pressure.",
+        "choicetwo": "Total pressure and wing area only.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the maximum value of the lift coefficient.",
+        "question": " Considering the polar curve of a subsonic aerofoil, the maximum lift to\ndrag ratio is determined by\u2026",
+        "answer": "drawing a tangent to the curve from the origin.",
+        "choicethree": "the minimum value of the drag coefficient.",
+        "choicetwo": "the point where total lift and total drag are equal.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.4.",
+        "question": " A body is placed within an airstream. If the density of the airstream\ndecreases to half its original value, the parasite drag will decrease by a factor\nof\u2026",
+        "answer": "2.",
+        "choicethree": "8.",
+        "choicetwo": "4.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Body 3.",
+        "question": " \u201c For this question use annex 081 002 issue date April 2005 . Assuming all\nbodies have the same cross sectional area and are in motion, which body will\nhave the highest form drag?\u201d",
+        "answer": "Body 2.",
+        "choicethree": "Body 4.",
+        "choicetwo": "Body 1.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Drag Coefficient Cd and Angle Of Attack.",
+        "question": " The polar curve of an aerofoil section is a graphic relationship between\u2026",
+        "answer": "Lift Coefficient Cl and Drag Coefficient Cd .",
+        "choicethree": "Angle Of Attack and Lift Coefficient Cl .",
+        "choicetwo": "drag and airspeed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Body 4.",
+        "question": " \u201c For this question use annex 081 002 issue date April 2005 .Assuming all\nbodies have the same cross sectional area and are in motion, which body will\nhave the lowest pressure drag?\u201d",
+        "answer": "Body 3.",
+        "choicethree": "Body 1.",
+        "choicetwo": "Body 2.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2, 1, 4, 3.",
+        "question": " \u201c For this question use annex 081 002 issue date April 2005 .Assuming all\nbodies have the same cross sectional area and are in motion, place these\nbodies in order of increasing pressure drag.The correct answer is:\u201d",
+        "answer": "3, 4, 1, 2.",
+        "choicethree": "4, 3, 2, 1.",
+        "choicetwo": "3, 1, 4, 2.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2, 1, 3, 4.",
+        "question": " \u201c For this question use annex 081 002 issue date April 2005 .Assuming all\nbodies have the same cross sectional area and are in motion, place these\nbodies in order of decreasing pressure drag.The correct answer is:\u201d",
+        "answer": "2, 1, 4, 3.",
+        "choicethree": "1, 2, 4, 3.",
+        "choicetwo": "3, 4, 1, 2.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "D = CD x 2 x rho x V? x S.",
+        "question": " \u201cThe correct drag formula can be written as\u2026 rho = density \u201d",
+        "answer": "D = CD x ? rho x V? x S.",
+        "choicethree": "D = CD / ? rho x V? x S .",
+        "choicetwo": "D = CD x ? rho x V x S.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "an upward component is added to the chordwise speed component.",
+        "question": " The fundamental difference between the aerodynamic characteristics of\ntwo and three dimensional flow is that, in a three dimensional flow about a\nwing:",
+        "answer": "a spanwise component exists in addition to the chordwise speed component.",
+        "choicethree": "flow separation occurs at the stall.",
+        "choicetwo": "a downward component is added to the chordwise speed component of the flow behind\nthe wing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "longitudinal axis and the horizontal plane.",
+        "question": " An aeroplane\u2019s angle of attack can be defined as the angle between its:",
+        "answer": "speed vector and longitudinal axis.",
+        "choicethree": "speed vector and the horizontal plane.",
+        "choicetwo": "lateral axis and the horizontal plane.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "tapered.",
+        "question": " Assuming zero wing twist, the wing planform that gives the highest local\nlift coefficient at the wing root is:",
+        "answer": "rectangular.",
+        "choicethree": "swept back.",
+        "choicetwo": "elliptical.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack increases.II. The strength of wing tip\nvortices increases as the aspect ratio decreases.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack increases.II. The strength of wing tip\nvortices increases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack increases.II. The strength of wing tip\nvortices increases as the aspect ratio increases.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack increases.II. The strength of wing tip\nvortices increases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is correct, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices is not affected by angle of attack.II. The strength of wing tip vortices\nincreases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack increases.II. The strength of wing tip\nvortices is not affected by aspect ratio.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices is not affected by angle of attack. II. The strength of wing tip vortices\nincreases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices is not affected by angle of attack. II. The strength of wing tip vortices\nis not affected by aspect ratio.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack decreases. II. The strength of wing\ntip vortices increases as the aspect ratio decreases.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack decreases. II. The strength of wing tip\nvortices increases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack decreases. II. The strength of wing\ntip vortices increases as the aspect ratio increases.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack decreases. II. The strength of wing tip\nvortices increases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack increases. II. The strength of wing tip\nvortices is not affected by aspect ratio.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack decreases. II. The strength of wing\ntip vortices is not affected by aspect ratio.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack decreases. II. The strength of wing tip\nvortices is not affected by aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack increases. II. The strength of wing tip\nvortices decreases as the aspect ratio increases.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack increases.II. The strength of wing tip\nvortices decreases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices is not affected by the angle of attack. II. The strength of wing tip\nvortices decreases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack decreases. II. The strength of wing\ntip vortices decreases as the aspect ratio increases.\u201d",
+        "answer": "I is correct, II is correct.",
+        "choicethree": "I is incorrect, II is incorrect.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack decreases. II. The strength of wing tip\nvortices decreases as the aspect ratio increases.\u201d",
+        "answer": "I is incorrect, II is correct.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack increases.II. The strength of wing tip\nvortices decreases as the aspect ratio decreases.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is incorrect, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack increases. II. The strength of wing tip\nvortices decreases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is incorrect.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices is not affected by angle of attack. II. The strength of wing tip vortices\ndecreases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is correct, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is correct.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect? I. Assuming no flow separation, the strength of wing tip\nvortices decreases as the angle of attack decreases. II. The strength of wing\ntip vortices decreases as the aspect ratio decreases.\u201d",
+        "answer": "I is correct, II is incorrect.",
+        "choicethree": "I is incorrect, II is correct.",
+        "choicetwo": "I is incorrect, II is incorrect.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "I is correct, II is incorrect.",
+        "question": " \u201cWhich of these statements about the strength of wing tip vortices are\ncorrect or incorrect?I. Assuming no flow separation, the strength of wing tip\nvortices increases as the angle of attack decreases. II. The strength of wing tip\nvortices decreases as the aspect ratio decreases.\u201d",
+        "answer": "I is incorrect, II is incorrect.",
+        "choicethree": "I is correct, II is correct.",
+        "choicetwo": "I is incorrect, II is correct.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "lower surface via the trailing edge to the upper wing surface.",
+        "question": " In straight and level flight, the spanwise flow on an unswept wing is from\nthe\u2026",
+        "answer": "lower surface to the upper surface via the wing tip.",
+        "choicethree": "upper surface to the lower surface via the wing tip.",
+        "choicetwo": "upper surface via the trailing edge to the lower wing surface.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Tip vortices can be diminished by vortex generators.",
+        "question": " Considering a rectangular unswept wing, which statement is correct?",
+        "answer": "The flow on the upper surface of the wing has a component acting in the direction of the\nwing root.",
+        "choicethree": "The flows on the upper and lower surfaces of the wing are both in the direction of the\nwing tip.",
+        "choicetwo": "Tip vortices and induced drag decrease with increasing Angle Of Attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "smallest in the clean configuration.",
+        "question": " The intensity or strength of the wing tip vortices is\u2026",
+        "answer": "inversely proportional to the speed of the aeroplane.",
+        "choicethree": "directly proportional to the wingspan of the aeroplane.",
+        "choicetwo": "greater the faster the aeroplane flies.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "rotational velocity imparted to the free stream air resulting from the propeller wash across\nthe top of the wing.",
+        "question": " Wing tip vortices are formed by the\u2026",
+        "answer": "spanwise flow of higher pressure air from beneath the wing outward and upward into the\nlower pressure air above the wing.",
+        "choicethree": "mixing of the high energy airflow over the wing with the free stream air behind the trailing\nedge of the wing.",
+        "choicetwo": "aerodynamic interference of boundary layers from different parts of the aeroplane with\nthose of the wing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It increases because increasing aspect ratio increases frontal area.",
+        "question": " What is the effect of increasing wing aspect ratio on induced drag?",
+        "answer": "It reduces because the effect of wing tip vortices is reduced.",
+        "choicethree": "It increases because increasing aspect ratio produces greater downwash.",
+        "choicetwo": "It is unaffected because there is no relation between aspect ratio and induced drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Tapered.",
+        "question": " \u201cWhich of the following wing planforms produces the lowest induced\ndrag? assume zero wing twist \u201d",
+        "answer": "Elliptical.",
+        "choicethree": "Circular.",
+        "choicetwo": "Rectangular.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "V?.",
+        "question": " The value of the induced drag of an aeroplane in straight and level flight\nat constant mass varies linearly with:",
+        "answer": "1/V?.",
+        "choicethree": "V.",
+        "choicetwo": "1/V.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "altitude.",
+        "question": " Assuming no compressibility effects, induced drag at constant IAS is\naffected by:",
+        "answer": "aeroplane mass.",
+        "choicethree": "engine thrust.",
+        "choicetwo": "outside air temperature.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "interference of the air stream between wing and fuselage.",
+        "question": " Induced drag is created by the:",
+        "answer": "spanwise flow pattern resulting in the tip vortices.",
+        "choicethree": "propeller wash blowing across the wing.",
+        "choicetwo": "separation of the boundary layer over the wing.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the angle between the local flow at the wing and the horizontal tail.",
+        "question": " The induced angle of attack is:",
+        "answer": "the angle by which the relative airflow is deflected due to downwash.",
+        "choicethree": "the angle by which the flow over the wing is deflected when landing flaps are set.",
+        "choicetwo": "caused by the fuselage and is greatest at the wing root.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "an increase in wing sweep back.",
+        "question": " Induced drag may be reduced by:",
+        "answer": "an increase in aspect ratio.",
+        "choicethree": "the use of a wing tip with a much thinner aerofoil.",
+        "choicetwo": "a decrease of the aspect ratio.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "an increase in the aspect ratio increases the induced drag.",
+        "question": " The relationship between induced drag and the aspect ratio is:",
+        "answer": "a decrease in the aspect ratio increases the induced drag.",
+        "choicethree": "there is no relationship.",
+        "choicetwo": "induced drag = 1.3 aspect ratio value.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decreases gust load.",
+        "question": " Increasing the aspect ratio of a wing:",
+        "answer": "decreases induced drag.",
+        "choicethree": "increases stall speed.",
+        "choicetwo": "increases induced drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "CL and CD.",
+        "question": " Excluding constants, the coefficient of induced drag CDi is the ratio of:",
+        "answer": "CL? and AR aspect ratio .",
+        "choicethree": "CL and b wing span .",
+        "choicetwo": "CL? and S wing surface .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increasing lift and critical angle of attack.",
+        "question": " High aspect ratio, as compared with low aspect ratio, has the effect of:",
+        "answer": "decreasing induced drag and critical angle of attack.",
+        "choicethree": "increasing lift and drag.",
+        "choicetwo": "increasing induced drag and decreasing critical angle of attack.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "propeller slipstream over the wing.",
+        "question": " Induced drag is the result of:",
+        "answer": "downwash generated by tip vortices.",
+        "choicethree": "aerodynamic interaction between aeroplane parts.",
+        "choicetwo": "boundary layer separation on the aft portion of the wing.",
+        "source": "ECQB question bank"
+    }
+]

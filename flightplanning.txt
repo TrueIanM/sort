@@ -1,0 +1,799 @@
+1.   “On a given flight path, it is possible to choose between four flight levels
+     FL , each associated with a mandatory flight Mach number M . The flight
+     conditions, static air temperature SAT and headwind component HWC , are
+     given below: FL 370: M = 0.80, SAT = 60Â° C, HWC = 15 kt FL 330: M = 0.78,
+     SAT = 60Â° C, HWC= 5 kt FL 290: M = 0.80, SAT = 55Â° C, HWC = 15 kt FL
+     270: M = 0.76, SAT = 43Â° C, HWC = 0 The Flight Level allowing the highest
+     Ground Speed is…”
+     A) FL270.
+     B) FL330.
+     C) FL290.
+     D) FL370.
+
+
+2.   An aircraft flies at a TAS of 380 kt. It flies from A to B and back to A.
+     Distance AB is 480 NM. When going from A to B, it experiences a headwind
+     componentof 60 kt. The wind remains constant. The duration of the flight will
+     be…
+     A) 2 h 35 min.
+     B) 2 h 10 min.
+     C) 3 h 00 min.
+     D) 2 h 32 min.
+
+
+3.   Excluding RVSM an appropriate flight level for an IFR flight in accordance
+     with the semi circular height rules on a course of 180Â° M is:
+     A) FL100
+     B) FL95
+     C) FL105
+     D) FL90
+
+
+4.   Excluding RVSM an appropriate flight level for an IFR flight in accordance
+     with the semi circular height rules on a magnetic course of 200Â° is:
+     A) FL310
+     B) FL290
+     C) FL320
+     D) FL300
+
+
+5.   You must fly IFR on an airway orientated 135Â° magnetic with an MSA at 7
+     800 ft. Knowing the QNH is 1 025 hPa and the temperature is ISA + 10Â° C, the
+     minimum flight level you must fly at is:
+     A) 90
+     B) 70
+     C) 80
+     D) 75
+
+
+6.   On an instrument approach chart, a minimum sector altitude MSA is
+     defined in relation to a radio navigation facility. Without any particular
+     specification on distance, this altitude is valid to:
+     A) 25 NM
+     B) 10 NM
+     C) 20 NM
+     D) 15 NM
+
+
+7.   An aircraft, following a 215Â° true track at variation 3Â°W, must fly over a 10
+     600 ft obstacle with a minimum obstacle clearance of 1 500 ft. Knowing the
+     QNH received from an airport close by, which is almost at sea level, is 1035
+     hPa and the temperature is ISA 15Â°C, the minimum flight level will be…
+     A) 140.
+     B) 120.
+     C) 150.
+     D) 130.
+
+
+8.   “Given the following information, calculate the minimum flight level for an
+     IFR flight that is planned outside airways: Course: 235Â° M MSA: 7800 ft
+     QNH: 995 hPa Temperature: ISA”
+     A) FL100
+     B) FL90
+     C) FL85
+     D) FL80
+
+
+9.   An airway is marked 3500T 2100 a. This indicates that…
+     A) the minimum obstacle clearance altitude MOCA is 3500 ft.
+     B) the minimum enroute altitude MEA is 3500 ft.
+     C) the airway base is 3500 ft MSL.
+     D) the airway is a low level link route 2100 ft 3500 ft MSL.
+
+
+10.  An airway is marked FL80 1500 a. This indicates that:
+     A) the minimum enroute altitude MEA is FL80.
+     B) 1500 ft MSL is the minimum radio reception altitude MRA .
+     C) the airway extends from 1500 ft MSL to FL80.
+     D) the airway base is 1500 ft MSL.
+
+
+11.  An airway is marked 5000 2900a. The notation 5000 is the:
+     A) minimum enroute altitude MEA .
+     B) maximum authorised altitude MAA .
+     C) minimum holding altitude MHA .
+     D) base of the airway AGL .
+
+
+12.  Mark the altitude which is defined as the lowest altitude between radio
+     navigation fixes that assures acceptable navigation signal coverage and meets
+     obstacle clearance requirements between those fixes.
+     A) Minimum En route Altitude MEA .
+     B) Minimum Sector Altitude MSA .
+     C) Minimum Obstacle Clearance Altitude MOCA .
+     D) Minimum Off Route Altitude MORA .
+
+
+13.  The Minimum Off Route Altitude MORA according to the Jeppesen
+     formula provides known obstruction clearance within which distance from the
+     route centreline?
+     A) 10 NM
+     B) 5 NM
+     C) 15 NM
+     D) 20 NM
+
+
+14.  For Commercial Air Transport operations over a mountainous area where
+     the terrain elevation is up to 7000 ft, what is the minimum obstacle clearance
+     guaranteed by MOCA?
+     A) 600 m
+     B) 300 m
+     C) 900 m
+     D) 450 m
+
+
+15.  An aircraft is flying over terrain of up to 2000 ft elevation. The Minimum
+     Holding Altitude MHA over this terrain provides, in the holding area, a
+     minimum obstacle clearance of how many metres?
+     A) 300 m
+     B) 450 m
+     C) 900 m
+     D) 600 m
+
+
+16.  Unless otherwise shown on charts for standard instrument departure the
+     routes are given with:
+     A) magnetic course.
+     B) true course.
+     C) magnetic headings.
+     D) true headings.
+
+
+17.  What is the primary reason for the pre flight study of the anticipated SID
+     and STAR? To ensure that…
+     A) the aircraft is guided along the correct lateral and vertical profiles.
+     B) the most economical routes are flown.
+     C) noise abatement procedures are complied with.
+     D) pre planned in flight deviations from the published procedures can be accommodated.
+
+
+18.  According to ICAO, what is the lowest altitude that may be used which
+     provides a minimum clearance of 300 m 1000 ft above all objects located in
+     the area contained within a sector of a circle of 46 km 25 NM radius centred
+     on a radio aid to navigation?
+     A) MSA.
+     B) MEA.
+     C) MCA.
+     D) MOCA.
+
+
+19.  The planning minima for a destination alternate aerodrome with a CAT II
+     approach must be the…
+     A) CAT I RVR.
+     B) CAT I or CAT II minima, depending on the Decision Height/Minimum Descent Height
+     DH/MDH .
+     C) CAT II RVR.
+     D) CAT I minima + 200 ft/400 m visibility.
+
+
+20.  “ For this question use Annex 033 117 rev. 05.11.2004 or TRM, De Kooy
+     Area chart 19 1 . What is i the frequency and ii QDM of the ILS at De Kooy
+     Aerodrome?”
+     A) i 109.70 ii 216Â°M
+     B) i 123.30 ii 220Â°T
+     C) i 109.70 ii 214Â°T
+     D) i 123.30 ii 220Â°M
+
+
+21.  “An aeroplane being operated for a Commercial Air Transport flight has
+     an Approach Climb Gradient ACG capability of 3.7 . Three instrument
+     approach procedures are available and listed below. Which of these could be
+     selected for that flight? 1. ILS/DME APP, minimum ACG required is 3.0 2.
+     LOC/DME APP, minimum ACG required is 3.7 3. VOR/DME APP, minimum
+     ACG required is 4.2 ”
+     A) 1 or 2
+     B) 2 only
+     C) 1 only
+     D) 2 or 3
+
+
+22.  “Given: FL370 M = 0.74 OAT = 47Â° C The TAS is:”
+     A) 434 kt.
+     B) 424 kt.
+     C) 428 kt.
+     D) 415 kt.
+
+
+23.  “The following data for a flight leg from “”A”” to “”B”” is given: Distance
+     = 300 NM Wind true = 340/40 Magnetic course = 300Â° Variation = 20Â°E TAS
+     = 440 kt Determine the flight time for this leg.”
+     A) 45 min.
+     B) 37 min.
+     C) 47 min.
+     D) 43 min.
+
+
+24.  “For a flight leg, the following data is assumed: True course = 130Â° W/V
+     = 180/30 TAS = 200 kt Determine the WCA and GS of this leg.”
+     A) WCA = +7Â° GS = 180 kt.
+     B) WCA = +7Â° GS = 222 kt.
+     C) WCA = 7Â° GS = 180 kt.
+     D) WCA = 7Â° GS = 222 kt.
+
+
+25.  “The Trip Fuel for a jet aeroplane to fly from the departure aerodrome to
+     the destination aerodrome is 8350 kg. Fuel consumption in holding mode is
+     2800 kg/h. The quantity of fuel which is needed to carry out one go around and
+     land on the alternate airfield is 4380 kg. The destination aerodrome has a
+     single runway. What is the minimum quantity of fuel which should be on
+     board at take off?”
+     A) 14548 kg
+     B) 14130 kg
+     C) 15948 kg
+     D) 14363 kg
+
+
+26.  “For turbojet engine driven aeroplane, given: Taxi fuel: 600 kg Fuel flow
+     for cruise: 10 000 kg/h Fuel flow for holding: 8 000 kg/h Alternate fuel: 10 200
+     kg Planned flight time to destination: 6 h Forecast visibility at destination:
+     2000 m The minimum ramp fuel required is:”
+     A) 77 800 kg
+     B) 76 100 kg
+     C) 80 500 kg
+     D) 79 200 kg
+
+
+27.  During a VFR flight at a navigational checkpoint the remaining usable fuel
+     in tanks is 60 US gallons. The reserve fuel is 12 US gallons. According to the
+     flight plan the remaining flight time is 1h 35min. Calculate the highest
+     acceptable rate of consumption possible for the rest of the trip.
+     A) 30.3 US gallons/hour
+     B) 37.9 US gallons/hour
+     C) 21.3 US gallons/hour
+     D) 33.0 US gallons/hour
+
+
+28.  The fuel flow of a turbine engine is 200 kg/h with a relative fuel density of
+     0.8. If the relative density is 0.75 and any other flight conditions remain
+     unchanged, the fuel flow will be:
+     A) 200 kg/h
+     B) 267 kg/h
+     C) 213 kg/h
+     D) 188 kg/h
+
+
+29.  During the pre flight preparation, the pilot calculates an amount of 27.5 US
+     gallons for refuelling, which equals…
+     A) 104 litres.
+     B) 6 litres.
+     C) 7 litres.
+     D) 125 litres.
+
+
+30.  During the pre flight preparation, the pilot calculates a take off fuel of 53
+     US gallons. Considering a fuel density of 6 lb per US gallon, this equals…
+     A) 144 kg.
+     B) 701 kg.
+     C) 318 kg.
+     D) 24 kg.
+
+
+31.  The maximum fuel capacity of an aircraft is 1400 lb, and the pilot has to
+     pre position fuel to fill up en route to the final destination. The pilot estimates
+     landing at the fuelling point with 350 lb on board. How many 45 Imperial
+     gallon fuel drums must be ordered if the fuel supplier states a specific gravity
+     of 0.79?
+     A) 3
+     B) 2
+     C) 4
+     D) 5
+
+
+32.  Ignoring reserves, how much fuel is needed over a distance of 360 NM if
+     an aircraft’s fuel consumption is 300 l/h? The TAS is 210 kt and the headwind
+     component is 30 kt.
+     A) 600 l
+     B) 900 l
+     C) 515 l
+     D) 450 l
+
+
+33.  “Given the following information, what is the required Take off Fuel with
+     an MEP aeroplane in a Commercial Air Transport operation? Taxi Fuel: 35 lb
+     Fuel flow cruise : 58 lb/h Trip distance: 420 NM GS: 183 kt Additional Fuel for
+     climb, descent and approach: 40 lb Alternate Fuel: 28 lb Final Reserve Fuel: 44
+     lb Contingency Fuel: 5 of the Trip Fuel”
+     A) 254 lb
+     B) 289 lb
+     C) 239 lb
+     D) 245 lb
+
+
+34.  “Given the following information, what is the maximum range under still
+     air conditions with an SEP aeroplane in a Commercial Air Transport operation,
+     excluding any reserves? Fuel flow: 35 kg/h Maximum amount of fuel: 131 kg
+     Alternate Fuel: 12 kg Taxi Fuel: 3 kg Contingency Fuel: 5 of the Trip Fuel GS:
+     130 kt”
+     A) 317 NM
+     B) 410 NM
+     C) 328 NM
+     D) 333 NM
+
+
+35.  “Given the following information, what is the total fuel required for an IFR
+     Commercial Air Transport flight from A to B with alternate C with a turbine
+     engine aircraft? Taxi Fuel: 250 kg Trip Fuel: 4520 kg Alternate Fuel: 236 kg
+     Fuel flow for Final Reserve Fuel: 2510 kg/h”
+     A) 6487 kg
+     B) 6237 kg
+     C) 6261 kg
+     D) 7115 kg
+
+
+36.  “ For the question use annex 033 072 rev. 05.11.2004 or Flight Planning
+     Manual MRJT 1 Figure 4.3.1C For a flight of 2800 nautical miles the following
+     apply: Tail wind component: 45kt Temperature: ISA 10Â°C Cruise altitude:
+     29000 ft Landing mass: 55000 kg The a trip fuel and b trip time
+     respectively are:”
+     A) a 17100 kg b 6 h 07 min
+     B) a 20000 kg b 6 h 40 min
+     C) a 16000 kg b 6 h 25 min
+     D) a 18000 kg b 5 h 50 min
+
+
+37.  “Given the following information, calculate the total fuel for engine start
+     and taxi. Start fuel: 20 litres Taxi fuel flow: 150 litres per hour Taxi time: 10
+     minutes Fuel density: 0.82 kilograms per litre”
+     A) 36.9 kilograms
+     B) 25 litres
+     C) 36.9 litres
+     D) 45 kilograms
+
+
+38.  “Given the following information, what is the minimum Usable Fuel
+     required for the Commercial Air Transport flight? Trip Fuel including
+     Contingency Fuel : 5420 kg Alternate Fuel: 1400 kg Final Reserve Fuel: 1250
+     kg Estimated length of time of APU use: 38 min Estimated taxi time: 13 min
+     APU fuel flow: 115 kg/h Taxi fuel flow: 11 kg/min”
+     A) 8286 kg
+     B) 8143 kg
+     C) 8213 kg
+     D) 8070 kg
+
+
+39.  “ For this questionuse annex ECQB 033 201 v2016 02 . Given the
+     following information, what Taxi Fuel is required for a Commercial Air
+     Transport flight? Planned APU usage at the parking position: 30 minutes
+     prior to taxi Planned taxi time: 10 minutes at the departure aerodrome and 15
+     minutes at the destination aerodrome”
+     A) 168 kg
+     B) 110 kg
+     C) 333 kg
+     D) 188 kg
+
+
+40.  Comparing the integrated range and the average fuel flow procedure,
+     which of the following statement is correct?
+     A) The integrated range procedure is more accurate and reflects the different fuel flows
+     during different phases of flight.
+     B) The integrated range procedure is easier and faster when determining the required trip
+     fuel.
+     C) The average fuel flow procedures allow an accurate monitoring of fuel even for long range
+     flights.
+     D) The average fuel flow procedure is more accurate and reflects the fuel consumption
+     during different phases of flight.
+
+
+41.  Which of the following calculations would be equal to the amount of trip
+     fuel?
+     A) Trip Fuel = TOM DOM Traffic Load Contingency Fuel Alternate Fuel Final Reserve
+     Fuel Extra Fuel
+     B) Trip Fuel = TOM DOM Contingency Fuel Alternate Fuel Final Reserve Fuel Extra
+     Fuel
+     C) Trip Fuel = TOM DOM Traffic Load Taxi Fuel Contingency Fuel Alternate Fuel
+     Final Reserve Fuel Extra Fuel
+     D) Trip Fuel = TOM Traffic Load Contingency Fuel Alternate Fuel Final Reserve Fuel
+     Extra Fuel
+
+
+42.  The Trip Fuel for a Commercial Air Transport flight includes fuel from…
+     A) take off to landing including the expected departure, arrival, approach, climb and descent.
+     B) top of climb to top of descent, excluding step climbs and descents during the cruise.
+     C) the end of the departure route to the beginning of the arrival route, including the climb and
+     descent.
+     D) the block position to landing including the expected departure, arrival, approach, climb
+     and descent.
+
+
+43.  The Trip Fuel for a Commercial Air Transport flight must consider…
+     A) the expected departure and arrival routing.
+     B) the required fuel for an APU during the whole operation.
+     C) fuel up to the end of the missed approach procedure.
+     D) fuel for 30 minutes holding in 1500 ft at the destination.
+
+
+44.  “A Commercial Air Transport flight is planned without an alternate
+     aerodrome. The Trip Fuel must include fuel for which of the following? 1.
+     Taxi, take off and climb 2. Cruise and step climb/descent 3. Descent,
+     approach and landing 4. Contingencies and missed approach 5. Holding for
+     15 minutes at 1500 ft above destination aerodrome elevation”
+     A) 2, 3.
+     B) 2, 3, 5.
+     C) 1, 4.
+     D) 1, 2, 3.
+
+
+45.  The trip fuel for a Commercial Air Transport flight should include…
+     A) any step climb fuel.
+     B) 5 contingency fuel.
+     C) taxi fuel.
+     D) missed approach fuel.
+
+
+46.  “Which of the statements correctly completes the description of Trip Fuel
+     for a Commercial Air Transport flight? Trip Fuel is the amount of fuel required
+     from…”
+     A) take off to landing at the destination.
+     B) take off to landing at the alternate.
+     C) the parking position to landing at the destination.
+     D) take off to landing at the destination, and includes contingency fuel.
+
+
+47.  Trip Fuel for a Commercial Air Transport flight includes fuel for…
+     A) take off, climb, cruise including any step climb , descent, approach, and landing.
+     B) take off, climb, cruise including any step climb , contingency, descent, approach, and
+     landing.
+     C) take off, climb, cruise including any step climb , additional discretionary requirements,
+     descent, approach, and landing.
+     D) taxi, take off, climb, cruise including any step climb , descent, approach, and landing.
+
+
+48.  “ For this questionuse annex ECQB 033 207 v2016 01 or CAP 697 Figure
+     4.5.3.2 for Pressure Altitude 37000 ft . Given the following information, how
+     much Trip Fuel is required for a Commercial Air Transport flight? Ramp
+     mass: 52500 kg Taxi Fuel: 150 kg Take off and Climb Fuel: 1650 kg Cruise
+     distance: 378 NAM Average wind component in cruise: +20 kt OAT: ISA
+     Descent Fuel: 275 kg Approach and Landing Fuel: 80 kg Contingency Fuel: 5
+     of Trip Fuel Alternate Fuel: 250 kg Holding fuel consumption: 2400 kg per
+     hour”
+     A) 3905 kg
+     B) 4055 kg
+     C) 3640 kg
+     D) 4100 kg
+
+
+49.  A public transport aeroplane with reciprocating engines, the final reserve
+     should be:
+     A) fuel to fly for 45 minutes
+     B) fuel to fly for 2 hours
+     C) fuel to fly for 1 hour at holding speed
+     D) fuel to fly for 30 minutes at holding speed
+
+
+50.  In a flight plan when the destination aerodrome is A and the alternate
+     aerodrome is B, the final reserve fuel for a turbojet engine aeroplane
+     corresponds to:
+     A) 30 minutes holding 1500 feet above aerodrome B
+     B) 30 minutes holding 2000 feet above aerodrome B
+     C) 15 minutes holding 2000 feet above aerodrome A
+     D) 30 minutes holding 1500 feet above aerodrome A
+
+
+51.  Following in flight depressurisation, a turbine powered aeroplane is
+     forced to divert to an en route alternate airfield. If actual flight conditions are
+     as forecast, the minimum quantity of fuel remaining on arrival at the airfield
+     will be:
+     A) at least equivalent to 30 minutes flying time.
+     B) at least equivalent to the quantity required to fly to another aerodrome in the event that
+     weather conditions so require.
+     C) laid down by the operator, with the quantity being specified in the operating manual.
+     D) at least equivalent to 45 minutes flying time.
+
+
+52.  The required time for final reserve fuel for turbojet aeroplane is:
+     A) 30 min.
+     B) 60 min.
+     C) Variable with wind velocity.
+     D) 45 min.
+
+
+53.  A jet aeroplane is to fly from A to B. The minimum final reserve fuel must
+     allow for:
+     A) 30 minutes hold at 1500 ft above destination aerodrome elevation, when no alternate is
+     required.
+     B) 20 minutes hold over alternate airfield.
+     C) 30 minutes hold at 1500 ft above mean sea level.
+     D) 15 minutes hold at 1500 ft above destination aerodrome elevation.
+
+
+54.  The final reserve fuel for aeroplanes with turbine engines is…
+     A) fuel to fly for 30 minutes at holding speed at 1500 ft 450 m above aerodrome elevation
+     in standard conditions.
+     B) fuel to fly for 45 minutes at holding speed at 1000 ft 300 m above aerodrome elevation in
+     standard conditions.
+     C) fuel to fly for 45 minutes at holding speed at 1500 ft 450 m above aerodrome elevation in
+     standard conditions.
+     D) fuel to fly for 60 minutes at holding speed at 1500 ft 450 m above aerodrome elevation
+     in standard conditions.
+
+
+55.  Contingency Fuel is carried to account for…
+     A) unforeseen factors that could have an influence on the fuel consumption to the
+     destination aerodrome.
+     B) known factors that could have an influence on the fuel consumption to the destination
+     aerodrome.
+     C) known factors that could have an influence on the fuel consumption to the alternate
+     aerodrome.
+     D) unforeseen factors that could have an influence on the fuel consumption to the alternate
+     aerodrome.
+
+
+56.  In Commercial Air Transport operations, the purpose of Contingency Fuel
+     is to…
+     A) compensate for factors that influence the fuel required in an unpredictable way.
+     B) include a second alternate aerodrome in the flight planning.
+     C) provide safety in addition to the required Reserve Fuel.
+     D) provide Additional Fuel when planning to an isolated airfield.
+
+
+57.  “Given the following information, what is the amount of Contingency Fuel
+     required for this Commercial Air Transport IFR flight? Trip distance: 45 NM
+     GS: 180 kt Fuel flow: 2700 kg/h Additional Fuel for climb and approach: 500
+     kg”
+     A) 225 kg
+     B) 34 kg
+     C) 1350 kg
+     D) 59 kg
+
+
+58.  One method to calculate Contingency Fuel for Commercial Air
+     Transportation is to take 5 of the…
+     A) Trip Fuel.
+     B) Take off Fuel.
+     C) Block Fuel.
+     D) Alternate Fuel.
+
+
+59.  “Given the following information, find the minimum required Additional
+     Fuel for a Commercial Air Transport flight with a twin jet aeroplane to an
+     isolated aerodrome. Fuel consumption en route: 2100 kg/h Fuel
+     consumption in holding: 1200 kg/h No en route alternate exists.”
+     A) 4200 kg
+     B) 600 kg
+     C) 2400 kg
+     D) 300 kg
+
+
+60.  “Given the following information, calculate the Contingency Fuel for a
+     Commercial Air Transport flight with a jet aircraft. Trip Fuel: 3420 kg
+     Alternate Fuel: 968 kg Fuel flow at holding speed: 2376 kg/h”
+     A) 198 kg
+     B) 171 kg
+     C) 1782 kg
+     D) 1188 kg
+
+
+61.  An aircraft is required by ATC to fly at a speed faster than planned for a
+     short period of time, resulting in a higher fuel burn. This unforeseen factor has
+     an influence on the fuel consumption but is accounted for in the…
+     A) Contingency Fuel.
+     B) Trip Fuel.
+     C) Additional Fuel.
+     D) Final Reserve Fuel.
+
+
+62.  “Given the following information, what is the minimum Additional Fuel
+     required for planning a Commercial Air Transport flight with a jet aeroplane to
+     an isolated destination aerodrome via a Pre Determined Point? Trip Fuel to
+     the isolated aerodrome: 30000 kg Contingency Fuel: 1500 kg Fuel required
+     from the Pre Determined Point to En Route Alternate: 8000 kg Normal cruise
+     consumption overhead the destination: 5000 kg/h Holding fuel consumption:
+     3000 kg/h”
+     A) 10000 kg
+     B) 2500 kg
+     C) 1500 kg
+     D) 8000 kg
+
+
+63.  “An aircraft operating as Commercial Air Transport is flying from Paris to
+     Barcelona. Using the following information, determine the Contingency Fuel
+     required. Trip Fuel: 4560 kg Fuel flow at 1500 feet above destination
+     aerodrome: 2304 kg/h Fuel penalty when flying 2000 feet lower than optimum
+     altitude: 232 kg”
+     A) 228 kg
+     B) 232 kg
+     C) 115 kg
+     D) 192 kg
+
+
+64.  “The following data for a flight of a twin engine jet aircraft are provided for
+     the calculation: Maximum landing mass = 51 300 kg Maximum allowable take
+     off mass = 56 300 kg Dry operating mass = 29 100 kg Load = 11 700 kg Trip
+     fuel = 3000 kg Cont. fuel = 215 kg Final reserve fuel = 1250 kg Alternate fuel
+     = 1300 kg Taxi fuel = 200 kg Determine the maximum possible extra fuel that
+     can be uplifted for this flight.”
+     A) 7735 kg.
+     B) 7535 kg.
+     C) 5765 kg.
+     D) 9735 kg.
+
+
+65.  Which person is entitled to require the uplift of Extra Fuel?
+     A) The commander.
+     B) The head of flight operations.
+     C) The flight dispatcher.
+     D) The operator.
+
+
+66.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. Maximum Ramp Mass: 77500 kg MTOM: 77000
+     kg MLM: 66360 kg MZFM: 62720 kg DOM: 42845 kg Traffic Load: 17460 kg
+     Planned T/O Fuel: 10365 kg Trip Fuel: 7890 kg Taxi Fuel: 195 kg Fuel
+     penalty for carrying Extra Fuel: 135 kg per 1000 kg of Extra Fuel Fuel tank
+     capacity: 21000 kg”
+     A) 4064 kg
+     B) 2415 kg
+     C) 3580 kg
+     D) 6330 kg
+
+
+67.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. Maximum Ramp Mass: 63060 kg MTOM: 62800
+     kg MLM: 54900 kg MZFM: 51300 kg DOM: 33200 kg Traffic Load: 12375 kg
+     T/O Fuel: 3575 kg Trip Fuel: 2100 kg Taxi Fuel: 195 kg Fuel penalty for
+     carrying Extra Fuel: 40 kg per 1000 kg of Extra Fuel Fuel tank capacity: 16145
+     kg”
+     A) 8164 kg
+     B) 13650 kg
+     C) 7850 kg
+     D) 5725 kg
+
+
+68.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass: 62731 kg Actual Zero Fuel Mass: 55031 kg
+     Regulated Take Off Mass: 76000 kg Maximum Landing Mass: 66360 kg Fuel
+     Tank Capacity: 16000 kg Taxi Fuel: 240 kg Trip Fuel: 7931 kg Minimum
+     Block Fuel: 11249 kg”
+     A) 4751 kg.
+     B) Not able to carry Extra Fuel.
+     C) 4991 kg.
+     D) 4511 kg.
+
+
+69.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass: 62731 kg Actual Zero Fuel Mass: 58000 kg
+     Regulated Take Off Mass: 76000 kg Maximum Landing Mass: 66360 kg Fuel
+     Tank Capacity: 16000 kg Taxi Fuel: 240 kg Trip Fuel: 13500 kg Minimum
+     Block Fuel: 16000 kg”
+     A) Not able to uplift Extra Fuel.
+     B) 2500 kg.
+     C) 2240 kg.
+     D) 240 kg.
+
+
+70.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass MZFM : 2000 kg Actual Zero Fuel Mass AZFM :
+     1800 kg Regulated Take Off Mass RTOM : 3000 kg Maximum Landing Mass
+     MLM : 2200 kg Fuel Tank Capacity: 550 kg Trip Fuel TF : 190 kg Minimum
+     Block Fuel BF : 350 kg Taxi Fuel: 15 kg”
+     A) 200 kg.
+     B) 215 kg.
+     C) Not able to carry Extra Fuel.
+     D) 255 kg.
+
+
+71.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass MZFM : 2000 kg Actual Zero Fuel Mass AZFM :
+     2000 kg Regulated Take Off Mass RTOM : 3000 kg Maximum Landing Mass
+     MLM : 2200 kg Fuel Tank Capacity: 550 kg Trip Fuel TF : 190 kg Minimum
+     Block Fuel BF : 300 kg”
+     A) 90 kg.
+     B) 60 kg.
+     C) Not able to carry Extra Fuel.
+     D) 250 kg.
+
+
+72.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass MZFM : 2000 kg Actual Zero Fuel Mass AZFM :
+     2000 kg Regulated Take Off Mass RTOM : 2900 kg Maximum Landing Mass
+     MLM : 2600 kg Fuel Tank Capacity: 950 kg Trip Fuel TF : 350 kg Minimum
+     Block Fuel BF : 500 kg”
+     A) 400 kg.
+     B) 600 kg.
+     C) 450 kg.
+     D) Not able to carry Extra Fuel.
+
+
+73.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass MZFM : 2000 kg Actual Zero Fuel Mass AZFM :
+     1800 kg Regulated Take Off Mass RTOM : 3000 kg Maximum Landing Mass
+     MLM : 2600 kg Fuel Tank Capacity: 950 kg Trip Fuel TF : 770 kg Minimum
+     Block Fuel BF : 950 kg”
+     A) Not able to carry Extra Fuel.
+     B) 620 kg.
+     C) 180 kg.
+     D) 250 kg.
+
+
+74.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 875 000 lb MLM: 652 000 lb MZFM: 555
+     100 lb DOM: 394 100 lb Traffic Load: 155 215 lb Trip Fuel: 198 620 lb
+     Planned T/O Fuel: 226 195 lb Taxi Fuel: 1600 lb Fuel penalty for carrying
+     Extra Fuel: 470 lb per 1000 lb of Extra Fuel Fuel tank capacity: 377 750 lb”
+     A) 99490 lb
+     B) 110 411 lb
+     C) 5785 lb
+     D) 75110 lb
+
+
+75.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 875 000 lb MLM: 652 000 lb MZFM: 555
+     100 lb DOM: 394 100 lb Traffic Load: 109 350 lb Trip Fuel: 289 750 lb
+     Planned T/O Fuel: 315 315 lb Taxi Fuel: 1600 lb Fuel penalty for carrying
+     Extra Fuel: 470 lb per 1000 lb of Extra Fuel Fuel tank capacity: 377 750 lb”
+     A) 56235 lb
+     B) 51650 lb
+     C) 180 788 lb
+     D) 57835 lb
+
+
+76.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 85000 kg MLM: 75500 kg MZFM: 71420
+     kg DOM: 48000 kg Traffic Load: 15464 kg Trip Fuel: 2561 kg Planned T/O
+     Fuel: 5167 kg Taxi Fuel: 200 kg Fuel penalty for carrying Extra Fuel: 54 kg
+     per 1000 kg of Extra Fuel Fuel tank capacity: 23500 kg”
+     A) 9940 kg
+     B) 16369 kg
+     C) 7956 kg
+     D) 9430 kg
+
+
+77.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 233 000 kg MLM: 182 000 kg MZFM:
+     170 000 kg DOM: 122 550 kg Traffic Load: 43217 kg Trip Fuel: 45854 kg
+     Planned T/O Fuel: 51616 kg Taxi Fuel: 300 kg Fuel penalty for carrying Extra
+     Fuel: 394 kg per 1000 kg of Extra Fuel Fuel tank capacity: 110 000 kg”
+     A) 14597 kg
+     B) 4233 kg
+     C) 15617 kg
+     D) 10471 kg
+
+
+78.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 233 000 kg MLM: 182 000 kg MZFM:
+     170 000 kg DOM: 122 550 kg Traffic Load: 41936 kg Trip Fuel: 52139 kg
+     Planned T/O Fuel: 57143 kg Taxi Fuel: 300 kg Fuel penalty for carrying Extra
+     Fuel: 394 kg per 1000 kg of Extra Fuel Fuel tank capacity: 110 000 kg”
+     A) 11371 kg
+     B) 11071 kg
+     C) 12510 kg
+     D) 5514 kg
+
+
+79.  “Given the following information for a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel, including any fuel
+     penalty, that can be uplifted. MTOM: 233 000 kg MLM: 182 000 kg MZFM:
+     170 000 kg DOM: 122 550 kg Traffic Load: 35367 kg Trip Fuel: 62332 kg
+     Planned T/O Fuel: 67885 kg Taxi Fuel: 300 kg Fuel penalty for carrying Extra
+     Fuel: 394 kg per 1000 kg of Extra Fuel Fuel tank capacity: 110 000 kg”
+     A) 7198 kg
+     B) 18530 kg
+     C) 6898 kg
+     D) 12751 kg
+
+
+80.  “Given the following information about a Commercial Air Transport
+     operation, calculate the maximum possible Extra Fuel to be uplifted.
+     Maximum Zero Fuel Mass: 62731 kg Actual Zero Fuel Mass: 59031 kg
+     Regulated Take off Mass: 76000 kg Maximum Landing Mass: 66360 kg Fuel
+     Tank Capacity: 16000 kg Taxi Fuel: 240 kg Trip Fuel: 4761 kg Minimum
+     Block Fuel: 8000 kg”
+     A) 4330 kg
+     B) 9640 kg
+     C) 9209 kg
+     D) 8000 kg
+
+

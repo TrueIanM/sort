@@ -1,0 +1,784 @@
+1.   “The following data applies to an aeroplane which is about to take off:
+     Certified maximum take off mass: 141500 kg Performance limited take off
+     mass : 137300 kg Dry Operating Mass : 58400 kg Crew and crew hand
+     baggage mass : 640 kg Crew baggage in hold : 110 kg Take off fuel: 60700
+     kg From this data calculate the maximum traffic load.”
+     A) 18200 kg
+     B) 17450 kg
+     C) 78900 kg
+     D) 78150 kg
+
+
+2.   “The following data are extracted from an aeroplane’s loading manifest:
+     Actual take off mass: 93500 kg Expected landing mass at destination: 81700
+     kg Maximum certificated landing mass: 86300 kg Take off fuel: 16500 kg
+     During the flight a diversion requiring an immediate landing to an en route
+     alternate which is not ‘performance limited’ for landing. Fuel remaining at
+     landing is 10300 kg. The landing mass:”
+     A) is 87300 kg and structural overload could occur.
+     B) is 86300 kg.
+     C) must be reduced to 81700 kg in order to avoid a high speed approach.
+     D) is 83200 kg which is in excess of the maximum certified landing mass and could therefore
+     result in overrunning the runway.
+
+
+3.   “Based on actual conditions, an aeroplane has the following performance
+     take off mass limitations: Flaps: 0Â° 10Â° 15Â° Runway: 4100 4400 4600 Climb:
+     4700 4500 4200 Masses are in kg Structural limits: take off/landing/zero
+     fuel: 4 300 kg The Maximum Take off Mass is:”
+     A) 4 300 kg
+     B) 4 200 kg
+     C) 4 700 kg
+     D) 4 100 kg
+
+
+4.   To calculate the allowable take off mass, the factors to be taken into
+     account include:
+     A) the sum of the Maximum Landing Mass and the trip fuel.
+     B) the sum of the Maximum Zero Fuel Mass and the trip fuel.
+     C) the Maximum Take off Mass minus the trip fuel.
+     D) the sum of the Maximum Landing Mass and the fuel on board at take off.
+
+
+5.   “Given: Dry Operating Mass = 38 000 kg Maximum Structural Take off
+     Mass = 72 000 kg Maximum Landing Mass = 65 000 kg Maximum Zero Fuel
+     Mass = 61 000 kg Trip Fuel = 8 000 kg Take off Fuel = 10 300 kg The
+     maximum allowed take off mass and traffic load are respectively:”
+     A) 71 300 kg and 23 000 kg
+     B) 71 300 kg and 25 300 kg
+     C) 73 000 kg and 27 000 kg
+     D) 73 000 kg and 24 700 kg
+
+
+6.   “Calculate the allowed mass for take off, given the following data for a
+     Medium Range Jet Transport Aeroplane MRJT . Maximum Zero Fuel Mass
+     MZFM : 61688 kg Maximum Take Off Mass MTOM : 66990 kg Maximum
+     Landing Mass MLM : 65317 kg Performance limited Take Off Mass TOM :
+     64900 kg Performance limited Landing Mass LM : 67300 kg Trip Fuel: 3800
+     kg Block Fuel: 6000 kg”
+     A) 64900 kg
+     B) 67688 kg
+     C) 66990 kg
+     D) 69117 kg
+
+
+7.   According to the Flight Manual, the Maximum Structural Mass of your
+     aircraft is 3200 lb, which may be increased by 25 lb for taxiing. It is a hot day
+     and the performance charts restrict the Maximum All Up Mass MAUM to 3100
+     lb. What is the value of the Regulated Take Off Mass RTOM ?
+     A) 3100 lb
+     B) 3200 lb
+     C) 3125 lb
+     D) 3225 lb
+
+
+8.   According to the Flight Manual, the Maximum Structural Mass of your
+     aircraft is 3200 lb for take off or landing , which can be increased by 50 lb
+     when taxiing. It is a hot day and the performance charts restrict the Maximum
+     All Up Mass MAUM to 3100 lb. What is the value of the Regulated Landing
+     Mass RLM ?
+     A) 3100 lb
+     B) 3250 lb
+     C) 3150 lb
+     D) 3200 lb
+
+
+9.   Which statement regarding the relationship between traffic load and range
+     is correct?
+     A) The traffic load can be limited by the desired range.
+     B) The Maximum Landing Mass is basically equal to the Maximum Zero Fuel Mass.
+     C) The maximum traffic load is not limited by the reserve fuel quantity.
+     D) The maximum zero fuel mass limits the maximum quantity of fuel.
+
+
+10.  For the purpose of completing the Mass and Balance documentation, the
+     Traffic Load is considered to be equal to the Take off Mass…
+     A) less the Operating Mass.
+     B) less the Trip Fuel Mass.
+     C) plus the Operating Mass.
+     D) plus the Trip Fuel Mass.
+
+
+11.  “A revenue flight is planned for the transport aeroplane. Take off mass is
+     not airfield limited. The following data applies: Dry Operating Mass: 34930 kg
+     Performance limited landing mass: 55000 kg Taxi fuel: 350 kg Trip fuel: 9730
+     kg Contingency and final reserve fuel: 1200 kg Alternate fuel: 1600 kg
+     Passengers on board: 130 Standard mass for each passenger: 84 kg
+     Baggage per passenger: 14 kg Traffic load: Maximum possible Use the
+     loading manual provided and the above data. Determine the maximum cargo
+     load that may be carried without exceeding the limiting aeroplane landing
+     mass.”
+     A) 4530 kg.
+     B) 3185 kg.
+     C) 5400 kg.
+     D) 6350 kg.
+
+
+12.  “Given: Basic Empty Mass: 44800 kg Special operational equipment:
+     1240 kg Crew: 1060 kg Maximum Zero Fuel Mass: 65500 kg The maximum
+     traffic load which could be carried is:”
+     A) 18400 kg
+     B) 23000 kg
+     C) 19460 kg.
+     D) 20700 kg
+
+
+13.  “Given: Dry Operating Mass: 60 520 kg Performance limited take off
+     mass: 92 750 kg Performance limited landing mass: 72 250 kg Maximum
+     Zero Fuel Mass: 67 530 kg Trip fuel: 12 500 kg Contingency plus final
+     reserve fuel: 2 300 kg Alternate fuel: 1 700 kg Using this data, as
+     appropriate, calculate the maximum traffic load that can be carried.”
+     A) 7 010 kg
+     B) 11 730 kg
+     C) 15 730 kg
+     D) 7 730 kg
+
+
+14.  “Given: Aeroplane Dry Operating mass: 85 000 kg Performance limited
+     take off mass: 127 000 kg Performance limited landing mass: 98 500 kg
+     Maximum Zero Fuel Mass: 89 800 kg Fuel requirements for flight: Trip fuel:
+     29 300 kg Contingency plus final reserve fuel: 3 600 kg Alternate fuel: 2 800
+     kg The maximum traffic load that can be carried on this flight is…”
+     A) 4 800 kg.
+     B) 6 300 kg.
+     C) 12 700 kg.
+     D) 7 100 kg.
+
+
+15.  “Prior to departure the medium range twin jet aeroplane is loaded with
+     maximum fuel of 20100 litres at a fuel density of 0.78 kg/l. Using the following
+     data: Performance limited take off mass: 67200 kg Performance limited
+     landing mass: 54200 kg Dry Operating Mass: 34930 kg Taxi fuel: 250 kg
+     Trip fuel: 9250 kg Contingency and holding fuel: 850 kg Alternate fuel: 700
+     kg The maximum permissible traffic load is…”
+     A) 13090 kg.
+     B) 16470 kg.
+     C) 18040 kg.
+     D) 12840 kg.
+
+
+16.  “A jet transport has the following structural limits: Maximum Ramp Mass:
+     63 060 kg Maximum Take Off Mass: 62 800 kg Maximum Landing Mass: 54
+     900 kg Maximum Zero Fuel Mass: 51 300 kg The aeroplane’s fuel is loaded in
+     accordance with the following requirements: Taxi fuel: 400 kg Trip fuel: 8
+     400 kg Contingency final reserve fuel: 1 800 kg Alternate fuel: 1 100 kg If
+     the Dry Operating Mass is 34 930 kg, determine the maximum traffic load that
+     can be carried on the flight if departure and landing airfields are not
+     performance limited.”
+     A) 16 370 kg
+     B) 17 070 kg
+     C) 16 430 kg
+     D) 16 570 kg
+
+
+17.  “A flight has been made from London to Valencia carrying minimum fuel
+     and maximum traffic load. On the return flight the fuel tanks in the aeroplane
+     are to be filled to capacity with a total fuel load of 20 100 litres at a fuel density
+     of 0.79 kg/l. The following are the aeroplane’s structural limits: Maximum
+     Ramp Mass: 69 900 kg Maximum Take Off Mass: 69 300 kg Maximum
+     Landing Mass: 58 900 kg Maximum Zero Fuel Mass: 52 740 kg The
+     performance limited take off mass at Valencia is 67 330 kg. The landing mass
+     at London is not performance limited. Dry Operating Mass: 34 930 kg Trip
+     Fuel Valencia to London : 5 990 kg Taxi fuel: 250 kg The maximum traffic
+     load that can be carried from Valencia will be:”
+     A) 14 331 kg
+     B) 16 770 kg
+     C) 9 830 kg
+     D) 13 240 kg
+
+
+18.  “An aeroplane is to depart from an airfield where the performance limited
+     take off mass is 89200 kg. Certificated maximum masses are as follows:
+     Ramp taxi mass: 89930 kg Maximum Take off Mass: 89430 kg Maximum
+     Landing Mass: 71520 kg Maximum Zero Fuel Mass: 62050 kg Fuel on board
+     at ramp: Taxi fuel: 600 kg Trip fuel: 17830 kg Contingency, final reserve and
+     alternate: 9030 kg If the Dry Operating Mass is 40970 kg, the traffic load that
+     can be carried on this flight is…”
+     A) 21080 kg
+     B) 20870 kg
+     C) 21220 kg
+     D) 21500 kg
+
+
+19.  “A revenue flight is to be made by a jet transport. The following are the
+     aeroplane’s structural limits: Maximum Ramp Mass: 69 900 kg Maximum
+     Take Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero
+     Fuel Mass: 52 740 kg The performance limited take off mass is 67 450 kg and
+     the performance limited landing mass is 55 470 kg. Dry Operating Mass: 34
+     900 kg Trip Fuel: 6 200 kg Taxi Fuel: 250 kg Contingency final reserve
+     fuel: 1 300 kg Alternate Fuel: 1 100 kg The maximum traffic load that can be
+     carried is:”
+     A) 17 840 kg
+     B) 13 950 kg
+     C) 18 170 kg
+     D) 25 800 kg
+
+
+20.  “A revenue flight is to be made by a jet transport. The following are the
+     aeroplane’s structural limits: Maximum Ramp Mass: 69 900 kg Maximum
+     Take Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero
+     Fuel Mass: 52 740 kg Take Off and Landing mass are not performance limited.
+     Dry Operating Mass: 34 930 kg Trip Fuel: 11 500 kg Taxi Fuel: 250 kg
+     Contingency final reserve fuel: 1 450 kg Alternate Fuel: 1 350 kg The
+     maximum traffic load that can be carried is:”
+     A) 17 810 kg
+     B) 20 420 kg
+     C) 21 070 kg
+     D) 21 170 kg
+
+
+21.  “A revenue flight is to be made by a jet transport. The following are the
+     aeroplane’s structural limits: Maximum Ramp Mass: 69 900 kg Maximum
+     Take Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero
+     Fuel Mass: 52 740 kg Take Off and Landing mass are not performance limited.
+     Dry Operating Mass: 34 900 kg Trip Fuel: 11 800 kg Taxi Fuel: 500 kg
+     Contingency final reserve fuel: 1 600 kg Alternate Fuel: 1 900 kg The
+     maximum traffic load that can be carried is:”
+     A) 17 840 kg
+     B) 19 200 kg
+     C) 19 100 kg
+     D) 19 500 kg
+
+
+22.  “The flight preparation of a turbojet aeroplane provides the following
+     data: Take off runway limitation: 185 000 kg Landing runway limitation: 180
+     000 kg Planned Trip Fuel: 11 500 kg Take off Fuel: 20 000 kg Knowing that:
+     Maximum Take off Mass MTOM : 212 000 kg Maximum Landing Mass MLM :
+     174 000 kg Maximum Zero Fuel Mass MZFM : 164 000 kg Dry Operating
+     Mass DOM : 110 000 kg The maximum Traffic Load that the captain may
+     decide to load on board is:”
+     A) 54 000 kg
+     B) 55 500 kg
+     C) 61 500 kg
+     D) 55 000 kg
+
+
+23.  “The crew of a transport aeroplane prepares a flight using the following
+     data: Block fuel: 40 000 kg Trip fuel: 29 000 kg Taxi Fuel: 800 kg Maximum
+     Take off Mass: 170 000 kg Maximum Landing Mass: 148 500 kg Maximum
+     Zero Fuel Mass: 112 500 kg Dry Operating Mass: 80 400 kg The maximum
+     traffic load for this flight is:”
+     A) 32 100 kg
+     B) 18 900 kg
+     C) 32 900 kg
+     D) 40 400 kg
+
+
+24.  “The Dry Operating Mass of an aircraft is 2 000 kg. The Maximum Take
+     off Mass, Landing and Zero Fuel Mass are identical at 3500 kg. The block fuel
+     mass is 550kg, and the taxi fuel mass is 50 kg. The available mass of traffic
+     load is:”
+     A) 1 000 kg
+     B) 1 500 kg
+     C) 950 kg
+     D) 1 450 kg
+
+
+25.  “An aircraft Dry Operating Mass is 3 000 kg. The Maximum Take off,
+     Landing, and Zero fuel Mass are identical, at 5 200 kg. Ramp Fuel is 650 kg,
+     the Taxi Fuel is 50 kg. The Traffic Load available is:”
+     A) 1 600 kg.
+     B) 1 550 kg.
+     C) 2 200 kg.
+     D) 2 150 kg.
+
+
+26.  “Determine the maximum fuel load that can be carried in the following
+     conditions: Dry Operating Mass: 2800 kg Trip Fuel: 300 kg Traffic Load: 400
+     kg Maximum Take off Mass: 4200 kg Maximum Landing Mass: 3700 kg”
+     A) 800 kg
+     B) 700 kg
+     C) 500 kg
+     D) 1000 kg
+
+
+27.  Mass for individual passengers to be carried on an aircraft may be
+     determined from a verbal statement by or on behalf of the passengers if the
+     number of…
+     A) passenger seats available is less than 10.
+     B) passengers carried is less than 20.
+     C) passenger seats available is less than 20.
+     D) passengers carried is less than 6.
+
+
+28.  According to OPS regulations, standard masses for checked baggage
+     may be used if the aircraft:
+     A) has 20 or more seats.
+     B) is carrying 30 or more passengers.
+     C) has 30 or more seats.
+     D) has 6 or more seats.
+
+
+29.  The operator of an aircraft equipped with 50 seats uses standard masses
+     for passengers and baggage. During the preparation of a scheduled flight a
+     group of passengers present themselves at the check in desk, it is apparent
+     that even the lightest of these exceeds the value of the declared standard
+     mass.
+     A) The operator must determine the actual mass of such passengers by weighing or by
+     adding an adequate increment.
+     B) The operator is obliged to use the actual masses of each passenger.
+     C) The operator may use the standard masses for the balance but must correct these for the
+     load calculation.
+     D) The operator may use the standard masses for the load and balance calculation without
+     correction.
+
+
+30.  “ For this question use 031 021 rev. 05.11.2004 Maximum allowed take
+     off mass limit: 37 200 kg Dry Operating Mass: 21 600 kg Take off fuel: 8 500
+     kg Passengers on board: male 33, female 32, children 5 Baggage: 880 kg
+     The company uses the standard passenger mass systems see annex allowed
+     by regulations. The flight is not a holiday charter. In these conditions, the
+     maximum cargo that may be loaded is…”
+     A) 585 kg
+     B) 1 098 kg
+     C) 1 105 kg
+     D) 901 kg
+
+
+31.  Which one of the following is correct?
+     A) Arm = Moment / Force
+     B) Arm = Force / Moment
+     C) Moment = Force / Arm
+     D) Arm = Force x Moment
+
+
+32.  The centre of gravity of an aircraft is that point through which the total
+     mass of the aircraft is said to act. The weight acts in a direction…
+     A) parallel to the gravity vector.
+     B) always parallel to the aircraft’s vertical axis.
+     C) at right angles to the flight path.
+     D) governed by the distribution of the mass within the aircraft.
+
+
+33.  When an aircraft is stationary on the ground, its total weight will act
+     vertically…
+     A) through its centre of gravity.
+     B) through the main wheels of its undercarriage assembly.
+     C) through its centre of pressure.
+     D) through a point defined as the datum point.
+
+
+34.  The weight of an aircraft, which is in level non accelerated flight, is said to
+     act…
+     A) vertically through the centre of gravity.
+     B) vertically through the datum point.
+     C) always along the vertical axis of the aircraft.
+     D) vertically through the centre of pressure.
+
+
+35.  The centre of gravity of an aircraft…
+     A) can be allowed to move between defined limits.
+     B) is in a fixed position and is unaffected by aircraft loading.
+     C) must be maintained in a fixed position by careful distribution of the load.
+     D) may only be moved if permitted by the regulating authority and endorsed in the aircraft’s
+     certificate of airworthiness.
+
+
+36.  The centre of gravity is the…
+     A) point where all the aircraft mass is considered to be concentrated.
+     B) focus along the longitudinal axis, in relation to a datum line.
+     C) point on the longitudinal axis from which all balance arms are measured.
+     D) neutral point along the longitudinal axis, in relation to a datum line.
+
+
+37.  The Centre of Gravity of a body is that point…
+     A) through which the sum of the forces of all masses of the body is considered to act.
+     B) where the sum of the moments from the external forces acting on the body is equal to
+     zero.
+     C) which is used as the datum for computing moments.
+     D) where the sum of the external forces is equal to zero.
+
+
+38.  If nose wheel moves aft during gear retraction, how will this movement
+     affect the location of the centre of gravity cg on the aircraft?
+     A) It will cause the cg to move aft.
+     B) It will not affect the cg location.
+     C) It will cause the cg to move forward.
+     D) The cg location will change, but the direction cannot be told the information given.
+
+
+39.  The centre of gravity location of the aeroplane is normally computed
+     along the:
+     A) longitudinal axis.
+     B) vertical axis.
+     C) lateral axis.
+     D) horizontal axis.
+
+
+40.  In mass and balance calculations, which of the following describes the
+     datum?
+     A) It is the point on the aircraft designated by the manufacturer from which all centre of
+     gravity measurements and calculations are made.
+     B) It is the most forward position of the centre of gravity.
+     C) It is the most aft position of the centre of gravity.
+     D) It is the distance from the centre of gravity to the point through which the weight of the
+     component acts.
+
+
+41.  In calculations with respect to the position of the centre of gravity a
+     reference is made to a datum. The datum is…
+     A) a reference plane which is chosen by the aircraft manufacturer. Its position is given in the
+     aircraft Flight or Loading Manual.
+     B) calculated from the loading manifest.
+     C) calculated from the data derived from the weighing procedure carried out on the aircraft
+     after any major modification.
+     D) an arbitrary reference chosen by the pilot which can be located anywhere on the aircraft.
+
+
+42.  “The datum is a reference from which all moment balance arms are
+     measured. Its precise position is given in the control and loading manual and
+     it is located…”
+     A) at a convenient point which may not physically be on the aircraft.
+     B) at or near the forward limit of the centre of gravity only.
+     C) always at or near the focal point of the aircraft axis system.
+     D) in any case at or near the natural balance point of the empty aircraft.
+
+
+43.  Moment balance arms are measured from a specific point to the body
+     station at which the mass is located. That point is known as…
+     A) the datum.
+     B) the axis.
+     C) the centre of gravity of the aircraft.
+     D) the focal point.
+
+
+44.  The distance from the datum to the Centre of Gravity of a mass is known
+     as…
+     A) the moment arm or balance arm.
+     B) the moment.
+     C) the index.
+     D) the force.
+
+
+45.  For the purpose of aeroplane mass and balance calculations, the datum
+     point is defined as:
+     A) a fixed point from which all balance arms are measured. It may be located anywhere on
+     the aeroplane’s longitudinal axis or on the extensions to that axis.
+     B) the point through which the sum of the mass values of the aeroplane and its contents is
+     assumed to act vertically.
+     C) a point near the centre of the aeroplane. It moves longitudinally as masses are added
+     forward and aft of its location.
+     D) a variable point, that is dependent on the load distribution for its location, from which all
+     balance arms are measured.
+
+
+46.  An aircraft has its centre of gravity located 7 metres from the datum line
+     and it has a weight of 49000 N. The moment about the datum is:
+     A) 343 000 Nm.
+     B) 7000 Nm.
+     C) 1.43 Nm.
+     D) 343 000 N/m.
+
+
+47.  “Given: Total mass: 2900 kg Centre of gravity cg location station: 115
+     Aft cg limit station: 116 The maximum mass that can be added at station 130
+     is:”
+     A) 207 kg.
+     B) 140 kg.
+     C) 317 kg.
+     D) 14 kg.
+
+
+48.  “A mass of 500 kg is loaded at a station which is located 10 metres behind
+     the present Centre of Gravity and 16 metres behind the datum. Assume: g =
+     10 m/s? The moment for that mass used in the loading manifest is:”
+     A) 80000 Nm
+     B) 130000 Nm
+     C) 30000 Nm
+     D) 50000 Nm
+
+
+49.  “Which equation is correct in order to calculate the centre of gravity?
+     The sum of the:”
+     A) Moments divided by the sum of the masses.
+     B) Masses multiplied by the sum of the moments.
+     C) Masses divided by the sum of the moments.
+     D) Moments multiplied by the sum of the masses.
+
+
+50.  A weight of 5 kg is suspended 4 m left of a balance point. In order for the
+     system to be in equilibrium, how heavy must another weight suspensed 8 m
+     right of the same balance point be?
+     A) 2.5 kg
+     B) 1.66 kg
+     C) 10 kg
+     D) 20 kg
+
+
+51.  A 3 m long hypothetical plank with no mass balances on a pivot. The pivot
+     point is located exactly half way along the length of the plank. Then, from one
+     end of the plank a 1 kg mass is suspended, and from the other end a 2 kg
+     mass is suspended. How far and in which direction does the plank have to
+     move along the pivot point to allow it to maintain its balance?
+     A) 0.5 m towards the 1 kg mass.
+     B) 0.5 m towards the 2 kg mass.
+     C) 1.0 m towards the 2 kg mass.
+     D) 1.0 m towards the 1 kg mass.
+
+
+52.  Suspended on a pivot point is a 5 m long lever of negligible mass. The
+     pivot point is located 3 m along the length of the lever. A man is pulling down
+     on the longest end with a force of 400 N. How much force will it take on the
+     shortest end of the lever to maintain equilibrium?
+     A) 600 N
+     B) 800 N
+     C) 400 N
+     D) 1000 N
+
+
+53.  “Calculate the aircraft’s CG position, given the following weighing data:
+     Mass on the nose undercarriage: 435 kg Mass on the left main undercarriage:
+     2415 kg Mass on the right main undercarriage: 2385 kg Distance between
+     the nose and main undercarriage: 5.83 m”
+     A) 48 cm forward of the main undercarriage.
+     B) 5.30 m aft of the nose undercarriage.
+     C) 4.77 m aft of the nose undercarriage.
+     D) 1.06 m forward of the main undercarriage.
+
+
+54.  “Calculate the aircraft’s CG position given the following weighing data.
+     Mass on nose wheel: 285 kg Mass on left main wheels: 1465 kg Mass on
+     right main wheels: 1395 kg Distance between the nose and main wheels: 7 ft
+     8 in”
+     A) 83.7 in aft of the nose wheel.
+     B) 7.1 ft aft of the nose wheel.
+     C) 18.3 in forward of the main gear.
+     D) 9.2 in forward of the main gear.
+
+
+55.  “A baggage weighing 50 kg is tied down to the baggage zone of the
+     aircraft and the moment is 5000 kg.mm. The arm of the baggage zone is…”
+     A) 100 mm and it is located forward of the datum.
+     B) 10 mm and it is located aft of the datum.
+     C) 100 mm and it is located aft of the datum.
+     D) +100 mm and it is located forward of the datum.
+
+
+56.  Information about CG limits can be found…
+     A) in the Aircraft Flight Manual.
+     B) in the Aircraft Checklist.
+     C) on the Air Operator Certificate.
+     D) in the aircraft’s Certificate of Registration.
+
+
+57.  “The loaded centre of gravity cg of an aeroplane is 713 mm aft of the
+     datum. The mean aerodynamic chord lies between station 524 mm aft and
+     1706 mm aft. The cg expressed as MAC mean aerodynamic chord is:”
+     A) 16 .
+     B) 41 .
+     C) 10 .
+     D) 60 .
+
+
+58.  “Calculate the centre of gravity in MAC mean aerodynamic chord with
+     following data: Distance datum centre of gravity: 12.53 m Distance datum
+     leading edge of the MAC: 9.63 m Length of MAC: 8 m.”
+     A) 36.3
+     B) 47.0
+     C) 23.1
+     D) 63.4
+     MAC
+     MAC
+     MAC
+     MAC
+
+
+59.  At a given mass the CG position is at 15 MAC. If the leading edge of MAC
+     is at a position 625.6 inches aft of the datum and the MAC is given as 134.5
+     inches, determine the position of the CG in relation to the datum.
+     A) 645.78 inches aft of the datum
+     B) 20.18 inches aft of the datum
+     C) 605.43 inches aft of the datum
+     D) 228.34 inches aft of the datum
+
+
+60.  “The centre of gravity of an aeroplane is at 25 of the Mean Aerodynamic
+     Chord. This means that the centre of gravity of the aeroplane is situated at 25
+     of the length of:”
+     A) the mean aerodynamic chord in relation to the leading edge.
+     B) the mean aerodynamic chord in relation to the datum.
+     C) the mean aerodynamic chord in relation to the trailing edge.
+     D) the aeroplane in relation to the leading edge.
+
+
+61.  “The length of the MAC is 114 inches, and the centre of gravity limits are
+     12 to 38 MAC. If the centre of gravity position is 10 MAC, how many
+     inches is it out of limits?”
+     A) 2.28 inches
+     B) 11.40 inches
+     C) 25.08 inches
+     D) 13.68 inches
+
+
+62.  “An aeroplane has a mean aerodynamic chord MAC of 134.5 inches. The
+     leading edge of this chord is 526.6 inches aft of the datum. Calculate the
+     location of the centre of gravity of the aeroplane in terms of percentage MAC if
+     located 560 inches aft of the datum.”
+     A) 24.8
+     B) 18.1
+     C) 85.5
+     D) 75.6
+
+
+63.  “If the CG is located at 670 inches, what would be its position as a
+     percentage of the MAC, given the following characteristics of an aircraft?
+     Leading Edge MAC: 627.1 inches Length of MAC: 155.8 inches”
+     A) 27.6
+     B) 93.6
+     C) 82
+     D) 23.2
+
+
+64.  An aeroplane has a MAC of 3.08 m and a Leading Edge MAC LEMAC of
+     14.72 m aft of datum. If the CG position of that aeroplane is located 16.13 m aft
+     of datum, what is the CG position in MAC?
+     A) 45.78
+     B) 32.16
+     C) 41.44
+     D) 52.03
+     MAC
+     MAC
+     MAC
+     MAC
+
+
+65.  The Basic Empty Mass of an aircraft is recorded in…
+     A) the weighing schedule and is amended to take account of changes due to modifications
+     of the aircraft.
+     B) the loading manifest. It differs from Dry Operating Mass by the value of the traffic load.
+     C) the loading manifest. It differs from the Zero Fuel Mass by the value of the traffic load.
+     D) the weighing schedule. If changes occur, due to modifications, the aircraft must be re
+     weighed always.
+
+
+66.  “An aircraft with a two wheel nose gear and four main wheels rests on the
+     ground with a single nose wheel load of 7250 N and a single main wheel load
+     of 60 000 N. The distance between the nose wheels and the main wheels is 10
+     metres. How far is the centre of gravity in front of the main wheels?”
+     A) 57 cm.
+     B) 93 cm.
+     C) 108 cm.
+     D) 176 cm.
+
+
+67.  “An aeroplane with a two wheel nose gear and four main wheels rests on
+     the ground with a single nose wheel load of 500 kg and a single main wheel
+     load of 6000 kg. The distance between the nose wheels and the main wheels
+     is 10 meter. How far is the centre of gravity in front of the main wheels?”
+     A) 40 cm.
+     B) 41.6 cm.
+     C) 25 cm.
+     D) 4 meter.
+
+
+68.  “An aeroplane with one nose landing gear and two main landing gears is
+     weighed on jacks. Determine the aircraft BEM and CG position, using the
+     following readouts: Nose landing gear, located at 161 inches from datum
+     reading: 2300 kg Each main landing gear, located at 775 inches from datum
+     reading: 19300 kg”
+     A) 40900 kg and 740.5 inches from datum.
+     B) 21600 kg and 0.71 inches from datum.
+     C) 21600 kg and 709.6 inches from datum.
+     D) 40900 kg and 722.3 inches from datum.
+
+
+69.  A tri wheel aircraft has its datum 25 inches aft of the nose wheel and 180
+     inches forward of the main wheels. If the nose jack shows 125 lb and each
+     main wheel jack shows 3400 lb, determine the BEM and the CG position.
+     A) 6925 lb and 201.3 inches from the nose wheel of the aircraft.
+     B) 3525 lb and 172.7 inches from the datum.
+     C) 6925 lb and 177.2 inches from the datum.
+     D) 6925 lb and 176.3 inches from the nose wheel of the aircraft.
+
+
+70.  “An aircraft with tricycle landing gear is weighed on jacks. Determine the
+     BEM and CG position aft of datum, with the following data. Nose jack located
+     at 161 in aft of datum reads: 6488 kg Each main wheel jack located at 775 in
+     aft of datum reads: 17783 kg”
+     A) 42054 kg and 680.3 in
+     B) 42054 kg and 570.3 in
+     C) 24271 kg and 936 in
+     D) 24271 kg and 610.9 in
+
+
+71.  “The responsibility for determination of the mass of special operational
+     equipment and crew members included within the Dry Operating Mass lies
+     with…”
+     A) the operator.
+     B) the commander.
+     C) the authority of the state of registration.
+     D) the person compiling the weighing schedule.
+
+
+72.  A location in the aircraft which is identified by a number designating its
+     distance from the datum is known as:
+     A) Station.
+     B) Moment.
+     C) MAC.
+     D) Index.
+
+
+73.  “An aeroplane has a Basic Empty Mass of 1000 kg, located at station 92.
+     The pilot’s mass is 80 kg, located at station 100. The fuel mass is 120 kg,
+     located at station 130. The length of the MAC is 60 inches, 0 MAC is at
+     station 80. What is the centre of gravity location of the loaded aeroplane in
+     MAC?”
+     A) 27.2 MAC
+     B) 96.3 MAC
+     C) 23.6 MAC
+     D) 20 MAC
+
+
+74.  “In mass and balance calculations the “”index”” is:”
+     A) a figure without unit of measurement which represents a moment.
+     B) a location in the aeroplane identified by a number.
+     C) the range of moments the centre of gravity cg can have without making the aeroplane
+     unsafe to fly.
+     D) an imaginary vertical plane or line from which all measurements are taken.
+
+
+75.  The dry operating index is:
+     A) The reduced moment of the dry operating mass.
+     B) The reference point for the moment calculation.
+     C) The centre of gravity of the dry operating mass.
+     D) The arm used for the moment calculation.
+
+
+76.  The index method in mass and balance calculations is used for…
+     A) reducing the magnitude of the moment.
+     B) increasing the magnitude of the moment.
+     C) increasing the magnitude of the useful load.
+     D) reducing the magnitude of the centre of gravity.
+
+
+77.  The loading index is a…
+     A) simplified, scaled down value of a moment.
+     B) fuel loading index used in fuel density calculations.
+     C) wing loading index used in ground handling.
+     D) floor loading index to simplify aircraft loading.
+
+
+78.  The dry operating index is the moment for the position of the…
+     A) Centre of Gravity at the Dry Operating Mass divided by a constant.
+     B) Centre of Gravity at the Dry Operating Mass divided by the mass of unusable fuel.
+     C) arm of the empty fuel tank divided by the mass of planned fuel.
+     D) weighed Empty Operating Mass divided by 1000.
+
+
+79.  What are the advantages of using the index method to determine
+     moments? It…
+     A) reduces the magnitude of moments, making it less time consuming to compute.
+     B) regroups different loading zones in single indexes, reducing the complexity of the load
+     and trim sheet.
+     C) is digitalised and can be automatically uploaded to the aircraft FMC to determine
+     stabiliser trim.
+     D) directly produces the position of the CG and the stabiliser trim setting.
+
+
+80.  What is the principle of the index method?
+     A) To divide high magnitude moments by a constant and make them more user friendly.
+     B) To compute the CG position and stabiliser trim setting without completing a load sheet.
+     C) To determine the CG position by reference to the Mean Aerodynamic Chord.
+     D) To refer every item of the aircraft to a position called the BA Balance Arm .
+
+

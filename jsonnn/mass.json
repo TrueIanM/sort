@@ -1,0 +1,1506 @@
+[
+    {
+        "choiceone": "17450 kg",
+        "question": " \u201cThe following data applies to an aeroplane which is about to take off:\nCertified maximum take off mass: 141500 kg Performance limited take off\nmass : 137300 kg Dry Operating Mass : 58400 kg Crew and crew hand\nbaggage mass : 640 kg Crew baggage in hold : 110 kg Take off fuel: 60700\nkg From this data calculate the maximum traffic load.\u201d",
+        "answer": "18200 kg",
+        "choicethree": "78150 kg",
+        "choicetwo": "78900 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is 86300 kg.",
+        "question": " \u201cThe following data are extracted from an aeroplane\u2019s loading manifest:\nActual take off mass: 93500 kg Expected landing mass at destination: 81700\nkg Maximum certificated landing mass: 86300 kg Take off fuel: 16500 kg\nDuring the flight a diversion requiring an immediate landing to an en route\nalternate which is not \u2018performance limited\u2019 for landing. Fuel remaining at\nlanding is 10300 kg. The landing mass:\u201d",
+        "answer": "is 87300 kg and structural overload could occur.",
+        "choicethree": "is 83200 kg which is in excess of the maximum certified landing mass and could therefore\nresult in overrunning the runway.",
+        "choicetwo": "must be reduced to 81700 kg in order to avoid a high speed approach.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4 200 kg",
+        "question": " \u201cBased on actual conditions, an aeroplane has the following performance\ntake off mass limitations: Flaps: 0\u00c2\u00b0 10\u00c2\u00b0 15\u00c2\u00b0 Runway: 4100 4400 4600 Climb:\n4700 4500 4200 Masses are in kg Structural limits: take off/landing/zero\nfuel: 4 300 kg The Maximum Take off Mass is:\u201d",
+        "answer": "4 300 kg",
+        "choicethree": "4 100 kg",
+        "choicetwo": "4 700 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the sum of the Maximum Zero Fuel Mass and the trip fuel.",
+        "question": " To calculate the allowable take off mass, the factors to be taken into\naccount include:",
+        "answer": "the sum of the Maximum Landing Mass and the trip fuel.",
+        "choicethree": "the sum of the Maximum Landing Mass and the fuel on board at take off.",
+        "choicetwo": "the Maximum Take off Mass minus the trip fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "71 300 kg and 25 300 kg",
+        "question": " \u201cGiven: Dry Operating Mass = 38 000 kg Maximum Structural Take off\nMass = 72 000 kg Maximum Landing Mass = 65 000 kg Maximum Zero Fuel\nMass = 61 000 kg Trip Fuel = 8 000 kg Take off Fuel = 10 300 kg The\nmaximum allowed take off mass and traffic load are respectively:\u201d",
+        "answer": "71 300 kg and 23 000 kg",
+        "choicethree": "73 000 kg and 24 700 kg",
+        "choicetwo": "73 000 kg and 27 000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "67688 kg",
+        "question": " \u201cCalculate the allowed mass for take off, given the following data for a\nMedium Range Jet Transport Aeroplane MRJT . Maximum Zero Fuel Mass\nMZFM : 61688 kg Maximum Take Off Mass MTOM : 66990 kg Maximum\nLanding Mass MLM : 65317 kg Performance limited Take Off Mass TOM :\n64900 kg Performance limited Landing Mass LM : 67300 kg Trip Fuel: 3800\nkg Block Fuel: 6000 kg\u201d",
+        "answer": "64900 kg",
+        "choicethree": "69117 kg",
+        "choicetwo": "66990 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3200 lb",
+        "question": " According to the Flight Manual, the Maximum Structural Mass of your\naircraft is 3200 lb, which may be increased by 25 lb for taxiing. It is a hot day\nand the performance charts restrict the Maximum All Up Mass MAUM to 3100\nlb. What is the value of the Regulated Take Off Mass RTOM ?",
+        "answer": "3100 lb",
+        "choicethree": "3225 lb",
+        "choicetwo": "3125 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3250 lb",
+        "question": " According to the Flight Manual, the Maximum Structural Mass of your\naircraft is 3200 lb for take off or landing , which can be increased by 50 lb\nwhen taxiing. It is a hot day and the performance charts restrict the Maximum\nAll Up Mass MAUM to 3100 lb. What is the value of the Regulated Landing\nMass RLM ?",
+        "answer": "3100 lb",
+        "choicethree": "3200 lb",
+        "choicetwo": "3150 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The Maximum Landing Mass is basically equal to the Maximum Zero Fuel Mass.",
+        "question": " Which statement regarding the relationship between traffic load and range\nis correct?",
+        "answer": "The traffic load can be limited by the desired range.",
+        "choicethree": "The maximum zero fuel mass limits the maximum quantity of fuel.",
+        "choicetwo": "The maximum traffic load is not limited by the reserve fuel quantity.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "less the Trip Fuel Mass.",
+        "question": " For the purpose of completing the Mass and Balance documentation, the\nTraffic Load is considered to be equal to the Take off Mass\u2026",
+        "answer": "less the Operating Mass.",
+        "choicethree": "plus the Trip Fuel Mass.",
+        "choicetwo": "plus the Operating Mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3185 kg.",
+        "question": " \u201cA revenue flight is planned for the transport aeroplane. Take off mass is\nnot airfield limited. The following data applies: Dry Operating Mass: 34930 kg\nPerformance limited landing mass: 55000 kg Taxi fuel: 350 kg Trip fuel: 9730\nkg Contingency and final reserve fuel: 1200 kg Alternate fuel: 1600 kg\nPassengers on board: 130 Standard mass for each passenger: 84 kg\nBaggage per passenger: 14 kg Traffic load: Maximum possible Use the\nloading manual provided and the above data. Determine the maximum cargo\nload that may be carried without exceeding the limiting aeroplane landing\nmass.\u201d",
+        "answer": "4530 kg.",
+        "choicethree": "6350 kg.",
+        "choicetwo": "5400 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "23000 kg",
+        "question": " \u201cGiven: Basic Empty Mass: 44800 kg Special operational equipment:\n1240 kg Crew: 1060 kg Maximum Zero Fuel Mass: 65500 kg The maximum\ntraffic load which could be carried is:\u201d",
+        "answer": "18400 kg",
+        "choicethree": "20700 kg",
+        "choicetwo": "19460 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "11 730 kg",
+        "question": " \u201cGiven: Dry Operating Mass: 60 520 kg Performance limited take off\nmass: 92 750 kg Performance limited landing mass: 72 250 kg Maximum\nZero Fuel Mass: 67 530 kg Trip fuel: 12 500 kg Contingency plus final\nreserve fuel: 2 300 kg Alternate fuel: 1 700 kg Using this data, as\nappropriate, calculate the maximum traffic load that can be carried.\u201d",
+        "answer": "7 010 kg",
+        "choicethree": "7 730 kg",
+        "choicetwo": "15 730 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "6 300 kg.",
+        "question": " \u201cGiven: Aeroplane Dry Operating mass: 85 000 kg Performance limited\ntake off mass: 127 000 kg Performance limited landing mass: 98 500 kg\nMaximum Zero Fuel Mass: 89 800 kg Fuel requirements for flight: Trip fuel:\n29 300 kg Contingency plus final reserve fuel: 3 600 kg Alternate fuel: 2 800\nkg The maximum traffic load that can be carried on this flight is\u2026\u201d",
+        "answer": "4 800 kg.",
+        "choicethree": "7 100 kg.",
+        "choicetwo": "12 700 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "16470 kg.",
+        "question": " \u201cPrior to departure the medium range twin jet aeroplane is loaded with\nmaximum fuel of 20100 litres at a fuel density of 0.78 kg/l. Using the following\ndata: Performance limited take off mass: 67200 kg Performance limited\nlanding mass: 54200 kg Dry Operating Mass: 34930 kg Taxi fuel: 250 kg\nTrip fuel: 9250 kg Contingency and holding fuel: 850 kg Alternate fuel: 700\nkg The maximum permissible traffic load is\u2026\u201d",
+        "answer": "13090 kg.",
+        "choicethree": "12840 kg.",
+        "choicetwo": "18040 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "17 070 kg",
+        "question": " \u201cA jet transport has the following structural limits: Maximum Ramp Mass:\n63 060 kg Maximum Take Off Mass: 62 800 kg Maximum Landing Mass: 54\n900 kg Maximum Zero Fuel Mass: 51 300 kg The aeroplane\u2019s fuel is loaded in\naccordance with the following requirements: Taxi fuel: 400 kg Trip fuel: 8\n400 kg Contingency final reserve fuel: 1 800 kg Alternate fuel: 1 100 kg If\nthe Dry Operating Mass is 34 930 kg, determine the maximum traffic load that\ncan be carried on the flight if departure and landing airfields are not\nperformance limited.\u201d",
+        "answer": "16 370 kg",
+        "choicethree": "16 570 kg",
+        "choicetwo": "16 430 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "16 770 kg",
+        "question": " \u201cA flight has been made from London to Valencia carrying minimum fuel\nand maximum traffic load. On the return flight the fuel tanks in the aeroplane\nare to be filled to capacity with a total fuel load of 20 100 litres at a fuel density\nof 0.79 kg/l. The following are the aeroplane\u2019s structural limits: Maximum\nRamp Mass: 69 900 kg Maximum Take Off Mass: 69 300 kg Maximum\nLanding Mass: 58 900 kg Maximum Zero Fuel Mass: 52 740 kg The\nperformance limited take off mass at Valencia is 67 330 kg. The landing mass\nat London is not performance limited. Dry Operating Mass: 34 930 kg Trip\nFuel Valencia to London : 5 990 kg Taxi fuel: 250 kg The maximum traffic\nload that can be carried from Valencia will be:\u201d",
+        "answer": "14 331 kg",
+        "choicethree": "13 240 kg",
+        "choicetwo": "9 830 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "20870 kg",
+        "question": " \u201cAn aeroplane is to depart from an airfield where the performance limited\ntake off mass is 89200 kg. Certificated maximum masses are as follows:\nRamp taxi mass: 89930 kg Maximum Take off Mass: 89430 kg Maximum\nLanding Mass: 71520 kg Maximum Zero Fuel Mass: 62050 kg Fuel on board\nat ramp: Taxi fuel: 600 kg Trip fuel: 17830 kg Contingency, final reserve and\nalternate: 9030 kg If the Dry Operating Mass is 40970 kg, the traffic load that\ncan be carried on this flight is\u2026\u201d",
+        "answer": "21080 kg",
+        "choicethree": "21500 kg",
+        "choicetwo": "21220 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "13 950 kg",
+        "question": " \u201cA revenue flight is to be made by a jet transport. The following are the\naeroplane\u2019s structural limits: Maximum Ramp Mass: 69 900 kg Maximum\nTake Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero\nFuel Mass: 52 740 kg The performance limited take off mass is 67 450 kg and\nthe performance limited landing mass is 55 470 kg. Dry Operating Mass: 34\n900 kg Trip Fuel: 6 200 kg Taxi Fuel: 250 kg Contingency final reserve\nfuel: 1 300 kg Alternate Fuel: 1 100 kg The maximum traffic load that can be\ncarried is:\u201d",
+        "answer": "17 840 kg",
+        "choicethree": "25 800 kg",
+        "choicetwo": "18 170 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "20 420 kg",
+        "question": " \u201cA revenue flight is to be made by a jet transport. The following are the\naeroplane\u2019s structural limits: Maximum Ramp Mass: 69 900 kg Maximum\nTake Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero\nFuel Mass: 52 740 kg Take Off and Landing mass are not performance limited.\nDry Operating Mass: 34 930 kg Trip Fuel: 11 500 kg Taxi Fuel: 250 kg\nContingency final reserve fuel: 1 450 kg Alternate Fuel: 1 350 kg The\nmaximum traffic load that can be carried is:\u201d",
+        "answer": "17 810 kg",
+        "choicethree": "21 170 kg",
+        "choicetwo": "21 070 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "19 200 kg",
+        "question": " \u201cA revenue flight is to be made by a jet transport. The following are the\naeroplane\u2019s structural limits: Maximum Ramp Mass: 69 900 kg Maximum\nTake Off Mass: 69 300 kg Maximum Landing Mass: 58 900 kg Maximum Zero\nFuel Mass: 52 740 kg Take Off and Landing mass are not performance limited.\nDry Operating Mass: 34 900 kg Trip Fuel: 11 800 kg Taxi Fuel: 500 kg\nContingency final reserve fuel: 1 600 kg Alternate Fuel: 1 900 kg The\nmaximum traffic load that can be carried is:\u201d",
+        "answer": "17 840 kg",
+        "choicethree": "19 500 kg",
+        "choicetwo": "19 100 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "55 500 kg",
+        "question": " \u201cThe flight preparation of a turbojet aeroplane provides the following\ndata: Take off runway limitation: 185 000 kg Landing runway limitation: 180\n000 kg Planned Trip Fuel: 11 500 kg Take off Fuel: 20 000 kg Knowing that:\nMaximum Take off Mass MTOM : 212 000 kg Maximum Landing Mass MLM :\n174 000 kg Maximum Zero Fuel Mass MZFM : 164 000 kg Dry Operating\nMass DOM : 110 000 kg The maximum Traffic Load that the captain may\ndecide to load on board is:\u201d",
+        "answer": "54 000 kg",
+        "choicethree": "55 000 kg",
+        "choicetwo": "61 500 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "18 900 kg",
+        "question": " \u201cThe crew of a transport aeroplane prepares a flight using the following\ndata: Block fuel: 40 000 kg Trip fuel: 29 000 kg Taxi Fuel: 800 kg Maximum\nTake off Mass: 170 000 kg Maximum Landing Mass: 148 500 kg Maximum\nZero Fuel Mass: 112 500 kg Dry Operating Mass: 80 400 kg The maximum\ntraffic load for this flight is:\u201d",
+        "answer": "32 100 kg",
+        "choicethree": "40 400 kg",
+        "choicetwo": "32 900 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 500 kg",
+        "question": " \u201cThe Dry Operating Mass of an aircraft is 2 000 kg. The Maximum Take\noff Mass, Landing and Zero Fuel Mass are identical at 3500 kg. The block fuel\nmass is 550kg, and the taxi fuel mass is 50 kg. The available mass of traffic\nload is:\u201d",
+        "answer": "1 000 kg",
+        "choicethree": "1 450 kg",
+        "choicetwo": "950 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 550 kg.",
+        "question": " \u201cAn aircraft Dry Operating Mass is 3 000 kg. The Maximum Take off,\nLanding, and Zero fuel Mass are identical, at 5 200 kg. Ramp Fuel is 650 kg,\nthe Taxi Fuel is 50 kg. The Traffic Load available is:\u201d",
+        "answer": "1 600 kg.",
+        "choicethree": "2 150 kg.",
+        "choicetwo": "2 200 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "700 kg",
+        "question": " \u201cDetermine the maximum fuel load that can be carried in the following\nconditions: Dry Operating Mass: 2800 kg Trip Fuel: 300 kg Traffic Load: 400\nkg Maximum Take off Mass: 4200 kg Maximum Landing Mass: 3700 kg\u201d",
+        "answer": "800 kg",
+        "choicethree": "1000 kg",
+        "choicetwo": "500 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "16 080 kg.",
+        "question": " \u201c For this question use annex 031 010 rev. April 2008 or Loading Manual\nMRJT 1 Paragraph 3.1 The medium range jet transport aeroplane is to\noperate a flight carrying the maximum possible fuel load. Using the following\ndata as appropriate, determine the mass of fuel on board at start of take off.\nDeparture airfield performance limited take off mass: 60 400 kg Landing\nairfield not performance limited. Dry Operating Mass: 34 930 kg Fuel\nrequired for flight: Taxi fuel: 715 kg Trip fuel: 8 600 kg Contingency and\nfinal reserve fuel: 1 700 kg Alternate fuel: 1 500 kg Additional reserve: 400 kg\nTraffic load for flight: 11 000 kg\u201d",
+        "answer": "14 470 kg.",
+        "choicethree": "15 815 kg.",
+        "choicetwo": "13 655 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The aircraft may be safely operated with an additional 200 kg of traffic load.",
+        "question": " \u201c For this question use annex 031 009 rev. 05.11.2004 or Loading Manual\nMRJT 1 Figure 4.14 The medium range twin jet transport is scheduled to\noperate from a departure airfield where conditions limit the take off mass to\n65050 kg. The destination airfield has a performance limited landing mass of\n54500 kg. The Dry Operating Mass is 34900 kg. Planned loading data is as\nfollows: Taxi fuel: 350 kg Trip fuel: 9250 kg Contingency and final reserve\nfuel: 1100 kg Alternate fuel: 1000 kg Traffic load: 18600 kg Check the load\nand ensure that the flight may be operated without exceeding any of the\naeroplane limits. Changes in trip fuel caused by changes in the total mass may\nbe disregarded. Which of the following statements correctly discribes the\nsituation?\u201d",
+        "answer": "The aircraft is \u2018Landing Mass\u2019 limited and the traffic load must be reduced to 17500 kg.",
+        "choicethree": "The aircraft may be safely operated with the stated traffic and fuel load.",
+        "choicetwo": "The aircraft is \u2018Zero Fuel Mass\u2019 limited and the traffic load must be reduced to 14170 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "passengers carried is less than 20.",
+        "question": " Mass for individual passengers to be carried on an aircraft may be\ndetermined from a verbal statement by or on behalf of the passengers if the\nnumber of\u2026",
+        "answer": "passenger seats available is less than 10.",
+        "choicethree": "passengers carried is less than 6.",
+        "choicetwo": "passenger seats available is less than 20.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is carrying 30 or more passengers.",
+        "question": " According to OPS regulations, standard masses for checked baggage\nmay be used if the aircraft:",
+        "answer": "has 20 or more seats.",
+        "choicethree": "has 6 or more seats.",
+        "choicetwo": "has 30 or more seats.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The operator is obliged to use the actual masses of each passenger.",
+        "question": " The operator of an aircraft equipped with 50 seats uses standard masses\nfor passengers and baggage. During the preparation of a scheduled flight a\ngroup of passengers present themselves at the check in desk, it is apparent\nthat even the lightest of these exceeds the value of the declared standard\nmass.",
+        "answer": "The operator must determine the actual mass of such passengers by weighing or by\nadding an adequate increment.",
+        "choicethree": "The operator may use the standard masses for the load and balance calculation without\ncorrection.",
+        "choicetwo": "The operator may use the standard masses for the balance but must correct these for the\nload calculation.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "74 kg.",
+        "question": " \u201c For this question use annex ECQB FCL 031 00028 Which mass has to\nbe used for a female passenger in an aircraft with 8 passenger seats when\nstandard masses are applied?\u201d",
+        "answer": "78 kg.",
+        "choicethree": "86 kg.",
+        "choicetwo": "96 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1 098 kg",
+        "question": " \u201c For this question use 031 021 rev. 05.11.2004 Maximum allowed take\noff mass limit: 37 200 kg Dry Operating Mass: 21 600 kg Take off fuel: 8 500\nkg Passengers on board: male 33, female 32, children 5 Baggage: 880 kg\nThe company uses the standard passenger mass systems see annex allowed\nby regulations. The flight is not a holiday charter. In these conditions, the\nmaximum cargo that may be loaded is\u2026\u201d",
+        "answer": "585 kg",
+        "choicethree": "901 kg",
+        "choicetwo": "1 105 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Arm = Force / Moment",
+        "question": " Which one of the following is correct?",
+        "answer": "Arm = Moment / Force",
+        "choicethree": "Arm = Force x Moment",
+        "choicetwo": "Moment = Force / Arm",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "always parallel to the aircraft\u2019s vertical axis.",
+        "question": " The centre of gravity of an aircraft is that point through which the total\nmass of the aircraft is said to act. The weight acts in a direction\u2026",
+        "answer": "parallel to the gravity vector.",
+        "choicethree": "governed by the distribution of the mass within the aircraft.",
+        "choicetwo": "at right angles to the flight path.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "through the main wheels of its undercarriage assembly.",
+        "question": " When an aircraft is stationary on the ground, its total weight will act\nvertically\u2026",
+        "answer": "through its centre of gravity.",
+        "choicethree": "through a point defined as the datum point.",
+        "choicetwo": "through its centre of pressure.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "vertically through the datum point.",
+        "question": " The weight of an aircraft, which is in level non accelerated flight, is said to\nact\u2026",
+        "answer": "vertically through the centre of gravity.",
+        "choicethree": "vertically through the centre of pressure.",
+        "choicetwo": "always along the vertical axis of the aircraft.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is in a fixed position and is unaffected by aircraft loading.",
+        "question": " The centre of gravity of an aircraft\u2026",
+        "answer": "can be allowed to move between defined limits.",
+        "choicethree": "may only be moved if permitted by the regulating authority and endorsed in the aircraft\u2019s\ncertificate of airworthiness.",
+        "choicetwo": "must be maintained in a fixed position by careful distribution of the load.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "focus along the longitudinal axis, in relation to a datum line.",
+        "question": " The centre of gravity is the\u2026",
+        "answer": "point where all the aircraft mass is considered to be concentrated.",
+        "choicethree": "neutral point along the longitudinal axis, in relation to a datum line.",
+        "choicetwo": "point on the longitudinal axis from which all balance arms are measured.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "where the sum of the moments from the external forces acting on the body is equal to\nzero.",
+        "question": " The Centre of Gravity of a body is that point\u2026",
+        "answer": "through which the sum of the forces of all masses of the body is considered to act.",
+        "choicethree": "where the sum of the external forces is equal to zero.",
+        "choicetwo": "which is used as the datum for computing moments.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It will not affect the cg location.",
+        "question": " If nose wheel moves aft during gear retraction, how will this movement\naffect the location of the centre of gravity cg on the aircraft?",
+        "answer": "It will cause the cg to move aft.",
+        "choicethree": "The cg location will change, but the direction cannot be told the information given.",
+        "choicetwo": "It will cause the cg to move forward.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "vertical axis.",
+        "question": " The centre of gravity location of the aeroplane is normally computed\nalong the:",
+        "answer": "longitudinal axis.",
+        "choicethree": "horizontal axis.",
+        "choicetwo": "lateral axis.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It is the most forward position of the centre of gravity.",
+        "question": " In mass and balance calculations, which of the following describes the\ndatum?",
+        "answer": "It is the point on the aircraft designated by the manufacturer from which all centre of\ngravity measurements and calculations are made.",
+        "choicethree": "It is the distance from the centre of gravity to the point through which the weight of the\ncomponent acts.",
+        "choicetwo": "It is the most aft position of the centre of gravity.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "calculated from the loading manifest.",
+        "question": " In calculations with respect to the position of the centre of gravity a\nreference is made to a datum. The datum is\u2026",
+        "answer": "a reference plane which is chosen by the aircraft manufacturer. Its position is given in the\naircraft Flight or Loading Manual.",
+        "choicethree": "an arbitrary reference chosen by the pilot which can be located anywhere on the aircraft.",
+        "choicetwo": "calculated from the data derived from the weighing procedure carried out on the aircraft\nafter any major modification.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "at or near the forward limit of the centre of gravity only.",
+        "question": " \u201cThe datum is a reference from which all moment balance arms are\nmeasured. Its precise position is given in the control and loading manual and\nit is located\u2026\u201d",
+        "answer": "at a convenient point which may not physically be on the aircraft.",
+        "choicethree": "in any case at or near the natural balance point of the empty aircraft.",
+        "choicetwo": "always at or near the focal point of the aircraft axis system.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the axis.",
+        "question": " Moment balance arms are measured from a specific point to the body\nstation at which the mass is located. That point is known as\u2026",
+        "answer": "the datum.",
+        "choicethree": "the focal point.",
+        "choicetwo": "the centre of gravity of the aircraft.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the moment.",
+        "question": " The distance from the datum to the Centre of Gravity of a mass is known\nas\u2026",
+        "answer": "the moment arm or balance arm.",
+        "choicethree": "the force.",
+        "choicetwo": "the index.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the point through which the sum of the mass values of the aeroplane and its contents is\nassumed to act vertically.",
+        "question": " For the purpose of aeroplane mass and balance calculations, the datum\npoint is defined as:",
+        "answer": "a fixed point from which all balance arms are measured. It may be located anywhere on\nthe aeroplane\u2019s longitudinal axis or on the extensions to that axis.",
+        "choicethree": "a variable point, that is dependent on the load distribution for its location, from which all\nbalance arms are measured.",
+        "choicetwo": "a point near the centre of the aeroplane. It moves longitudinally as masses are added\nforward and aft of its location.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "7000 Nm.",
+        "question": " An aircraft has its centre of gravity located 7 metres from the datum line\nand it has a weight of 49000 N. The moment about the datum is:",
+        "answer": "343 000 Nm.",
+        "choicethree": "343 000 N/m.",
+        "choicetwo": "1.43 Nm.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "140 kg.",
+        "question": " \u201cGiven: Total mass: 2900 kg Centre of gravity cg location station: 115\nAft cg limit station: 116 The maximum mass that can be added at station 130\nis:\u201d",
+        "answer": "207 kg.",
+        "choicethree": "14 kg.",
+        "choicetwo": "317 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "130000 Nm",
+        "question": " \u201cA mass of 500 kg is loaded at a station which is located 10 metres behind\nthe present Centre of Gravity and 16 metres behind the datum. Assume: g =\n10 m/s? The moment for that mass used in the loading manifest is:\u201d",
+        "answer": "80000 Nm",
+        "choicethree": "50000 Nm",
+        "choicetwo": "30000 Nm",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Masses multiplied by the sum of the moments.",
+        "question": " \u201cWhich equation is correct in order to calculate the centre of gravity?\nThe sum of the:\u201d",
+        "answer": "Moments divided by the sum of the masses.",
+        "choicethree": "Moments multiplied by the sum of the masses.",
+        "choicetwo": "Masses divided by the sum of the moments.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.66 kg",
+        "question": " A weight of 5 kg is suspended 4 m left of a balance point. In order for the\nsystem to be in equilibrium, how heavy must another weight suspensed 8 m\nright of the same balance point be?",
+        "answer": "2.5 kg",
+        "choicethree": "20 kg",
+        "choicetwo": "10 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "0.5 m towards the 2 kg mass.",
+        "question": " A 3 m long hypothetical plank with no mass balances on a pivot. The pivot\npoint is located exactly half way along the length of the plank. Then, from one\nend of the plank a 1 kg mass is suspended, and from the other end a 2 kg\nmass is suspended. How far and in which direction does the plank have to\nmove along the pivot point to allow it to maintain its balance?",
+        "answer": "0.5 m towards the 1 kg mass.",
+        "choicethree": "1.0 m towards the 1 kg mass.",
+        "choicetwo": "1.0 m towards the 2 kg mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "800 N",
+        "question": " Suspended on a pivot point is a 5 m long lever of negligible mass. The\npivot point is located 3 m along the length of the lever. A man is pulling down\non the longest end with a force of 400 N. How much force will it take on the\nshortest end of the lever to maintain equilibrium?",
+        "answer": "600 N",
+        "choicethree": "1000 N",
+        "choicetwo": "400 N",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "5.30 m aft of the nose undercarriage.",
+        "question": " \u201cCalculate the aircraft\u2019s CG position, given the following weighing data:\nMass on the nose undercarriage: 435 kg Mass on the left main undercarriage:\n2415 kg Mass on the right main undercarriage: 2385 kg Distance between\nthe nose and main undercarriage: 5.83 m\u201d",
+        "answer": "48 cm forward of the main undercarriage.",
+        "choicethree": "1.06 m forward of the main undercarriage.",
+        "choicetwo": "4.77 m aft of the nose undercarriage.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "7.1 ft aft of the nose wheel.",
+        "question": " \u201cCalculate the aircraft\u2019s CG position given the following weighing data.\nMass on nose wheel: 285 kg Mass on left main wheels: 1465 kg Mass on\nright main wheels: 1395 kg Distance between the nose and main wheels: 7 ft\n8 in\u201d",
+        "answer": "83.7 in aft of the nose wheel.",
+        "choicethree": "9.2 in forward of the main gear.",
+        "choicetwo": "18.3 in forward of the main gear.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.5 m",
+        "question": " \u201c For this question use annex 031 035 rev. 05.11.2004 . Using the annex,\nand given the following data, determine the length of B for the system to be in\nequilibrium. A = 3 m Fa = 300 N Fb = 150 N\u201d",
+        "answer": "6 m",
+        "choicethree": "4.5 m",
+        "choicetwo": "2 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Fc = 100 N",
+        "question": " \u201c For this question use annex 031 036 rev. 05.11.2004 . Using the annex,\nand given the following data, determine the size of Fc for the system to be in\nequilibrium. A = 2 m Fa = 300 N\u201d",
+        "answer": "Fc = 100 N",
+        "choicethree": "Fc = 600 N",
+        "choicetwo": "Fc = 900 N",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Fb = 50 N",
+        "question": " \u201c For this question use annex 031 037 rev. 05.11.2004 . Using the annex\nand the following data, determine the value of Fb for the system to be in\nequilibrium. Fa = 100 N A = 6 m B = 3 m\u201d",
+        "answer": "Fb = 200 N",
+        "choicethree": "Fb = 600 N",
+        "choicetwo": "Fb = 300 N",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Fb = 411 N",
+        "question": " \u201c For this question use annex 031 038 rev. 05.11.2004 . Using the annex,\nand given the following data, determine the value of Fb for the system to be in\nequilibrium. A = 12 m B = 7 m Fa = 240 N\u201d",
+        "answer": "Fb = 411 N",
+        "choicethree": "Fb = 576 N",
+        "choicetwo": "Fb = 140 N",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "34800 kg.mm",
+        "question": " \u201c For this question use annex ECQB 031 046 v2015 01 . The aircraft is\nloaded as shown in the table. Calculate the new total moment if the mass of\nthe crew is increased to 240 kg.\u201d",
+        "answer": "300 000 kg.mm",
+        "choicethree": "348 000 kg.mm",
+        "choicetwo": "30000 kg.mm",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "15.95 m",
+        "question": " \u201c For this question use annex ECQB 031 047 v2015 01 . Calculate the\ndistance between the masses A and C.\u201d",
+        "answer": "19.95 m",
+        "choicethree": "13.95 m",
+        "choicetwo": "15.99 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "85.79 kg.mm",
+        "question": " \u201c For this question use annex ECQB 031 048 v2015 07. Calculate the\ncentre of gravity if the mass of the baggage is increased to 50 kg.\u201d",
+        "answer": "85.79 mm",
+        "choicethree": "87.59 mm",
+        "choicetwo": "86.41 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "267 kg.",
+        "question": " \u201c For this question use annex ECQB FCL 031 00015 Assume that the\nmass of the beam in the diagram is negligible. What is the mass needed to be\nplaced at the location specified in the diagram to maintain equilibrium of the\nbeam?\u201d",
+        "answer": "22 kg.",
+        "choicethree": "115 kg.",
+        "choicetwo": "57 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "10 mm and it is located aft of the datum.",
+        "question": " \u201cA baggage weighing 50 kg is tied down to the baggage zone of the\naircraft and the moment is 5000 kg.mm. The arm of the baggage zone is\u2026\u201d",
+        "answer": "100 mm and it is located forward of the datum.",
+        "choicethree": "+100 mm and it is located forward of the datum.",
+        "choicetwo": "100 mm and it is located aft of the datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "in the Aircraft Checklist.",
+        "question": " Information about CG limits can be found\u2026",
+        "answer": "in the Aircraft Flight Manual.",
+        "choicethree": "in the aircraft\u2019s Certificate of Registration.",
+        "choicetwo": "on the Air Operator Certificate.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Forward CG limit 88.0 in. Aft CG limit 94.0 in.",
+        "question": " \u201c For this question use annex ECQB FCL 031 00001 Extract the forward\nand aft centre of gravity limit from the given diagram for a mass of 4300 lb.\u201d",
+        "answer": "Forward CG limit 87.2 in. Aft CG limit 94.6 in.",
+        "choicethree": "Forward CG limit 88.0 in. Aft CG limit 94.6 in.",
+        "choicetwo": "Forward CG limit 87.2 in. Aft CG limit 94.0 in.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "540 cm forward of the front spar.",
+        "question": " \u201c For this question use annex 031 006 rev. April 2008\nrange twin jet the datum point is located\u2026\u201d",
+        "answer": "540 inches forward of the front spar.\nFor the medium",
+        "choicethree": "at the leading edge of the Mean Aerodynamic Chord MAC .",
+        "choicetwo": "on the nose of the aeroplane.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "41 .",
+        "question": " \u201cThe loaded centre of gravity cg of an aeroplane is 713 mm aft of the\ndatum. The mean aerodynamic chord lies between station 524 mm aft and\n1706 mm aft. The cg expressed as MAC mean aerodynamic chord is:\u201d",
+        "answer": "16 .",
+        "choicethree": "60 .",
+        "choicetwo": "10 .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "47.0",
+        "question": " \u201cCalculate the centre of gravity in MAC mean aerodynamic chord with\nfollowing data: Distance datum centre of gravity: 12.53 m Distance datum\nleading edge of the MAC: 9.63 m Length of MAC: 8 m.\u201d",
+        "answer": "36.3",
+        "choicethree": "63.4\nMAC\nMAC\nMAC\nMAC",
+        "choicetwo": "23.1",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "20.18 inches aft of the datum",
+        "question": " At a given mass the CG position is at 15 MAC. If the leading edge of MAC\nis at a position 625.6 inches aft of the datum and the MAC is given as 134.5\ninches, determine the position of the CG in relation to the datum.",
+        "answer": "645.78 inches aft of the datum",
+        "choicethree": "228.34 inches aft of the datum",
+        "choicetwo": "605.43 inches aft of the datum",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the mean aerodynamic chord in relation to the datum.",
+        "question": " \u201cThe centre of gravity of an aeroplane is at 25 of the Mean Aerodynamic\nChord. This means that the centre of gravity of the aeroplane is situated at 25\nof the length of:\u201d",
+        "answer": "the mean aerodynamic chord in relation to the leading edge.",
+        "choicethree": "the aeroplane in relation to the leading edge.",
+        "choicetwo": "the mean aerodynamic chord in relation to the trailing edge.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "11.40 inches",
+        "question": " \u201cThe length of the MAC is 114 inches, and the centre of gravity limits are\n12 to 38 MAC. If the centre of gravity position is 10 MAC, how many\ninches is it out of limits?\u201d",
+        "answer": "2.28 inches",
+        "choicethree": "13.68 inches",
+        "choicetwo": "25.08 inches",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "18.1",
+        "question": " \u201cAn aeroplane has a mean aerodynamic chord MAC of 134.5 inches. The\nleading edge of this chord is 526.6 inches aft of the datum. Calculate the\nlocation of the centre of gravity of the aeroplane in terms of percentage MAC if\nlocated 560 inches aft of the datum.\u201d",
+        "answer": "24.8",
+        "choicethree": "75.6",
+        "choicetwo": "85.5",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "93.6",
+        "question": " \u201cIf the CG is located at 670 inches, what would be its position as a\npercentage of the MAC, given the following characteristics of an aircraft?\nLeading Edge MAC: 627.1 inches Length of MAC: 155.8 inches\u201d",
+        "answer": "27.6",
+        "choicethree": "23.2",
+        "choicetwo": "82",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "32.16",
+        "question": " An aeroplane has a MAC of 3.08 m and a Leading Edge MAC LEMAC of\n14.72 m aft of datum. If the CG position of that aeroplane is located 16.13 m aft\nof datum, what is the CG position in MAC?",
+        "answer": "45.78",
+        "choicethree": "52.03\nMAC\nMAC\nMAC\nMAC",
+        "choicetwo": "41.44",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "30.4 .",
+        "question": " \u201c For this question use annex 031 002 rev. April 2008 A jet aeroplane,\nwith the geometrical characteristics shown in the annex, has a take off weight\nW of 460 000 N and a centre of gravity point G on annex located at 15.40 m\nfrom the zero reference point. At the last moment the station manager has 12\n000 N of freight added in the forward compartment at 10 m from the zero\nreference point. The final location of the centre of gravity, calculated in\npercentage of mean aerodynamic chord AB from point A , is equal to:\u201d",
+        "answer": "27.5 .",
+        "choicethree": "16.9 .",
+        "choicetwo": "35.5 .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "7.7 and 27.3 .",
+        "question": " \u201c For this question use annex 031 007 04 2008 . Determine what the CG\nlimits are at the maximum take off mass.\u201d",
+        "answer": "9.25 and 26 .",
+        "choicethree": "12.5 and 19.5 .",
+        "choicetwo": "7.25 and 26.7 .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "82.0 in and 90.6 in",
+        "question": " \u201c For this question use annex ECQB 031 072 v2016 03 or CAP 696 Figure\n3.5 . Assuming Maximum Structural Take Off Mass MSTOM , what CG\nlocations inches aft of datum have to be considered as the front and aft CG\npositions?\u201d",
+        "answer": "90.6 in and 94.6 in",
+        "choicethree": "82.0 in and 94.6 in",
+        "choicetwo": "88.7 in and 94.6 in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "9.2",
+        "question": " \u201c For this question use annex ECQB 031 073 v2016 03 or CAP 696 Figure\n4.11 . Assuming Maximum Structural Landing Mass MSLM , what CG\nlocations in MAC have to be considered as the front and aft CG positions?\u201d",
+        "answer": "7.3",
+        "choicethree": "4.0\nand 26.8\nand 26.0\nand 27.2\nand 32.0",
+        "choicetwo": "7.9",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "483 kg and 68.0 kg/ft?",
+        "question": " \u201c For this question use annex ECQB 031 008 v2015 10 . Using the annex,\ndetermine the maximum allowable mass and running load of the middle\ncompartment of the forward cargo hold.\u201d",
+        "answer": "483 kg and 8.47 kg/in",
+        "choicethree": "3305 kg and 68.0 kg/ft?",
+        "choicetwo": "3305 kg and 8.47 kg/in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "414 kg",
+        "question": " \u201c For this question use annex 031 008 v2015 10 . Using the annex,\ndetermine what is the maximum floor loading in the aft cargo compartment\nbetween BA 940 and BA 997.\u201d",
+        "answer": "68 kg/ft?",
+        "choicethree": "7.26 kg/in",
+        "choicetwo": "4187 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "6828 lb",
+        "question": " \u201c For this question use annex 031 011 04 2008 . Determine what is the\nmaximum fuel capacity of the centre tank in pounds lb .\u201d",
+        "answer": "15053 lb",
+        "choicethree": "15680 lb",
+        "choicetwo": "8643 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It moves towards the bottom of the aircraft.",
+        "question": " \u201c For this question use annex ECQB 031 053 v2015 01 . The aircraft has\ninitially 225 l of fuel in the tank. The pilot takes 200 kg of additional fuel. How is\nthe Centre of Gravity affected?\u201d",
+        "answer": "It moves towards the nose of the aircraft.",
+        "choicethree": "It is not affected.",
+        "choicetwo": "It moves towards the aft of the aircraft.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "324 litres",
+        "question": " \u201c For this question use annex ECQB 031 069 v2016 03 or CAP 758 Figure\n3.21 . Using the diagram, if all the tanks were filled in this aircraft, how much\ntotal fuel could be loaded at reference station 4.575 m?\u201d",
+        "answer": "806 litres",
+        "choicethree": "1171 litres",
+        "choicetwo": "423 litres",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the loading manifest. It differs from Dry Operating Mass by the value of the traffic load.",
+        "question": " The Basic Empty Mass of an aircraft is recorded in\u2026",
+        "answer": "the weighing schedule and is amended to take account of changes due to modifications\nof the aircraft.",
+        "choicethree": "the weighing schedule. If changes occur, due to modifications, the aircraft must be re\nweighed always.",
+        "choicetwo": "the loading manifest. It differs from the Zero Fuel Mass by the value of the traffic load.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "93 cm.",
+        "question": " \u201cAn aircraft with a two wheel nose gear and four main wheels rests on the\nground with a single nose wheel load of 7250 N and a single main wheel load\nof 60 000 N. The distance between the nose wheels and the main wheels is 10\nmetres. How far is the centre of gravity in front of the main wheels?\u201d",
+        "answer": "57 cm.",
+        "choicethree": "176 cm.",
+        "choicetwo": "108 cm.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "41.6 cm.",
+        "question": " \u201cAn aeroplane with a two wheel nose gear and four main wheels rests on\nthe ground with a single nose wheel load of 500 kg and a single main wheel\nload of 6000 kg. The distance between the nose wheels and the main wheels\nis 10 meter. How far is the centre of gravity in front of the main wheels?\u201d",
+        "answer": "40 cm.",
+        "choicethree": "4 meter.",
+        "choicetwo": "25 cm.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "21600 kg and 0.71 inches from datum.",
+        "question": " \u201cAn aeroplane with one nose landing gear and two main landing gears is\nweighed on jacks. Determine the aircraft BEM and CG position, using the\nfollowing readouts: Nose landing gear, located at 161 inches from datum\nreading: 2300 kg Each main landing gear, located at 775 inches from datum\nreading: 19300 kg\u201d",
+        "answer": "40900 kg and 740.5 inches from datum.",
+        "choicethree": "40900 kg and 722.3 inches from datum.",
+        "choicetwo": "21600 kg and 709.6 inches from datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3525 lb and 172.7 inches from the datum.",
+        "question": " A tri wheel aircraft has its datum 25 inches aft of the nose wheel and 180\ninches forward of the main wheels. If the nose jack shows 125 lb and each\nmain wheel jack shows 3400 lb, determine the BEM and the CG position.",
+        "answer": "6925 lb and 201.3 inches from the nose wheel of the aircraft.",
+        "choicethree": "6925 lb and 176.3 inches from the nose wheel of the aircraft.",
+        "choicetwo": "6925 lb and 177.2 inches from the datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "42054 kg and 570.3 in",
+        "question": " \u201cAn aircraft with tricycle landing gear is weighed on jacks. Determine the\nBEM and CG position aft of datum, with the following data. Nose jack located\nat 161 in aft of datum reads: 6488 kg Each main wheel jack located at 775 in\naft of datum reads: 17783 kg\u201d",
+        "answer": "42054 kg and 680.3 in",
+        "choicethree": "24271 kg and 610.9 in",
+        "choicetwo": "24271 kg and 936 in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "9500 kg and 1 707 000 N.cm",
+        "question": " \u201c For this question use annex ECQB 031 054 v2015 01 . Calculate the\nBasic Empty Mass and the Centre of Gravity.\u201d",
+        "answer": "968.4 kg and 179.7 cm",
+        "choicethree": "968.4 kg and 1 707 000 N.cm",
+        "choicetwo": "9500 kg and 179.7 cm",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "32.29 cm forward of datum.",
+        "question": " \u201c For this question use annex 031 001 rev. 05.11.2004\ncentre of gravity of the aeroplane in the diagram?\u201d\nWhere is the",
+        "answer": "26.57 cm forward of datum.",
+        "choicethree": "32.29 cm aft of datum.",
+        "choicetwo": "26.57 cm aft of datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the commander.",
+        "question": " \u201cThe responsibility for determination of the mass of special operational\nequipment and crew members included within the Dry Operating Mass lies\nwith\u2026\u201d",
+        "answer": "the operator.",
+        "choicethree": "the person compiling the weighing schedule.",
+        "choicetwo": "the authority of the state of registration.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3292 lb",
+        "question": " \u201c For this question use annex ECQB 031 057 v2015 05. Using the loading\nmanifest in the annex, determine the Basic Empty Mass of the aircraft.\u201d",
+        "answer": "3210 lb",
+        "choicethree": "4460 lb",
+        "choicetwo": "3410 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2870 lb",
+        "question": " \u201c For this question use annex ECQB 031 058 v2015 05.\ndetermine the BEM of the aircraft.\u201d\nUsing the annex,",
+        "answer": "1820 lb",
+        "choicethree": "1920 lb",
+        "choicetwo": "1855 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Moment.",
+        "question": " A location in the aircraft which is identified by a number designating its\ndistance from the datum is known as:",
+        "answer": "Station.",
+        "choicethree": "Index.",
+        "choicetwo": "MAC.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "369 000 in.lb",
+        "question": " \u201c For this question use annex ECQB 031 059 v2015 05.\ndetermine the moment at BEM.\u201d\nUsing the annex,",
+        "answer": "362 850 in.lb",
+        "choicethree": "475 245 in.lb",
+        "choicetwo": "426 245 in.lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "117.1 in aft of datum and the moment is 365 820 in.lb.",
+        "question": " \u201c For this question use annex ECQB 031 060 v2015 05. Using the annex,\ndetermine the CG position and the moment at Basic Empty Mass. The CG\nposition is\u2026\u201d",
+        "answer": "116.2 in aft of datum and the moment is 362 876 in.lb.",
+        "choicethree": "156.7 in aft of datum and the moment is 489666 in.lb.",
+        "choicetwo": "112.7 in aft of datum and the moment is 351 950 in.lb.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "421.5 in.",
+        "question": " \u201c For this question use annex ECQB 031 008 v2015 10 or Loading Manual\nMRJT1, Figure 4.9 . For the transport aeroplane the moment balance arm\nBA for the forward hold centroid is\u2026\u201d",
+        "answer": "367.9 in.",
+        "choicethree": "257 in.",
+        "choicetwo": "314.5 in.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "117.7",
+        "question": " \u201c For this question use annex ECQB 031 062 v2015 03.\nThe Dry\nOperating Index DOI calculation and basic index correction information from\nan aeroplane load and trim sheet are shown in the annex. Calculate the DOI\nfor an aeroplane mass of 112 600 kg and 30.7 MAC, corrected for one\nadditional cabin crew member, with a mass of 75 kg, in zone G.\u201d",
+        "answer": "119.3",
+        "choicethree": "118.1",
+        "choicetwo": "119.5",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "122.2",
+        "question": " \u201c For this question use annex ECQB 031 062 v2015 03. The Dry\nOperating Index DOI calculation and basic index correction information from\nan aeroplane load and trim sheet are shown in the annex. Calculate the DOI\nfor an aeroplane mass of 110 800 kg and 31.6 MAC, corrected for one\nadditional flight crew member, with a mass of 85 kg, in zone E.\u201d",
+        "answer": "120.4",
+        "choicethree": "122.0",
+        "choicetwo": "120.7",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "0.0160",
+        "question": " \u201c For this question use annex ECQB 031 063 v2015 04. Determine what\nwould be the change in DOI if a cockpit crew with the standard mass occupies\nObserver Seat 1.\u201d",
+        "answer": "1.343",
+        "choicethree": "0.0158",
+        "choicetwo": "473.3",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The aft galley is already included in the DOI.",
+        "question": " \u201c For this question use annex ECQB 031 064 v2015 04.\nchange in DOI if the aft galley is loaded with 102 kg.\u201d\nDetermine the",
+        "answer": "1.52592",
+        "choicethree": "4.399",
+        "choicetwo": "0.01496",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "96.3 MAC",
+        "question": " \u201cAn aeroplane has a Basic Empty Mass of 1000 kg, located at station 92.\nThe pilot\u2019s mass is 80 kg, located at station 100. The fuel mass is 120 kg,\nlocated at station 130. The length of the MAC is 60 inches, 0 MAC is at\nstation 80. What is the centre of gravity location of the loaded aeroplane in\nMAC?\u201d",
+        "answer": "27.2 MAC",
+        "choicethree": "20 MAC",
+        "choicetwo": "23.6 MAC",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "56.35 cm in front of datum.",
+        "question": " \u201c For this question use annex 031 041 rev. April 2008 Calculate the\nloaded centre of gravity CG using the given information in the annex.\u201d",
+        "answer": "56.61 cm aft of datum.",
+        "choicethree": "53.35 cm in front of datum.",
+        "choicetwo": "60.16 cm aft of datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "27 cm aft of datum.",
+        "question": " \u201c For this question use annex 031 040 rev. April 2008\nGiven: For take\noff conditions refere to annex Fight time: 2 hours Estimated fuel flow: 1050\nlitres per hour Fuel density: 0.79 kg/l The \u201c\u201dFreight 2?\u201d will be dropped\nduring flight within the scope of a rescue action. Calculate the CG position at\nlanding.\u201d",
+        "answer": "24 cm aft of datum.",
+        "choicethree": "25 cm in front of datum.",
+        "choicetwo": "22 cm aft of datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "5.012 m",
+        "question": " \u201c For this question use annex 031 019 rev. 05.11.2004 The Basic Empty\nMass and longitudinal CG position of the aircraft are 6 000 kg and 4.70 m.\nthe mass of the pilot is 90 kg, the mass of the co pilot is 100 kg, the mass\nof the flight engineer is 80 kg. The longitudinal CG position at Dry Operating\nMass is\u2026\u201d",
+        "answer": "4.594 m",
+        "choicethree": "4.610 m",
+        "choicetwo": "4.796 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4.783 m",
+        "question": " \u201c For this question use annex 031 019 rev. 05.11.2004 Without the crew,\nthe mass and the CG position of the aircraft are 7 000 kg and 4.70 m. the\nmass of the pilot is 90 kg the mass of the co pilot is 75 kg the mass of the\nflight engineer is 90 kg With this crew on board, the CG position of the\naircraft will be:\u201d",
+        "answer": "4.615 m",
+        "choicethree": "0.217 m",
+        "choicetwo": "4.455 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2.94 m",
+        "question": " \u201c For this question use annex ECQB 031 071 v2016 02 . Using the graph,\nand given the following parameters, what is the loaded Centre of Gravity of\nthis aircraft? BEM: 1100 kg Moment: 3.10 Front pax: 150 kg Rear pax: 200\nkg Fuel: 200 kg\u201d",
+        "answer": "2.98 m",
+        "choicethree": "3.01 m",
+        "choicetwo": "3.10 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3.00 m",
+        "question": " \u201c For this question use annex ECQB 031 071 v2016 02 . Using the graph,\nand given the following parameters, what is the loaded Centre of Gravity CG\nof this aircraft? BEM: 1200 kg Moment: 3.00 Front pax: 200 kg Cargo on\nthe floor: 50 kg Fuel: 250 kg\u201d",
+        "answer": "2.97 m",
+        "choicethree": "3.03 m",
+        "choicetwo": "2.99 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a location in the aeroplane identified by a number.",
+        "question": " \u201cIn mass and balance calculations the \u201c\u201dindex\u201d\u201d is:\u201d",
+        "answer": "a figure without unit of measurement which represents a moment.",
+        "choicethree": "an imaginary vertical plane or line from which all measurements are taken.",
+        "choicetwo": "the range of moments the centre of gravity cg can have without making the aeroplane\nunsafe to fly.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The reference point for the moment calculation.",
+        "question": " The dry operating index is:",
+        "answer": "The reduced moment of the dry operating mass.",
+        "choicethree": "The arm used for the moment calculation.",
+        "choicetwo": "The centre of gravity of the dry operating mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increasing the magnitude of the moment.",
+        "question": " The index method in mass and balance calculations is used for\u2026",
+        "answer": "reducing the magnitude of the moment.",
+        "choicethree": "reducing the magnitude of the centre of gravity.",
+        "choicetwo": "increasing the magnitude of the useful load.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "fuel loading index used in fuel density calculations.",
+        "question": " The loading index is a\u2026",
+        "answer": "simplified, scaled down value of a moment.",
+        "choicethree": "floor loading index to simplify aircraft loading.",
+        "choicetwo": "wing loading index used in ground handling.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Centre of Gravity at the Dry Operating Mass divided by the mass of unusable fuel.",
+        "question": " The dry operating index is the moment for the position of the\u2026",
+        "answer": "Centre of Gravity at the Dry Operating Mass divided by a constant.",
+        "choicethree": "weighed Empty Operating Mass divided by 1000.",
+        "choicetwo": "arm of the empty fuel tank divided by the mass of planned fuel.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "regroups different loading zones in single indexes, reducing the complexity of the load\nand trim sheet.",
+        "question": " What are the advantages of using the index method to determine\nmoments? It\u2026",
+        "answer": "reduces the magnitude of moments, making it less time consuming to compute.",
+        "choicethree": "directly produces the position of the CG and the stabiliser trim setting.",
+        "choicetwo": "is digitalised and can be automatically uploaded to the aircraft FMC to determine\nstabiliser trim.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "To compute the CG position and stabiliser trim setting without completing a load sheet.",
+        "question": " What is the principle of the index method?",
+        "answer": "To divide high magnitude moments by a constant and make them more user friendly.",
+        "choicethree": "To refer every item of the aircraft to a position called the BA Balance Arm .",
+        "choicetwo": "To determine the CG position by reference to the Mean Aerodynamic Chord.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "41.5",
+        "question": " \u201c For this question use annex 031 009 rev. 05.11.2004 or Loading Manual\nMRJT 1 Figure 4.14 Using the load and trim sheet for the twin jet, which of\nthe following is the correct value for the index at a Dry Operating Mass DOM\nof 35000 kg with a CG at 14 MAC?\u201d",
+        "answer": "40.0",
+        "choicethree": "35.5",
+        "choicetwo": "33.0",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "In specified intervals.",
+        "question": " When does the centre of gravity position and Take off Mass have to be\ncalculated and checked against the limits?",
+        "answer": "Before each flight.",
+        "choicethree": "If the load is different from the last flight.",
+        "choicetwo": "After each flight.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4 390 lb",
+        "question": " \u201cDetermine the ramp mass in the following conditions: Basic empty\nmass BEM : 3 210 lb Arm for BEM: 88.5 in One pilot: 160 lb Front seat\npassenger: 200 lb Centre seat passengers: 290 lb One passenger rear seat:\n110 lb Baggage in zone 1: 100 lb Baggage in zone 4: 50 lb Block fuel: 100\nUS Gal. Trip fuel: 55 US Gal. Fuel for start up and taxi: 3 US Gal. Fuel\ndensity: 6 lb/US Gal.\u201d",
+        "answer": "4 720 lb",
+        "choicethree": "4 372 lb",
+        "choicetwo": "4 120 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2414 lb",
+        "question": " \u201cGiven : Basic Empty Mass: 1799 lb Pilot + Front seat passenger: 300 lb\nCargo Mass: 350 lb Ramp Fuel = Block Fuel: 60 Gal. Trip Fuel: 35 Gal. Fuel\ndensity: 6 lb/Gal. Determine the Zero Fuel Mass.\u201d",
+        "answer": "2449 lb",
+        "choicethree": "2659 lb",
+        "choicetwo": "2589 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2557 lb",
+        "question": " \u201cGiven: Basic Empty Mass: 1799 lb Pilot + Passenger: 300 lb Cargo:\n350 lb Ramp Fuel Block Fuel : 60 Gal Trip Fuel: 35 Gal Taxi Fuel: 1.7 Gal\nFinal Reserve Fuel: 18 Gal Fuel density: 6 lb/Gal What is the expected\nlanding mass?\u201d",
+        "answer": "2589 lb",
+        "choicethree": "2472 lb",
+        "choicetwo": "2599 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4770 kg and the difference is 7170 kg.",
+        "question": " \u201c For this question use annex 031 022 04 2008 . Using the loadsheet on\nthe annex, determine the Underload and the difference between the Maximum\nStructural TOM and the Actual TOM. The Underload is\u2026\u201d",
+        "answer": "3770 kg and the difference is 7170 kg.",
+        "choicethree": "3670 kg and the difference is 3770 kg.",
+        "choicetwo": "3770 kg and the difference is 3770 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "433 906 lb in",
+        "question": " \u201c For this question use annex 031 004 rev. April 2008 Determine the\nblock fuel moment in the following conditions: Basic empty mass: 3 210 lb\nOne pilot: 160 lb Front seat passenger: 200 lb Centre seat passengers:\n290 lb total\nOne passenger rear seat: 110 lb Baggage in zone 1: 100 lb\nBaggage in zone 4: 50 lb Block fuel: 100 US Gal. Trip fuel: 55 US Gal.\nFuel for start up and taxi: 3 US Gal. Fuel density: 6 lb/US Gal.\u201d",
+        "answer": "56 160 lb in",
+        "choicethree": "9 360 lb in",
+        "choicetwo": "30 888 lb in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "432 221 lb in",
+        "question": " \u201c For this question use annex 031 004 rev. April 2008\nDetermine the total\nmoment at landing in the following conditions: Basic empty mass: 3 210 lb\nOne pilot: 160 lb Front seat passenger: 200 lb Centre seat passengers: 290\nlb total One passenger rear seat: 110 lb Baggage in zone 1: 100 lb\nBaggage in zone 4: 50 lb Block fuel: 100 US Gal. Trip fuel: 55 US Gal. Fuel\nfor start up and taxi: 3 US Gal. Fuel density: 6 lb/US Gal. Total moment at\ntake off: 432 226 lb in\u201d",
+        "answer": "401 338 lb in",
+        "choicethree": "377 746 lb in",
+        "choicetwo": "433 906 lb in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "91.84 inches in front of datum",
+        "question": " \u201c For this question use annex 031 004 rev. April 2008 Determine the CG\nlocation at take off in the following conditions: Basic empty mass: 3 210 lb\nOne pilot: 160 lb Front seat passenger: 200 lb Centre seat passengers: 290\nlb total One passenger rear seat: 110 lb Baggage in zone 1: 100 lb\nBaggage in zone 4: 50 lb Zero Fuel Mass: 4 120 lb Moment at Zero Fuel\nMass: 377 751 lb in Block fuel: 100 US Gal. Trip fuel: 55 US Gal. Fuel for\nstart up and taxi: 3 US Gal. Fuel density: 6 lb/US Gal.\u201d",
+        "answer": "91.92 inches aft of datum",
+        "choicethree": "93.60 inches aft of datum",
+        "choicetwo": "91.69 inches aft of datum",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "231187 lb in",
+        "question": " \u201c For this question use annex 031 005 rev. April 2008 Determine the zero\nfuel moment in the following conditions: Basic Empty Mass: 2415 lb Arm at\nBasic Empty Mass: 77.9 in Baggage Zone A: 350 lb Baggage Zone B: 35 lb\nPilot and front seat passenger: 300 lb total \u201d",
+        "answer": "254878 lb in",
+        "choicethree": "667500 lb in",
+        "choicetwo": "249635 lb in",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Allowable TOM + Useful Load DOM = Underload",
+        "question": " \u201cWhich of the following is the correct method to determine the\n\u201c\u201dUnderload\u201d\u201d?\u201d",
+        "answer": "Allowable TOM DOM Useful Load = Underload",
+        "choicethree": "Actual TOM DOM Useful Load = Underload",
+        "choicetwo": "Allowable LM + Trip Fuel DOM = Underload",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "60425 kg and 10975 kg",
+        "question": " \u201c For this question use annex 031 026 rev. 05.11.2004 From the data\ncontained in the attached appendix, the maximum allowable take off mass and\ntraffic load is respectively:\u201d",
+        "answer": "61600 kg and 12150 kg",
+        "choicethree": "68038 kg and 18588 kg",
+        "choicetwo": "66770 kg and 17320 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "655 kg",
+        "question": " \u201c For this question use annex 031 026 rev. 05.11.2004 An aeroplane is\ncarrying a traffic load of 10320 kg. Complete the necessary sections of the\nattached appendix and determine which of the answers given below\nrepresents the maximum increase in the traffic load.\u201d",
+        "answer": "1830 kg",
+        "choicethree": "8268 kg",
+        "choicetwo": "7000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "7415 kg",
+        "question": " \u201c For this question use annex ECQB 031 068 v2016 01 . Given the\nfollowing information, complete appropriate sections of the load sheet and\nfind the Underload before LMC Last Minute Change for a Commercial Air\nTransport flight. Maximum Structural TOM: 65000 kg Maximum Structural\nLanding Mass: 61000 kg Maximum Zero Fuel Mass: 57000 kg Performance\nlimited TOM: 63200 kg Dry Operating Mass: 40750 kg Take Off Fuel: 6600 kg\nTrip Fuel: 3800 kg Passengers: 50 M, 40 F, 5 CH, 2 INF. Use all adult standard\nmasses for a scheduled flight. The infants are carried by two adults, altogether\noccupying two passenger seats. Other load: 2000 kg of baggage in\ncompartment No. 1, and 500 kg of cargo in compartment No. 4.\u201d",
+        "answer": "5615 kg",
+        "choicethree": "6015 kg",
+        "choicetwo": "6335kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "CG at 10.8",
+        "question": " \u201c For this question use annex ECQB 031 056 v2015 05. Given the\nfollowing indexes and masses, determine the take off CG position as MAC.\nDry operating index and mass: 50.0 and 35000 kg Passenger loadindex and\nmass: 1.56 and 11508 kg Cargo load index and mass: 1.45 and 1248 kg Take\noff fuel index and mass: 10.94 and 7800 kg\u201d",
+        "answer": "CG at 24.0",
+        "choicethree": "CG at 20.0\nMAC\nMAC\nMAC\nMAC",
+        "choicetwo": "CG at 60.8",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Forward limit 8.6",
+        "question": " \u201c For this question use annex 031 007 rev. April 2008 or Loading Manual\nMRJT 1 Figure 4.11 At the Maximum Landing Mass the range of safe CG\npositions, as determined from the appropriate graph in the loading manual,\nis:\u201d",
+        "answer": "Forward limit 7.4",
+        "choicethree": "Forward limit 8.0\nMAC aft limit 27.0\nMAC aft limit 27.0\nMAC aft limit 27.2\nMAC aft limit 26.8\nMAC\nMAC\nMAC\nMAC",
+        "choicetwo": "Forward limit 8.0",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Forward limit 8.5",
+        "question": " \u201c For this question use annex 031 007 rev. April 2008 or Loading Manual\nMRJT 1 Figure 4.11 The aeroplane has a Take Off Mass of 58 000 kg. At this\nmass the range of allowable CG positions, as determined from graph, is:\u201d",
+        "answer": "Forward limit 8.0",
+        "choicethree": "Forward limit 9.5\nMAC aft limit 26.1\nMAC aft limit 26.2\nMAC aft limit 26.5\nMAC aft limit 26.1\nMAC\nMAC\nMAC\nMAC",
+        "choicetwo": "Forward limit 8.2",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Forward limit 7.3 MAC aft limit 26.8 MAC",
+        "question": " \u201c For this question use annex 031 007 rev. April 2008 or Loading Manual\nMRJT 1 Figure 4.11 The aeroplane has a landing mass of 53 000 kg. The\nrange of allowable CG positions, as determined from the graph, is:\u201d",
+        "answer": "Forward limit 7.8 MAC aft limit 27.0 MAC",
+        "choicethree": "Forward limit 8.7 MAC aft limit 26.8 MAC",
+        "choicetwo": "Forward limit 8.2 MAC aft limit 27.0 MAC",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "forward limit 7.7",
+        "question": " \u201c For this question use annex 031 007 rev. April 2008 or Loading Manual\nMRJT 1 Figure 4.11 The aeroplane has a mass of 61 000 kg in the cruise. The\nrange of allowable CG positions, as determined from the graph, is:\u201d",
+        "answer": "forward limit 8.3",
+        "choicethree": "forward limit 8.0\naft limit 25.2\naft limit 26.3\naft limit 26.9\naft limit 27.2\nMAC\nMAC\nMAC.\nMAC.",
+        "choicetwo": "forward limit 7.6",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "46130 kg and 20.8",
+        "question": " \u201c For this question use annex 031 020 rev. April 2008 Using the data\ngiven in the Load Trim sheet, determine which of the following gives the\ncorrect values for the Zero Fuel Mass and position of the centre of gravity\nMAC at that mass.\u201d",
+        "answer": "46130 kg and 17.8",
+        "choicethree": "51300 kg and 20.8",
+        "choicetwo": "41300 kg and 17.8",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "20.1",
+        "question": " \u201c For this question use annex 031 022 rev.April 2008 Using the data\ngiven in the Load Trim sheet, determine from the following the correct values\nfor the take off mass and the position of the centre of gravity at that mass if\nthe fuel index correction to be applied is given as 0.9\u2026\u201d",
+        "answer": "17.5",
+        "choicethree": "20.3",
+        "choicetwo": "22.6",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "49130 kg and 21.8",
+        "question": " \u201c For this question use annex 031 023 rev. April 2008 Using the data\ngiven at the appendix to this question, if the fuel index corrections from ZFM\nindex are as follows: 9500 kg 0.9 6500 kg 6.9 3500 kg 4.7 3000 kg 4.3\nWhich of the following represent the correct values for landing mass of the\naeroplane and the position of the centre of gravity for this condition?\u201d",
+        "answer": "49130 kg and 18.8",
+        "choicethree": "52900 kg and 21.6",
+        "choicetwo": "52900kg and 18.8",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "35100 kg and 20.5",
+        "question": " \u201c For this question use annex 031 024 rev. April 2008 Using the data\ngiven at the appendix, determine which of the following correctly gives the\nvalues of the Zero Fuel Mass ZFM of the aeroplane and the load index at\nZFM\u2026\u201d",
+        "answer": "48600 kg and 57.0",
+        "choicethree": "51300 kg and 57.0",
+        "choicetwo": "46300 kg and 20.5",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "14",
+        "question": " \u201c For this question use annex 031 024 rev. April 2008 From the data\ngiven at the appendix and assuming a fuel index shift of 5.7 from the ZFM\nloaded index, determine which of the following is the correct value percentage\nMAC for the position of the centre of gravity at Take Off Mass.\u201d",
+        "answer": "18",
+        "choicethree": "15",
+        "choicetwo": "19",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "51.5",
+        "question": " \u201c For this question use annex ECQB 031 068 v2016 01 . Given the\nfollowing information, find the Index at TOM after the Last Minute Change\nLMC by using the balance sheet. Actual TOM before LMC: 52000 kg Index at\nActual TOM before LMC: 50.0 LMC data: four passengers disembarked from\nseat row No. 3, and 500 kg of cargo loaded in the Cargo 1 compartment.\u201d",
+        "answer": "48.5",
+        "choicethree": "45.5",
+        "choicetwo": "50.0",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "510 kg",
+        "question": " \u201c For this question use annex ECQB 031 068 v2016 01 . Given the\nfollowing information, complete the Last Minute Change LMC section of the\nload sheet and find the LMC TOTAL value. The LMC data: Two male and\ntwo female passengers embarked at seat row no. 7. Four pieces of baggage\nloaded in cargo compartment no. 5. A 100 kg cargo box off loaded from cargo\ncompartment no. 4. A 50 kg mail box loaded in cargo compartment no. 4.\nUse male/female standard masses for passengers and standard masses for\nbaggage for a domestic, scheduled flight.\u201d",
+        "answer": "310 kg",
+        "choicethree": "330 kg",
+        "choicetwo": "266 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "68.9 kg.",
+        "question": " \u201cGiven: Total mass: 7500 kg Centre of gravity cg location station: 80.5\nAft cg limit station: 79.5 How much cargo must be shifted from the aft cargo\ncompartment at station 150 to the forward cargo compartment at station 30 in\norder to move the cg location to the aft limit?\u201d",
+        "answer": "62.5 kg.",
+        "choicethree": "73.5 kg.",
+        "choicetwo": "65.8 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "30 kg",
+        "question": " \u201cThe total mass of an aircraft is 9000 kg. The centre of gravity cg\nposition is at 2.0 m from the datum line. The aft limit for cg is at 2.1 m from the\ndatum line. What mass of cargo must be shifted from the front cargo hold at\n0.8 m from the datum to the aft hold at 3.8 m , to move the cg to the aft limit?\u201d",
+        "answer": "300 kg",
+        "choicethree": "900 kg",
+        "choicetwo": "196 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Station 118.25",
+        "question": " \u201cAssume: Aircraft actual mass: 4750 kg Centre of gravity at station:\n115.8 What will be the new position of the centre of gravity if 100 kg is moved\nfrom the station 30 to station 120?\u201d",
+        "answer": "Station 117.69",
+        "choicethree": "Station 120.22",
+        "choicetwo": "Station 118.33",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "It moves forward by 0.157 m.",
+        "question": " \u201cGiven: Aeroplane mass = 36 000 kg Centre of gravity cg is located at\nstation 17 m What is the effect on cg location if you move 20 passengers\ntotal mass = 1 600 kg from station 16 to station 23?\u201d",
+        "answer": "It moves aft by 0.31 m.",
+        "choicethree": "It moves aft by 0.157 m.",
+        "choicetwo": "It moves aft by 3.22 m.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "423.3",
+        "question": " \u201cGiven: Actual mass 116 500 lb Original CG station 435.0\nCompartment A station 285.5 Compartment B station 792.5 If 390 lb of cargo\nis moved from compartment B aft to compartment A forward , what is the\nstation number of the new CG?\u201d",
+        "answer": "433.3",
+        "choicethree": "506.3",
+        "choicetwo": "463.7",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "183 kg",
+        "question": " \u201cLength of the mean aerodynamic chord = 1 m Moment arm of the\nforward cargo: 0.50 m Moment arm of the aft cargo: + 2.50 m The aircraft\nmass is 2 200 kg and its centre of gravity is at 25 MAC. To move the centre\nof gravity to 40 , which mass has to be transferred from the forward to the aft\ncargo hold?\u201d",
+        "answer": "110 kg",
+        "choicethree": "165 kg",
+        "choicetwo": "104 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "3 500 kg",
+        "question": " \u201c For this question use annex 031 003 rev. 05.11.2004 The total mass of\nan aeroplane is 145 000 kg and the centre of gravity limits are between 4.7 m\nand 6.9 m aft of the datum. The loaded centre of gravity position is 4.4 m aft.\nHow much mass must be transferred from the front to the rear hold in order to\nbring the out of limit centre of gravity position to the foremost limit:\u201d",
+        "answer": "7 500 kg",
+        "choicethree": "62 500 kg",
+        "choicetwo": "35 000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "5 600 kg",
+        "question": " \u201c For this question use annex 031 014 rev. 05.11.2004 An aeroplane,\nwhose specific data is shown in the annex, has a planned take off mass of 200\n000 kg, with its centre of gravity C.G. is located at 15.38 m rearward of the\nreference point, representing a C.G. location at 30 MAC Mean Aerodynamic\nCord . For performance purposes, the captain decides to reset the value of the\ncentre of gravity location to 35 MAC. The front and rear cargo compartments\nare located at a distance of 15 m and 25 m from the reference point\nrespectively, the cargo load mass which needs to be transferred from the front\nto the rear cargo compartment is:\u201d",
+        "answer": "4 600 kg",
+        "choicethree": "3 600 kg",
+        "choicetwo": "It is not possible to establish the required centre of gravity location.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "34 cm.",
+        "question": " The mass of an aircraft is 1950 kg. If 450 kg is added to a cargo hold 1.75\nmetres from the loaded centre of gravity cg . The loaded cg will move:",
+        "answer": "33 cm.",
+        "choicethree": "40 cm.",
+        "choicetwo": "30 cm.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "8 680 kg.",
+        "question": " Given that the total mass of an aeroplane is 112 000 kg with a centre of\ngravity position at 22.62 m aft of the datum. The centre of gravity limits are\nbetween 18 m and 22 m. How much mass must be removed from the rear hold\n30 m aft of the datum to move the centre of gravity to the middle of the limits:",
+        "answer": "29 344 kg.",
+        "choicethree": "16 529 kg.",
+        "choicetwo": "43 120 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "31 kg into compartment 2.",
+        "question": " \u201cGiven the following information, what is the minimum additional load in\nwhole kilograms that must be loaded into either compartment 1 or 2, to bring\nthe CG into limits for take off? Aircraft take off mass: 1785 kg Initial CG\nposition: +2.08 m Forward CG limit: +2.14 m Aft CG limit: +2.41 m\nCompartment 1: +1.23 m Compartment 2: +4.76 m\u201d",
+        "answer": "41 kg into compartment 2.",
+        "choicethree": "108 kg into compartment 2.",
+        "choicetwo": "118 kg into compartment 1.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "32.6 inches forward of the datum.",
+        "question": " \u201cA loaded aircraft has its Centre of Gravity CG 35 inches aft of the\ndatum, and its mass is 4500 lb. A last minute load of 334 lb is placed on board\n20 inches forward of the datum. What is the new position of the CG?\u201d",
+        "answer": "31.2 inches aft of the datum.",
+        "choicethree": "30.92 inches aft of the datum.",
+        "choicetwo": "33.62 inches forward of the datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "44.72 inches forward of the datum.",
+        "question": " A loaded aircraft has its Centre of Gravity CG 48 inches forward of the\ndatum, and its mass is 2966 lb. If a last minute load of 128 lb is added 28\ninches aft of the datum, what is the new position of the CG?",
+        "answer": "44.86 inches forward of the datum.",
+        "choicethree": "46.01 inches aft of the datum.",
+        "choicetwo": "46.84 inches aft of the datum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "127 lb",
+        "question": " \u201cAn aircraft has its datum at the nose. The front seats are 65 inches aft of\ndatum, the passenger seats are 105 inches aft and the separate baggage\ncompartment is 145 inches aft. The aft limit is 147 inches aft. The current\nmass is 2750 lb. Three passengers are in the rear seats, with the baggage\ncompartment full, and they all want to sit together so the front seat is empty.\nHowever, the pilot is very light and, in this situation, the Centre of Gravity CG\nof the aircraft is 3 inches behind the aft limit. Ignoring maximum mass limits,\nhow much extra ballast must be secured in the front seat to bring the CG to\nthe authorised limit?\u201d",
+        "answer": "101 lb",
+        "choicethree": "97 lb",
+        "choicetwo": "197 lb",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "60 kg",
+        "question": " \u201cGiven the following information and assuming NO structural limitations,\nwhat mass has to be loaded into the compartment to change the CG position\nto the AFT limit? Aircraft mass including load: 4500 kg Present CG position:\n112.0 CG FWD limit: 100.0 CG AFT limit: 110.0 Compartment position: 50.0\u201d",
+        "answer": "150 kg",
+        "choicethree": "180 kg",
+        "choicetwo": "9000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Bulk cargo is secured onto unit load devices using nets.",
+        "question": " Considering the methods of loading cargo, which of the following\nanswers is correct?",
+        "answer": "Containers lock directly into the aircraft\u2019s restraint system and have their own manifest.",
+        "choicethree": "Compared to pallets, bulk cargo is quicker to load and requires fewer ground personnel.",
+        "choicetwo": "Pallets are used on smaller aircraft and must be strapped down to tie down points.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Palletised cargo.",
+        "question": " Which of the listed types of cargo can be found in a bulk cargo\ncompartment?",
+        "answer": "Late arrival and crew baggage.",
+        "choicethree": "Containerised cargo.",
+        "choicetwo": "Live animals.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "on pallets in the cargo hold.",
+        "question": " On wide body aircraft, passenger baggage is loaded\u2026",
+        "answer": "as bulk or in containers in the cargo hold.",
+        "choicethree": "as bulk only, to maximise space available.",
+        "choicetwo": "in special compartments in the cabin, beyond passenger access.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "palletised cargo.",
+        "question": " Rush bags, late arrival bags, pilots\u2019 or cabin crew baggage will be loaded\nas\u2026",
+        "answer": "bulk cargo.",
+        "choicethree": "containerised cargo.",
+        "choicetwo": "forbidden cargo.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "consists of passenger baggage on pallets stored in the cargo holds.",
+        "question": " Palletised cargo\u2026",
+        "answer": "consists of multiple cargo boxes on pallets stored in the cargo holds.",
+        "choicethree": "can be loaded without specific loading equipment.",
+        "choicetwo": "has fallen out of use due to the lack of protection.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "30 cm by 200 cm",
+        "question": " The maximum floor loading for a cargo compartment in an aircraft is\ngiven as 750 kg per square metre. A package with a mass of 600 kg is to be\nloaded. Assuming the pallet base is entirely in contact with the floor, which of\nthe following is the minimum size pallet that can be used?",
+        "answer": "40 cm by 200 cm",
+        "choicethree": "30 cm by 300 cm",
+        "choicetwo": "40 cm by 300 cm",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "41.6 kg",
+        "question": " \u201cThe maximum intensity floor loading for an aeroplane is given in the\nFlight Manual as 650 kg per square metre. What is the maximum mass of a\npackage which can be safely supported on a pallet with dimensions of 80 cm\nby 80 cm?\u201d",
+        "answer": "416.0 kg",
+        "choicethree": "1015.6 kg",
+        "choicetwo": "101.6 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "500 kg",
+        "question": " \u201cThe floor of the main cargo hold is limited to 4 000 N/m?. It is planned to\nload a cubic container each side of which measures 0.5 m. Its maximum\ngross mass must not exceed: assume g = 10 m/s? \u201d",
+        "answer": "100 kg",
+        "choicethree": "1 000 kg",
+        "choicetwo": "5 000 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Shipment X",
+        "question": " \u201cWhich one of the following shipments can be loaded in a cargo\ncompartment with a floor loading of 70 kg/m?? Shipment W: 500 kg on a\npallet sized 2 m x 2 m Shipment X: 500 kg on a pallet sized 1 m x 1 m\nShipment Y: 600 kg on a pallet sized 2 m x 2 m Shipment Z: 600 kg on a pallet\nsized 3 m x 3 m All pallets are in direct contact with the cargo floor .\u201d",
+        "answer": "Shipment Z",
+        "choicethree": "Shipment Y",
+        "choicetwo": "Shipment W",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "139 kg",
+        "question": " A container is loaded so that the floor contact area is 0.12 m?. Calculate\nthe maximum mass of the container, given that the maximum permissible floor\nload of the cargo compartment is 700 kg/m?.",
+        "answer": "84 kg",
+        "choicethree": "58 kg",
+        "choicetwo": "169 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "508 kg",
+        "question": " \u201cA container has a floor contact area of 1.44 m?. Given that the\nmaximum permissible floor load of the cargo compartment, which is 732\nkg/m?, must be respected, what is the maximum massthat canbe loaded in the\ncontainer?\u201d",
+        "answer": "1054 kg",
+        "choicethree": "732 kg",
+        "choicetwo": "1518 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1054 kg",
+        "question": " \u201cA container has a base area of 1.44 m?. The container is loaded on two\nground supports of negligible mass , each having floor contact dimensions of\n0.2 m x 1.2 m. Given that the maximum permissible floor load of the cargo\ncompartment, which is 732 kg/m?, must be respected, what is the maximum\nmass that can be loaded in the container?\u201d",
+        "answer": "351 kg",
+        "choicethree": "1525 kg",
+        "choicetwo": "175 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The side that is 1 m long.",
+        "question": " \u201cA box weighing 300 kg has dimensions of 1 m x 1.5 m x 0.6 m. It needs to\nbe loaded in a cargo hold compartment with a maximum running load of 257.9\nkg/m. Indicate the side of the box that should be placed on the floor along the\nlongitudinal axis of the aircraft.\u201d",
+        "answer": "The side that is 1.5 m long.",
+        "choicethree": "The boxcannot be placed directly on the floor.",
+        "choicetwo": "The side that is 0.6 m long.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "383 kg",
+        "question": " \u201cA cubic container whose sides all measure 0.8 m is planned to be loaded\nin a cargo compartment with a maximum running load of 1915 kg/m. The\ncontainer shall be loaded on two ground supports of negligible mass having\na length in the direction of the flight of 0.2 m each. Given that the maximum\nrunning load of the cargo compartment must be respected, what is the\nmaximum mass that can be loaded in the container?\u201d",
+        "answer": "766 kg",
+        "choicethree": "1915 kg",
+        "choicetwo": "1532 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.4 m x 1.4 m",
+        "question": " The floor loading of a cargo compartment is 732 kg/m?. Of the options\nlisted, which is the smallest pallet size that is acceptable for loading a box of\n806 kg?",
+        "answer": "1.2 m x 1.2 m",
+        "choicethree": "1.0 m x 1.0 m",
+        "choicetwo": "0.8 m x 0.8 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Container X",
+        "question": " \u201cWhich of the listed containers is acceptable for loading in a cargo\ncompartment with a maximum permissible running load of 630 kg/m?\nContainer W base dimensions 1.1 m x 1.1 m loaded with 700 kg. Container X\nbase dimensions 1.1 m x 1.1 m loaded with 760 kg. Container Y base\ndimensions 1.2 m x 1.2 m loaded with 700 kg. Container Z base dimensions\n1.2 m x 1.2 m loaded with 760 kg.\u201d",
+        "answer": "Container Y",
+        "choicethree": "Container Z",
+        "choicetwo": "Container W",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2757 kg",
+        "question": " Calculate the maximum mass that can be loaded on a pallet sized 1.2 m x\n1.2 m, to comply with a maximum running load of 1915 kg/m.",
+        "answer": "2298 kg",
+        "choicethree": "4596 kg",
+        "choicetwo": "1596 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "0.155 m?",
+        "question": " A box weighing 105 kg is loaded into the cargo compartment. Calculate\nthe largest required floor contact area of this box to avoid exceeding the\nmaximum floor load of 600 kg/m?.",
+        "answer": "0.175 m?",
+        "choicethree": "0.571 m?",
+        "choicetwo": "0.157 m?",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "8.82 m?",
+        "question": " Calculate the minimum required floor contact area for a load of 0.126\nmetric tons, in order to avoid exceeding the cargo compartment\u2019s maximum\npermissible floor load of 70 kg/m?.",
+        "answer": "1.80 m?",
+        "choicethree": "0.56 m?",
+        "choicetwo": "0.21 m?",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "471 kg",
+        "question": " \u201c For this question use annex ECQB 031 067 v2014 12 . A container has\nbase dimensions of 0.8 m x 0.8 m. The container is planned to be loaded\ndirectly on the floor of the FWD cargo hold. Given that the maximum\npermissible floor load must be respected, what is the maximum mass that can\nbe loaded in the container?\u201d",
+        "answer": "468 kg",
+        "choicethree": "414 kg",
+        "choicetwo": "499 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "13.15 kg/in.",
+        "question": " \u201c For this question use annex ECQB 031 008 v2015 10 or Loading Manual\nMRJT1, Figure 4.9 . Referring to the loading manual for the transport\naeroplane, the maximum running load for the aft section of the forward lower\ndeck cargo compartment is\u2026\u201d",
+        "answer": "13.12 kg/in.",
+        "choicethree": "14.65 kg/in.",
+        "choicetwo": "7.18 kg/in.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "158.3 kg must be off loaded.",
+        "question": " \u201c For this question use annex ECQB 031 008 v2015 10 or Loading Manual\nMRJT1, Figure 4.9 . A pallet having a freight platform which measures 200 cm\nx 250 cm has a total mass of 300 kg. The pallet is carried on two ground\nsupports each measuring 20 cm x 200 cm. Using the loading manual for the\ntransport aeroplane, calculate how much mass may be added to, or must be\noff loaded from, the pallet in order for the load intensity to match the maximum\npermitted distribution load intensity for lower deck forward cargo\ncompartment.\u201d",
+        "answer": "285.5 kg may be added.",
+        "choicethree": "28.5 kg must be off loaded.",
+        "choicetwo": "28.5 kg may be added.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.038 kg.",
+        "question": " \u201c For this question use annex ECQB FCL 031 00009 To solve this task\nconsider the data published in the annex. Assume that 12 inches equals 1\nfoot. The maximum mass that can be loaded on a pallet measuring 55 inches\nby 40 inches in the aft section of the forward cargo compartment station 343\nto 500 is:\u201d",
+        "answer": "721 kg.",
+        "choicethree": "3.305 kg.",
+        "choicetwo": "2.059 kg.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "6.25 m?.",
+        "question": " Assuming a baggage compartment with a structural limitation of 32 lb/ft?,\na mass of 200 kg has to be distributed over an area of\u2026",
+        "answer": "1.28 m?.",
+        "choicethree": "0.58 m?.",
+        "choicetwo": "13.77 m?.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "700 kg in a crate with dimensions 1.8 m x 1.4 m x 0.8 m.",
+        "question": " \u201cThe maximum running load per metre of an aircraft is 350 kg/m. The\nwidth of the floor area is 2 metres. The floor strength limitation is 300 kg per\nsquare metre. Which one of the following crates length x width x height can\nbe loaded directly on the floor? A load of\u2026\u201d",
+        "answer": "400 kg in a crate with dimensions 1.2 m x 1.2 m x 1.2 m.",
+        "choicethree": "400 kg in a crate with dimensions 1.4 m x 0.8 m x 0.8 m.",
+        "choicetwo": "500 kg in a crate with dimensions 1.5 m x 1.0 m x 1.0 m.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "prevent excessive \u2018g\u2019 loading during the landing flare.",
+        "question": " Loads must be adequately secured in order to:",
+        "answer": "avoid unplanned centre of gravity cg movement and aircraft damage.",
+        "choicethree": "avoid any centre of gravity cg movement during flight.",
+        "choicetwo": "allow steep turns.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "To maximise use of space and increase the aircraft\u2019s maximum payload.",
+        "question": " Why do cargo loads need to be tied down?",
+        "answer": "To prevent them from moving and to stay within the aircraft\u2019s CG limits.",
+        "choicethree": "To maximise aircraft performance during take off and landing.",
+        "choicetwo": "To maintain adequate space in the hold in case of evacuation.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Traffic load must be restrained thoughout flight so that only the predictable movement of\nCG with fuel burn can occur.",
+        "question": " Regarding the securing of traffic load, which of the following answers is\ncorrect?",
+        "answer": "During flight, containers and pallets are permitted to remain on rollers within tracks,\nprovided they are secured by latches.",
+        "choicethree": "During rotation on take off, the dangers of an unsecured load include possible damage to\nbulkheads and the forward shift of the CG to outside of the CG limits.",
+        "choicetwo": "Unit load devices must be restrained with straps to the designated tie down points in the\ncargo floor.",
+        "source": "ECQB question bank"
+    }
+]

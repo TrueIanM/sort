@@ -1,0 +1,642 @@
+[
+    {
+        "choiceone": "Class C because it is a turbo jet aeroplane with an MOPSC of less than 9 passengers.",
+        "question": " What Performance Class is a multi engined turbo jet aeroplane with a\nMaximum Take Off Mass MTOM of 4750 kg and Maximum Operational\nPassenger Seating Configuration MOPSC of 4 passengers?",
+        "answer": "Class A because it is a multi engined turbo jet aeroplane, regardless of its MTOM and\nMOPSC.",
+        "choicethree": "There is no Performance Class for turbo jet aeroplanes with an MTOM of less than 5700\nkg.",
+        "choicetwo": "Class B because its MTOM is less than 5700 kg and its MOPSC is less than 9\npassengers.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "more than 9, MTOM in excess of 27000 kg, and all types of engine.",
+        "question": " \u201cWhat are the criteria for Performance Class B aeroplanes as regards the\nMaximum Operational Passenger Seating Configuration MOPSC , Maximum\nTake Off Mass MTOM and engine? MOPSC of\u2026\u201d",
+        "answer": "9 or less, MTOM below 5700 kg, and propeller engine s .",
+        "choicethree": "9 or less, MTOM below 5700 kg, and jet engine s .",
+        "choicetwo": "more than 9, MTOM below 5700 kg, and jet engine s .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4044 kg/h.",
+        "question": " \u201cTwo identical turbojet aeroplane whose specific fuel consumptions are\nconsidered to be equal are at holding speed at the same altitude. The mass\nof the first aircraft is 130 000 kg and its hourly fuel consumption is 4300 kg/h.\nThe mass of the second aircraft is 115 000 kg and its hourly fuel consumption\nis:\u201d",
+        "answer": "3804 kg/h.",
+        "choicethree": "3578 kg/h.",
+        "choicetwo": "3365 kg/h.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "T D = W sin 3\u00c2\u00b0",
+        "question": " \u201cIn a steady descending flight descent angle 3\u00c2\u00b0 equilibrium of forces acting\non the aeroplane is given by: T = Thrust, D = Drag, W = Weight \u201d",
+        "answer": "T + W sin 3\u00c2\u00b0 = D",
+        "choicethree": "T W cos 3\u00c2\u00b0 = D",
+        "choicetwo": "T + D = W sin 3\u00c2\u00b0",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "increases / constant / increases",
+        "question": " \u201cAn aeroplane executes a steady glide at the speed for minimum glide\nangle. If the forward speed is kept constant, what is the effect of a lower\nmass? Rate of descent / Glide angle / CL/CD ratio\u201d",
+        "answer": "increases / increases / decreases",
+        "choicethree": "increases / increases / constant",
+        "choicetwo": "decreases / constant / decreases",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "may increase or decrease depending on the type of aeroplane.",
+        "question": " \u201cAn aeroplane is in a power off glide at speed for minimum glide angle. If\nthe pilot increases pitch attitude the glide distance:\u201d",
+        "answer": "decreases.",
+        "choicethree": "increases.",
+        "choicetwo": "remains the same.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The thrust is equal to minimum drag.",
+        "question": " The maximum speed in horizontal flight occurs when:",
+        "answer": "The maximum thrust is equal to the total drag.",
+        "choicethree": "The thrust does not increase further with increasing speed.",
+        "choicetwo": "The thrust is equal to the maximum drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The maximum angle of climb for a propeller driven aeroplane.",
+        "question": " The speed for maximum lift/drag ratio will result in:",
+        "answer": "The maximum range for a propeller driven aeroplane.",
+        "choicethree": "The maximum endurance for a propeller driven aeroplane.",
+        "choicetwo": "The maximum range for a jet aeroplane.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "take off run available.",
+        "question": " The stopway is an area which allows an increase only in the:",
+        "answer": "accelerate stop distance available.",
+        "choicethree": "landing distance available.",
+        "choicetwo": "take off distance available.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a function of the pressure altitude.",
+        "question": " Regarding unaccelerated horizontal flight, Minimum Drag is:",
+        "answer": "proportional to aeroplane mass.",
+        "choicethree": "a function of the density altitude.",
+        "choicetwo": "independent of the aeroplane mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "minimum power.",
+        "question": " The tangent from the origin to the power required against true airspeed\ncurve, for a jet aeroplane, determines the speed for:",
+        "answer": "maximum endurance.",
+        "choicethree": "critical angle of attack.",
+        "choicetwo": "maximum specific range.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "that corresponding to the point of the minimum power required at the Drag versus TAS\ncurve.",
+        "question": " For a jet aeroplane, the speed for maximum range is:",
+        "answer": "that corresponding to the point of contact of the tangent from the origin to the Drag versus\nTAS curve.",
+        "choicethree": "that corresponding to the point of the minimum drag at the Drag versus TAS curve.",
+        "choicetwo": "that corresponding to the point of contact of the tangent from the origin to the Power\nrequired versus TAS curve.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the critical Mach number.",
+        "question": " \u201cWith all engines out, a pilot wants to fly for maximum time. Therefore he\nhas to fly the speed corresponding to:\u201d",
+        "answer": "the minimum power required.",
+        "choicethree": "the maximum lift.",
+        "choicetwo": "the minimum angle of descent.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.4 times the stall speed in clean configuration.",
+        "question": " For a piston engine aeroplane, the speed for maximum range is:",
+        "answer": "that which gives the maximum lift to drag ratio.",
+        "choicethree": "that which gives the minimum value of induced drag.",
+        "choicetwo": "that which gives the maximum value of lift.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.286 .",
+        "question": " \u201cA four jet engine aeroplane mass = 150 000 kg is established on climb\nwith all engines operating. The lift to drag ratio is 14. Each engine has a thrust\nof 75 000 Newton. given: g = 10 m/s? The gradient of climb is:\u201d",
+        "answer": "12.86 .",
+        "choicethree": "7.86 .",
+        "choicetwo": "27 .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Thrust ceiling.",
+        "question": " During climb with all engines, the altitude where the maximum rate of climb\nreduces to 100 ft/min is called:",
+        "answer": "Service ceiling.",
+        "choicethree": "Absolute ceiling.",
+        "choicetwo": "Aerodynamic ceiling.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "500 ft/min",
+        "question": " The maximum rate of climb that can be maintained at the absolute ceiling\nis:",
+        "answer": "0 ft/min",
+        "choicethree": "100 ft/min",
+        "choicetwo": "125 ft/min",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The altitude cannot be maintained.",
+        "question": " \u201cWhat happens when flying at the \u201c\u201dbackside of the power curve\u201d\u201d?\u201d",
+        "answer": "The speed is unstable.",
+        "choicethree": "The elevator must be pulled to lower the nose.",
+        "choicetwo": "The aeroplane will not stall.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The drag.",
+        "question": " Which force compensates the weight in unaccelerated straight and level\nflight?",
+        "answer": "The lift.",
+        "choicethree": "The resultant from lift and drag.",
+        "choicetwo": "The thrust.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "In a descent with constant TAS",
+        "question": " In which of the flight conditions listed below is the thrust equal to the\ndrag?",
+        "answer": "In unaccelerated level flight",
+        "choicethree": "In a climb with constant IAS",
+        "choicetwo": "In accelerated level flight",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decreases with increasing gross weight.",
+        "question": " The induced drag of an aeroplane\u2026",
+        "answer": "decreases with increasing airspeed.",
+        "choicethree": "is independent of the airspeed.",
+        "choicetwo": "increases with increasing airspeed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "VA.",
+        "question": " The induced drag of an aeroplane at constant mass in un accelerated level\nflight is greatest at:",
+        "answer": "the lowest achievable speed in a given configuration.",
+        "choicethree": "VMO.",
+        "choicetwo": "VS1.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "maximum specific range.",
+        "question": " The lowest point of the thrust required curve of a jet aeroplane is the point\nfor:",
+        "answer": "minimum drag.",
+        "choicethree": "maximum rate of climb.",
+        "choicetwo": "minimum specific range.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "\u201con the \u201c\u201dback side\u201d\u201d of the drag curve.\u201d",
+        "question": " The point where Drag coefficient/Lift coefficient is a minimum is\u2026",
+        "answer": "the lowest point of the drag curve.",
+        "choicethree": "at stalling speed VS .",
+        "choicetwo": "the point where a tangent from the origin touches the drag curve.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is always higher than the minimum drag speed.",
+        "question": " \u201cThe airspeed for jet aeroplanes at which \u201c\u201dpower required\u201d\u201d is\nminimum\u2026\u201d",
+        "answer": "is always lower than the minimum drag speed.",
+        "choicethree": "is lower than the minimum drag speed in the climb and higher than the minimum drag\nspeed in the descent.",
+        "choicetwo": "is the same as the minimum drag speed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is the maximum drag speed.",
+        "question": " On the Power versus TAS graph for level flight, the point at which a tangent\nfrom the origin touches the power required curve:",
+        "answer": "is the point where the Lift to Drag ratio is a maximum.",
+        "choicethree": "is the point where the Lift to Drag ratio is a minimum.",
+        "choicetwo": "is the point where Drag coefficient is a minimum.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "does not change with changing altitude.",
+        "question": " The thrust of a jet engine at constant RPM\u2026",
+        "answer": "increases in proportion to the airspeed.",
+        "choicethree": "is inversely proportional to the airspeed.",
+        "choicetwo": "is independent of the airspeed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "in accelerated level flight.",
+        "question": " The intersections of the thrust available and the drag curve are the\noperating points of the aeroplane\u2026",
+        "answer": "in unaccelerated level flight.",
+        "choicethree": "in descent with constant IAS.",
+        "choicetwo": "in unaccelerated climb.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a higher speed, but still below that for minimum drag requires a higher thrust.",
+        "question": " In straight horizontal steady flight, at speeds below that for minimum drag:",
+        "answer": "a lower speed requires a higher thrust.",
+        "choicethree": "the aeroplane can be controlled only in level flight.",
+        "choicetwo": "the aeroplane cannot be controlled manually.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "more thrust and a lower coefficient of lift.",
+        "question": " A lower airspeed at constant mass and altitude requires\u2026",
+        "answer": "a higher coefficient of lift.",
+        "choicethree": "less thrust and a lower coefficient of lift.",
+        "choicetwo": "more thrust and a lower coefficient of drag.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "a thrust reduction results in an acceleration of the aeroplane.",
+        "question": " \u201cWhen flying the \u201c\u201dBackside of Thrust curve\u201d\u201d means\u2026\u201d",
+        "answer": "a lower airspeed requires more thrust.",
+        "choicethree": "the thrust required is independent of the airspeed.",
+        "choicetwo": "a lower airspeed requires less thrust because drag is decreased.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "SR = Indicated Airspeed / Total Fuel Flow",
+        "question": " Which of the equations below defines specific range SR ?",
+        "answer": "SR = True Airspeed / Total Fuel Flow",
+        "choicethree": "SR = Calibrated Airspeed / Total Fuel Flow",
+        "choicetwo": "SR = Mach number / Total Fuel Flow",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "lower compared to the speed for maximum range cruise with no wind.",
+        "question": " To achieve the maximum range over ground with headwind the airspeed\nshould be\u2026",
+        "answer": "higher compared to the speed for maximum range cruise with no wind.",
+        "choicethree": "equal to the speed for maximum range cruise with no wind.",
+        "choicetwo": "reduced to the gust penetration speed.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.5 times the distance from the point of brake release to a point equidistant between the\npoint at which VLOF is reached and the point at which the aeroplane attains a height of 35 ft\nabove the runway with all engines operative.",
+        "question": " The engine failure take off run is:",
+        "answer": "the horizontal distance along the take off path from the start of the take off to a point\nequidistant between the point at which VLOF is reached and the point at which the\naeroplane is 35 ft above the take off surface.",
+        "choicethree": "the distance of the point of brake release to a point equidistant between the point at which\nVLOF is reached and the point at which the aeroplane attains a height of 50 ft above the\nrunway assuming a failure of the critical engine at V?.",
+        "choicetwo": "1.15 times the distance from the point of brake release to the point at which VLOF is\nreached assuming a failure of the critical engine at V?.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "thrust equals drag plus the uphill component of the gross weight in the flight path\ndirection.",
+        "question": " In unaccelerated climb\u2026",
+        "answer": "thrust equals drag plus the downhill component of the gross weight in the flight path\ndirection.",
+        "choicethree": "lift equals weight plus the vertical component of the drag.",
+        "choicetwo": "lift is greater than the gross weight.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Climb Gradient = Thrust + Drag /Lift x 100",
+        "question": " What is the equation for the climb gradient expressed in percentage during\nunaccelerated flight applicable to small angles only \u2026",
+        "answer": "Climb Gradient = Thrust Drag /Weight x 100",
+        "choicethree": "Climb Gradient = Lift/Weight x 100",
+        "choicetwo": "Climb Gradient = Thrust Mass /Lift x 100",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the angle of climb divided by the TAS.",
+        "question": " The rate of climb is approximately equal to:",
+        "answer": "the still air gradient multiplied by the TAS.",
+        "choicethree": "the angle of climb multiplied by the TAS.",
+        "choicetwo": "the still air gradient divided by the TAS.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the aeroplane decelerates if it is in the region of reversed command.",
+        "question": " If the thrust available exceeds the thrust required for level flight\u2026",
+        "answer": "the aeroplane accelerates if the altitude is maintained.",
+        "choicethree": "the aeroplane descends if the airspeed is maintained.",
+        "choicetwo": "the aeroplane decelerates if the altitude is maintained.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "decreases rate of climb and increases angle of climb.",
+        "question": " Any acceleration in climb, with a constant power setting,\u2026",
+        "answer": "decreases the rate of climb and the angle of climb.",
+        "choicethree": "improves the rate of climb if the airspeed is below VY.",
+        "choicetwo": "improves the climb gradient if the airspeed is below VX.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the increase of altitude to distance over ground expressed as a percentage.",
+        "question": " The \u2018climb gradient\u2019 is defined as the ratio of\u2026",
+        "answer": "the increase of altitude to horizontal air distance expressed as a percentage.",
+        "choicethree": "rate of climb to true airspeed.",
+        "choicetwo": "true airspeed to rate of climb.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is the altitude at which the best climb gradient attainable is 5 .",
+        "question": " The absolute ceiling\u2026",
+        "answer": "is the altitude at which the maximum rate of climb is zero.",
+        "choicethree": "can be reached only with minimum steady flight speed.",
+        "choicetwo": "is the altitude at which the aeroplane reaches a maximum rate of climb of 100 ft/min.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is the altitude at which the aeroplane reaches 50 ft/min.",
+        "question": " The aerodynamic ceiling\u2026",
+        "answer": "is the altitude at which the speeds for low speed buffet and for high speed buffet are the\nsame.",
+        "choicethree": "is the altitude at which the best rate of climb theoretically is zero.",
+        "choicetwo": "depends upon thrust setting and increase with increasing thrust.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Yes, the difference is that the heavier aeroplane will always glide a greater distance.",
+        "question": " Is there any difference between the vertical speed versus forward speed\ncurves for two identical aeroplanes having different masses ? assume zero\nthrust and wind",
+        "answer": "Yes, the difference is that for a given angle of attack both the vertical and forward speeds\nof the heavier aeroplane will be larger.",
+        "choicethree": "Yes, the difference is that the lighter aeroplane will always glide a greater distance.",
+        "choicetwo": "No difference.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "speed, mass and fuel on board.",
+        "question": " In a given configuration the endurance of a piston engine aeroplane only\ndepends on:",
+        "answer": "altitude, speed, mass and fuel on board.",
+        "choicethree": "speed and mass.",
+        "choicetwo": "altitude, speed and mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "121 310 kg",
+        "question": " On a segment of the take off flight path an obstacle requires a minimum\ngradient of climb of 2.6 in order to provide an adequate margin of safe\nclearance. At a mass of 110 000 kg the gradient of climb is 2.8 . For the same\npower and assuming that the sine of the angle of climb varies inversely with\nmass, at what maximum mass will the aeroplane be able to achieve the\nminimum gradient?",
+        "answer": "118 455 kg",
+        "choicethree": "102 150 kg",
+        "choicetwo": "106 425 kg",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "A declared safe area is an area beyond the runway end which can be used for an\nabandoned take off.",
+        "question": " Which of the following statements is correct?",
+        "answer": "A stopway is an area beyond the end of TORA able to support the aeroplane mass during\nan abandoned take off.",
+        "choicethree": "A clearway is an area beyond the runway end which can be used for an abandoned take\noff.",
+        "choicetwo": "If a clearway or a stopway is used in the take off calculations, the lift off point may be\nbeyond the end of TORA.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "difference between Long Range Cruise and Maximum Range Cruise.",
+        "question": " Which statement best describes Specific Range SR ? It is the\u2026",
+        "answer": "distance an aircraft can travel per unit mass of fuel.",
+        "choicethree": "number of miles an aircraft can fly in a specific configuration.",
+        "choicetwo": "maximum range specific to a particular aircraft type.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "35.2",
+        "question": " \u201cGiven the following information, what is the all engine climb gradient for a\ntwo engine aeroplane? Thrust per engine: 118000 Newtons Mass: 67000 kg\nLift to drag ratio: 9:1 Assume g = 10 m/s?\u201d",
+        "answer": "24.1",
+        "choicethree": "11.1",
+        "choicetwo": "6.5",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "5.5 .",
+        "question": " London City Airport has a landing approach glide slope of 5.5\u00c2\u00b0, which\nequates to flight path gradient of\u2026",
+        "answer": "9.6 .",
+        "choicethree": "5.0 .",
+        "choicetwo": "9.9 .",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "4410 m",
+        "question": " \u201cTo determine the Runway length Limited Take Off Mass RLTOM for an\nunbalanced field, what is the TODA to be used given the following data?\nTORA: 2380 m Stopway: 1470 m Clearway: 560 m\u201d",
+        "answer": "2940 m",
+        "choicethree": "3570 m",
+        "choicetwo": "3850 m",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "12.7",
+        "question": " \u201cCalculate the one engine failed climb gradient of a four engine aeroplane,\ngiven the following information: Aeroplane mass: 358 000 kg Thrust per\nengine: 245 000 N Drag: 455 000 N Assume the acceleration due to gravity\nis 10 m/s? \u201d",
+        "answer": "7.8",
+        "choicethree": "14.7",
+        "choicetwo": "6.8",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "A clearway must be capable of supporting the weight of an aeroplane without causing\nstructural damage.",
+        "question": " Considering clearways, which of the following answers is correct?",
+        "answer": "A clearway is an area of land or water beyond the runway that must be under the control\nof the airport authority.",
+        "choicethree": "The minimum clearway width is 90 m either side of the extended centreline.",
+        "choicetwo": "Clearway can be expressed as a surface extending from the end of the runway, with an\nupward slope of 1.5 through which no obstacle or terrain must protrude.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "park between two flights.",
+        "question": " The stopway is an area designated to be used by an aircraft in order to\u2026",
+        "answer": "decelerate during an abortive take off.",
+        "choicethree": "remain on the runway after a balked landing.",
+        "choicetwo": "vacate at the end of the runway.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "750 feet",
+        "question": " What is the minimum width of a clearway?",
+        "answer": "500 feet",
+        "choicethree": "250 feet",
+        "choicetwo": "1000 feet",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "necessary to retract the gear.",
+        "question": " The Take Off Distance Available TODA is the length of the take off run\navailable plus the length\u2026",
+        "answer": "of the clearway, if provided.",
+        "choicethree": "of the stopway, if provided.",
+        "choicetwo": "necessary to reach 50 ft.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "of the clearway, if provided.",
+        "question": " The Accelerate Stop Distance Available ASDA is the length of the take off\nrun available plus the length\u2026",
+        "answer": "of the stopway, if provided.",
+        "choicethree": "between V? and the end of the runway.",
+        "choicetwo": "necessary to stop the aircraft.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "cruise, the maximum range is achieved when flying with the minimum thrust required.",
+        "question": " Regarding the thrust required and thrust available for a jet engine aircraft,\nwhich of the following statements is true? During the\u2026",
+        "answer": "climb, the maximum angle is achieved when flying with the minimum thrust required.",
+        "choicethree": "cruise, the maximum speed is only limited by the thrust available.",
+        "choicetwo": "descent, the maximum range is achieved when flying at the maximum thrust required.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "retracting the speed brake.",
+        "question": " A jet aeroplane is descending en route from cruise altitude at idle thrust. If\nATC requests the crew to descend to a given flight level by a given point such\nthat it requires a steeper descent gradient, this could be achieved by\u2026",
+        "answer": "increasing the airspeed.",
+        "choicethree": "reducing the airspeed.",
+        "choicetwo": "extending the flaps.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "depends on the mass, while the angle is independent of the mass.",
+        "question": " With a positive rate of climb, the difference between the climb angle and\nthe climb gradient is that the gradient\u2026",
+        "answer": "value is always higher than the angle value.",
+        "choicethree": "represents the angle variation.",
+        "choicetwo": "is stated in degrees, the angle in percentage.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "1.32 VMP minimum power speed and maximum endurance is flown at VMP.",
+        "question": " For a turbojet aircraft, what is the difference between range and endurance\nspeeds? Maximum range is flown at\u2026",
+        "answer": "1.32 VMD minimum drag speed and maximum endurance is flown at VMD.",
+        "choicethree": "VMD minimum drag speed and maximum endurance is flown at 1.32 VMD.",
+        "choicetwo": "VMP minimum power speed and maximum endurance is flown at 1.32 VMP.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "available increases and CL increases.",
+        "question": " When a turbojet aircraft maintains a constant altitude, but its speed drops\nbelow VMD minimum drag speed , which statement is correct? The thrust\u2026",
+        "answer": "required increases and CL increases.",
+        "choicethree": "available decreases and CL decreases.",
+        "choicetwo": "required decreases and CL decreases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "is the nautical miles per unit mass of fuel.",
+        "question": " Considering a jet transport aeroplane, Specific Fuel Consumption SFC \u2026",
+        "answer": "is the fuel flow per unit of thrust.",
+        "choicethree": "is the TAS per unit of fuel flow.",
+        "choicetwo": "is the nautical miles per unit of fuel flow.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "descend on an ILS path without visual references.",
+        "question": " The screen height is the minimum height at which an aircraft should\u2026",
+        "answer": "cross at the end of the take off distance.",
+        "choicethree": "perform a go around.",
+        "choicetwo": "fly over mountains.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "longitudinal axis and the horizon.",
+        "question": " The flight path angle is the angle between the\u2026",
+        "answer": "path of the aircraft relative to the ground.",
+        "choicethree": "longitudinal axis and the path of the aircraft.",
+        "choicetwo": "path of the aircraft relative to True North.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "The aeroplane would decelerate in straight and level flight at speed D.",
+        "question": " \u201c For this question use annex ECQB 032 024 v2015 03. Regarding the\nspeeds shown in the annex, which of the following answers is correct?\u201d",
+        "answer": "The maximum angle of climb would be achieved at speed C.",
+        "choicethree": "The rate of descent would be greatest at speed F.",
+        "choicetwo": "The angle of descent would be greater at speed C than at speed B.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "critical angle of attack.",
+        "question": " \u201c For this question use annex 032 006 Consider the graphic\nrepresentation of the power required versus the true airspeed TAS , for a\npiston engined aeroplane with a given mass. The tangent from the point of\norigin to the point of contact on the curve, at the point of contact A\ndetermines the speed that will attain the:\u201d",
+        "answer": "maximum specific range.",
+        "choicethree": "maximum endurance.",
+        "choicetwo": "maximum thrust.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "accelerates, and the pitch angle increases.",
+        "question": " \u201cWhat is the effect of excess thrust on an aircraft climbing at a constant\nangle? It\u2026\u201d",
+        "answer": "accelerates, and the rate of climb increases.",
+        "choicethree": "accelerates, and the climb gradient increases.",
+        "choicetwo": "converts the excess thrust to increase the flight path angle.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Optimum altitude due to best lift to drag ratio.",
+        "question": " \u201c For this question use annex 032 001 . What performance can be\nachieved by a jet aircraft at 190 knots TAS?\u201d",
+        "answer": "Best angle of climb due to greatest excess thrust.",
+        "choicethree": "Best range due to lowest thrust required.",
+        "choicetwo": "Highest rate of descent due to greatest thrust available.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "fuel flow per unit of thrust.",
+        "question": " With regard to a jet aeroplane, specific range is the\u2026",
+        "answer": "nautical air miles flown per unit mass of fuel.",
+        "choicethree": "fuel flow divided by TAS.",
+        "choicetwo": "nautical air miles flown divided by the specific fuel consumption.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "take off distance required.",
+        "question": " The stopway is included in the\u2026",
+        "answer": "accelerate stop distance available.",
+        "choicethree": "take off run available.",
+        "choicetwo": "take off run required.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "weight and drag only.",
+        "question": " Besides lift, the forces that determine the gradient of climb of an aeroplane\nare\u2026",
+        "answer": "weight, drag, and thrust.",
+        "choicethree": "weight and thrust only.",
+        "choicetwo": "thrust and drag only.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Diagram d",
+        "question": " \u201c For this question use annex 032 002 Assuming a constant L/D ratio,\nwhich of the diagrams provided correctly shows the movement of the \u201c\u201dThrust\nRequired Curve\u201d\u201d. Mass m? is higher than mass m?.\u201d",
+        "answer": "Diagram c",
+        "choicethree": "Diagram b",
+        "choicetwo": "Diagram a",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the same as that giving zero induced drag.",
+        "question": " The angle of attack required to attain the maximum still air range for a\nturbo jet aeroplane is\u2026",
+        "answer": "less than that for the maximum lift to drag ratio.",
+        "choicethree": "greater than that for the maximum lift to drag ratio.",
+        "choicetwo": "the same as that for the maximum endurance.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Diagram c",
+        "question": " \u201c For this question use annex 032 004 Which of the following diagrams\ncorrectly shows the change in the position of the power required curve with\naltitude, given that H? is at a greater altitude than H??\u201d",
+        "answer": "Diagram d",
+        "choicethree": "Diagram a",
+        "choicetwo": "Diagram b",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the maximum CL/CD? ratio.",
+        "question": " For a jet aeroplane, the maximum climb angle is achieved at a speed\ncorresponding to\u2026",
+        "answer": "the maximum CL/CD ratio.",
+        "choicethree": "1.1 Vs.",
+        "choicetwo": "1.2 Vs.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "2, 4, 5 and 7",
+        "question": " \u201cThe following parameters affect the take off ground run: 1. decreasing\ntake off mass 2. increasing take off mass 3. increasing density 4.\ndecreasing density 5. increasing flap setting 6. decreasing flap setting 7.\nincreasing pressure altitude 8. decreasing pressure altitude Which\nparameters will decrease the take off ground run?\u201d",
+        "answer": "1, 3, 5 and 8",
+        "choicethree": "2, 3, 6 and 7",
+        "choicetwo": "1, 4, 6 and 8",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "not changed.",
+        "question": " The angle of climb with flaps extended, compared to that with flaps\nretracted, will normally be:",
+        "answer": "smaller.",
+        "choicethree": "increased at moderate flap setting, decreased at large flap setting.",
+        "choicetwo": "larger.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "Headwind.",
+        "question": " Which of the following factors will lead to an increase of ground distance\nduring a glide, while maintaining the appropriate minimum glide angle speed?",
+        "answer": "Tailwind.",
+        "choicethree": "Decrease of aircraft mass.",
+        "choicetwo": "Increase of aircraft mass.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "the minimum drag decreases and the IAS for minimum drag increases.",
+        "question": " If the aircraft mass, in a horizontal unaccelerated flight, decreases:",
+        "answer": "the minimum drag decreases and the IAS for minimum drag decreases.",
+        "choicethree": "the minimum drag increases and the IAS for minimum drag decreases.",
+        "choicetwo": "the minimum drag increases and the IAS for minimum drag increases.",
+        "source": "ECQB question bank"
+    },
+    {
+        "choiceone": "altitude read directly from the altimeter.",
+        "question": " Density altitude is the\u2026",
+        "answer": "pressure altitude corrected for \u2018non standard\u2019 temperature.",
+        "choicethree": "height above the surface.",
+        "choicetwo": "altitude reference to the standard datum plane.",
+        "source": "ECQB question bank"
+    }
+]

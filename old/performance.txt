@@ -1,0 +1,656 @@
+1  What Performance Class is a multi engined turbo jet aeroplane with a
+Maximum Take Off Mass MTOM of 4750 kg and Maximum Operational
+Passenger Seating Configuration MOPSC of 4 passengers?
+A) Class A because it is a multi engined turbo jet aeroplane, regardless of its MTOM and
+MOPSC.
+B) Class C because it is a turbo jet aeroplane with an MOPSC of less than 9 passengers.
+C) Class B because its MTOM is less than 5700 kg and its MOPSC is less than 9
+passengers.
+D) There is no Performance Class for turbo jet aeroplanes with an MTOM of less than 5700
+kg.
+
+
+2  “What are the criteria for Performance Class B aeroplanes as regards the
+Maximum Operational Passenger Seating Configuration MOPSC , Maximum
+Take Off Mass MTOM and engine? MOPSC of…”
+A) 9 or less, MTOM below 5700 kg, and propeller engine s .
+B) more than 9, MTOM in excess of 27000 kg, and all types of engine.
+C) more than 9, MTOM below 5700 kg, and jet engine s .
+D) 9 or less, MTOM below 5700 kg, and jet engine s .
+
+
+3  “Two identical turbojet aeroplane whose specific fuel consumptions are
+considered to be equal are at holding speed at the same altitude. The mass
+of the first aircraft is 130 000 kg and its hourly fuel consumption is 4300 kg/h.
+The mass of the second aircraft is 115 000 kg and its hourly fuel consumption
+is:”
+A) 3804 kg/h.
+B) 4044 kg/h.
+C) 3365 kg/h.
+D) 3578 kg/h.
+
+
+4  “In a steady descending flight descent angle 3Â° equilibrium of forces acting
+on the aeroplane is given by: T = Thrust, D = Drag, W = Weight ”
+A) T + W sin 3Â° = D
+B) T D = W sin 3Â°
+C) T + D = W sin 3Â°
+D) T W cos 3Â° = D
+
+
+5  “An aeroplane executes a steady glide at the speed for minimum glide
+angle. If the forward speed is kept constant, what is the effect of a lower
+mass? Rate of descent / Glide angle / CL/CD ratio”
+A) increases / increases / decreases
+B) increases / constant / increases
+C) decreases / constant / decreases
+D) increases / increases / constant
+
+
+6  “An aeroplane is in a power off glide at speed for minimum glide angle. If
+the pilot increases pitch attitude the glide distance:”
+A) decreases.
+B) may increase or decrease depending on the type of aeroplane.
+C) remains the same.
+D) increases.
+
+
+7  The maximum speed in horizontal flight occurs when:
+A) The maximum thrust is equal to the total drag.
+B) The thrust is equal to minimum drag.
+C) The thrust is equal to the maximum drag.
+D) The thrust does not increase further with increasing speed.
+
+
+8  The speed for maximum lift/drag ratio will result in:
+A) The maximum range for a propeller driven aeroplane.
+B) The maximum angle of climb for a propeller driven aeroplane.
+C) The maximum range for a jet aeroplane.
+D) The maximum endurance for a propeller driven aeroplane.
+
+
+9  The stopway is an area which allows an increase only in the:
+A) accelerate stop distance available.
+B) take off run available.
+C) take off distance available.
+D) landing distance available.
+
+
+10  Regarding unaccelerated horizontal flight, Minimum Drag is:
+A) proportional to aeroplane mass.
+B) a function of the pressure altitude.
+C) independent of the aeroplane mass.
+D) a function of the density altitude.
+
+
+11  The tangent from the origin to the power required against true airspeed
+curve, for a jet aeroplane, determines the speed for:
+A) maximum endurance.
+B) minimum power.
+C) maximum specific range.
+D) critical angle of attack.
+
+
+12  For a jet aeroplane, the speed for maximum range is:
+A) that corresponding to the point of contact of the tangent from the origin to the Drag versus
+TAS curve.
+B) that corresponding to the point of the minimum power required at the Drag versus TAS
+curve.
+C) that corresponding to the point of contact of the tangent from the origin to the Power
+required versus TAS curve.
+D) that corresponding to the point of the minimum drag at the Drag versus TAS curve.
+
+
+13  “With all engines out, a pilot wants to fly for maximum time. Therefore he
+has to fly the speed corresponding to:”
+A) the minimum power required.
+B) the critical Mach number.
+C) the minimum angle of descent.
+D) the maximum lift.
+
+
+14  For a piston engine aeroplane, the speed for maximum range is:
+A) that which gives the maximum lift to drag ratio.
+B) 1.4 times the stall speed in clean configuration.
+C) that which gives the maximum value of lift.
+D) that which gives the minimum value of induced drag.
+
+
+15  “A four jet engine aeroplane mass = 150 000 kg is established on climb
+with all engines operating. The lift to drag ratio is 14. Each engine has a thrust
+of 75 000 Newton. given: g = 10 m/s? The gradient of climb is:”
+A) 12.86 .
+B) 1.286 .
+C) 27 .
+D) 7.86 .
+
+
+16  During climb with all engines, the altitude where the maximum rate of climb
+reduces to 100 ft/min is called:
+A) Service ceiling.
+B) Thrust ceiling.
+C) Aerodynamic ceiling.
+D) Absolute ceiling.
+
+
+17  The maximum rate of climb that can be maintained at the absolute ceiling
+is:
+A) 0 ft/min
+B) 500 ft/min
+C) 125 ft/min
+D) 100 ft/min
+
+
+18  “What happens when flying at the “”backside of the power curve””?”
+A) The speed is unstable.
+B) The altitude cannot be maintained.
+C) The aeroplane will not stall.
+D) The elevator must be pulled to lower the nose.
+
+
+19  Which force compensates the weight in unaccelerated straight and level
+flight?
+A) The lift.
+B) The drag.
+C) The thrust.
+D) The resultant from lift and drag.
+
+
+20  In which of the flight conditions listed below is the thrust equal to the
+drag?
+A) In unaccelerated level flight
+B) In a descent with constant TAS
+C) In accelerated level flight
+D) In a climb with constant IAS
+
+
+21  The induced drag of an aeroplane…
+A) decreases with increasing airspeed.
+B) decreases with increasing gross weight.
+C) increases with increasing airspeed.
+D) is independent of the airspeed.
+
+
+22  The induced drag of an aeroplane at constant mass in un accelerated level
+flight is greatest at:
+A) the lowest achievable speed in a given configuration.
+B) VA.
+C) VS1.
+D) VMO.
+
+
+23  The lowest point of the thrust required curve of a jet aeroplane is the point
+for:
+A) minimum drag.
+B) maximum specific range.
+C) minimum specific range.
+D) maximum rate of climb.
+
+
+24  The point where Drag coefficient/Lift coefficient is a minimum is…
+A) the lowest point of the drag curve.
+B) “on the “”back side”” of the drag curve.”
+C) the point where a tangent from the origin touches the drag curve.
+D) at stalling speed VS .
+
+
+25  “The airspeed for jet aeroplanes at which “”power required”” is
+minimum…”
+A) is always lower than the minimum drag speed.
+B) is always higher than the minimum drag speed.
+C) is the same as the minimum drag speed.
+D) is lower than the minimum drag speed in the climb and higher than the minimum drag
+speed in the descent.
+
+
+26  On the Power versus TAS graph for level flight, the point at which a tangent
+from the origin touches the power required curve:
+A) is the point where the Lift to Drag ratio is a maximum.
+B) is the maximum drag speed.
+C) is the point where Drag coefficient is a minimum.
+D) is the point where the Lift to Drag ratio is a minimum.
+
+
+27  The thrust of a jet engine at constant RPM…
+A) increases in proportion to the airspeed.
+B) does not change with changing altitude.
+C) is independent of the airspeed.
+D) is inversely proportional to the airspeed.
+
+
+28  The intersections of the thrust available and the drag curve are the
+operating points of the aeroplane…
+A) in unaccelerated level flight.
+B) in accelerated level flight.
+C) in unaccelerated climb.
+D) in descent with constant IAS.
+
+
+29  In straight horizontal steady flight, at speeds below that for minimum drag:
+A) a lower speed requires a higher thrust.
+B) a higher speed, but still below that for minimum drag requires a higher thrust.
+C) the aeroplane cannot be controlled manually.
+D) the aeroplane can be controlled only in level flight.
+
+
+30  A lower airspeed at constant mass and altitude requires…
+A) a higher coefficient of lift.
+B) more thrust and a lower coefficient of lift.
+C) more thrust and a lower coefficient of drag.
+D) less thrust and a lower coefficient of lift.
+
+
+31  “When flying the “”Backside of Thrust curve”” means…”
+A) a lower airspeed requires more thrust.
+B) a thrust reduction results in an acceleration of the aeroplane.
+C) a lower airspeed requires less thrust because drag is decreased.
+D) the thrust required is independent of the airspeed.
+
+
+32  Which of the equations below defines specific range SR ?
+A) SR = True Airspeed / Total Fuel Flow
+B) SR = Indicated Airspeed / Total Fuel Flow
+C) SR = Mach number / Total Fuel Flow
+D) SR = Calibrated Airspeed / Total Fuel Flow
+
+
+33  To achieve the maximum range over ground with headwind the airspeed
+should be…
+A) higher compared to the speed for maximum range cruise with no wind.
+B) lower compared to the speed for maximum range cruise with no wind.
+C) reduced to the gust penetration speed.
+D) equal to the speed for maximum range cruise with no wind.
+
+
+34  The engine failure take off run is:
+A) the horizontal distance along the take off path from the start of the take off to a point
+equidistant between the point at which VLOF is reached and the point at which the
+aeroplane is 35 ft above the take off surface.
+B) 1.5 times the distance from the point of brake release to a point equidistant between the
+point at which VLOF is reached and the point at which the aeroplane attains a height of 35 ft
+above the runway with all engines operative.
+C) 1.15 times the distance from the point of brake release to the point at which VLOF is
+reached assuming a failure of the critical engine at V?.
+D) the distance of the point of brake release to a point equidistant between the point at which
+VLOF is reached and the point at which the aeroplane attains a height of 50 ft above the
+runway assuming a failure of the critical engine at V?.
+
+
+35  In unaccelerated climb…
+A) thrust equals drag plus the downhill component of the gross weight in the flight path
+direction.
+B) thrust equals drag plus the uphill component of the gross weight in the flight path
+direction.
+C) lift is greater than the gross weight.
+D) lift equals weight plus the vertical component of the drag.
+
+
+36  What is the equation for the climb gradient expressed in percentage during
+unaccelerated flight applicable to small angles only …
+A) Climb Gradient = Thrust Drag /Weight x 100
+B) Climb Gradient = Thrust + Drag /Lift x 100
+C) Climb Gradient = Thrust Mass /Lift x 100
+D) Climb Gradient = Lift/Weight x 100
+
+
+37  The rate of climb is approximately equal to:
+A) the still air gradient multiplied by the TAS.
+B) the angle of climb divided by the TAS.
+C) the still air gradient divided by the TAS.
+D) the angle of climb multiplied by the TAS.
+
+
+38  If the thrust available exceeds the thrust required for level flight…
+A) the aeroplane accelerates if the altitude is maintained.
+B) the aeroplane decelerates if it is in the region of reversed command.
+C) the aeroplane decelerates if the altitude is maintained.
+D) the aeroplane descends if the airspeed is maintained.
+
+
+39  Any acceleration in climb, with a constant power setting,…
+A) decreases the rate of climb and the angle of climb.
+B) decreases rate of climb and increases angle of climb.
+C) improves the climb gradient if the airspeed is below VX.
+D) improves the rate of climb if the airspeed is below VY.
+
+
+40  The ‘climb gradient’ is defined as the ratio of…
+A) the increase of altitude to horizontal air distance expressed as a percentage.
+B) the increase of altitude to distance over ground expressed as a percentage.
+C) true airspeed to rate of climb.
+D) rate of climb to true airspeed.
+
+
+41  The absolute ceiling…
+A) is the altitude at which the maximum rate of climb is zero.
+B) is the altitude at which the best climb gradient attainable is 5 .
+C) is the altitude at which the aeroplane reaches a maximum rate of climb of 100 ft/min.
+D) can be reached only with minimum steady flight speed.
+
+
+42  The aerodynamic ceiling…
+A) is the altitude at which the speeds for low speed buffet and for high speed buffet are the
+same.
+B) is the altitude at which the aeroplane reaches 50 ft/min.
+C) depends upon thrust setting and increase with increasing thrust.
+D) is the altitude at which the best rate of climb theoretically is zero.
+
+
+43  Is there any difference between the vertical speed versus forward speed
+curves for two identical aeroplanes having different masses ? assume zero
+thrust and wind
+A) Yes, the difference is that for a given angle of attack both the vertical and forward speeds
+of the heavier aeroplane will be larger.
+B) Yes, the difference is that the heavier aeroplane will always glide a greater distance.
+C) No difference.
+D) Yes, the difference is that the lighter aeroplane will always glide a greater distance.
+
+
+44  In a given configuration the endurance of a piston engine aeroplane only
+depends on:
+A) altitude, speed, mass and fuel on board.
+B) speed, mass and fuel on board.
+C) altitude, speed and mass.
+D) speed and mass.
+
+
+45  On a segment of the take off flight path an obstacle requires a minimum
+gradient of climb of 2.6 in order to provide an adequate margin of safe
+clearance. At a mass of 110 000 kg the gradient of climb is 2.8 . For the same
+power and assuming that the sine of the angle of climb varies inversely with
+mass, at what maximum mass will the aeroplane be able to achieve the
+minimum gradient?
+A) 118 455 kg
+B) 121 310 kg
+C) 106 425 kg
+D) 102 150 kg
+
+
+46  Which of the following statements is correct?
+A) A stopway is an area beyond the end of TORA able to support the aeroplane mass during
+an abandoned take off.
+B) A declared safe area is an area beyond the runway end which can be used for an
+abandoned take off.
+C) If a clearway or a stopway is used in the take off calculations, the lift off point may be
+beyond the end of TORA.
+D) A clearway is an area beyond the runway end which can be used for an abandoned take
+off.
+
+
+47  Which statement best describes Specific Range SR ? It is the…
+A) distance an aircraft can travel per unit mass of fuel.
+B) difference between Long Range Cruise and Maximum Range Cruise.
+C) maximum range specific to a particular aircraft type.
+D) number of miles an aircraft can fly in a specific configuration.
+
+
+48  “Given the following information, what is the all engine climb gradient for a
+two engine aeroplane? Thrust per engine: 118000 Newtons Mass: 67000 kg
+Lift to drag ratio: 9:1 Assume g = 10 m/s?”
+A) 24.1
+B) 35.2
+C) 6.5
+D) 11.1
+
+
+49  London City Airport has a landing approach glide slope of 5.5Â°, which
+equates to flight path gradient of…
+A) 9.6 .
+B) 5.5 .
+C) 9.9 .
+D) 5.0 .
+
+
+50  “To determine the Runway length Limited Take Off Mass RLTOM for an
+unbalanced field, what is the TODA to be used given the following data?
+TORA: 2380 m Stopway: 1470 m Clearway: 560 m”
+A) 2940 m
+B) 4410 m
+C) 3850 m
+D) 3570 m
+
+
+51  “Calculate the one engine failed climb gradient of a four engine aeroplane,
+given the following information: Aeroplane mass: 358 000 kg Thrust per
+engine: 245 000 N Drag: 455 000 N Assume the acceleration due to gravity
+is 10 m/s? ”
+A) 7.8
+B) 12.7
+C) 6.8
+D) 14.7
+
+
+52  Considering clearways, which of the following answers is correct?
+A) A clearway is an area of land or water beyond the runway that must be under the control
+of the airport authority.
+B) A clearway must be capable of supporting the weight of an aeroplane without causing
+structural damage.
+C) Clearway can be expressed as a surface extending from the end of the runway, with an
+upward slope of 1.5 through which no obstacle or terrain must protrude.
+D) The minimum clearway width is 90 m either side of the extended centreline.
+
+
+53  The stopway is an area designated to be used by an aircraft in order to…
+A) decelerate during an abortive take off.
+B) park between two flights.
+C) vacate at the end of the runway.
+D) remain on the runway after a balked landing.
+
+
+54  What is the minimum width of a clearway?
+A) 500 feet
+B) 750 feet
+C) 1000 feet
+D) 250 feet
+
+
+55  The Take Off Distance Available TODA is the length of the take off run
+available plus the length…
+A) of the clearway, if provided.
+B) necessary to retract the gear.
+C) necessary to reach 50 ft.
+D) of the stopway, if provided.
+
+
+56  The Accelerate Stop Distance Available ASDA is the length of the take off
+run available plus the length…
+A) of the stopway, if provided.
+B) of the clearway, if provided.
+C) necessary to stop the aircraft.
+D) between V? and the end of the runway.
+
+
+57  Regarding the thrust required and thrust available for a jet engine aircraft,
+which of the following statements is true? During the…
+A) climb, the maximum angle is achieved when flying with the minimum thrust required.
+B) cruise, the maximum range is achieved when flying with the minimum thrust required.
+C) descent, the maximum range is achieved when flying at the maximum thrust required.
+D) cruise, the maximum speed is only limited by the thrust available.
+
+
+58  A jet aeroplane is descending en route from cruise altitude at idle thrust. If
+ATC requests the crew to descend to a given flight level by a given point such
+that it requires a steeper descent gradient, this could be achieved by…
+A) increasing the airspeed.
+B) retracting the speed brake.
+C) extending the flaps.
+D) reducing the airspeed.
+
+
+59  With a positive rate of climb, the difference between the climb angle and
+the climb gradient is that the gradient…
+A) value is always higher than the angle value.
+B) depends on the mass, while the angle is independent of the mass.
+C) is stated in degrees, the angle in percentage.
+D) represents the angle variation.
+
+
+60  For a turbojet aircraft, what is the difference between range and endurance
+speeds? Maximum range is flown at…
+A) 1.32 VMD minimum drag speed and maximum endurance is flown at VMD.
+B) 1.32 VMP minimum power speed and maximum endurance is flown at VMP.
+C) VMP minimum power speed and maximum endurance is flown at 1.32 VMP.
+D) VMD minimum drag speed and maximum endurance is flown at 1.32 VMD.
+
+
+61  When a turbojet aircraft maintains a constant altitude, but its speed drops
+below VMD minimum drag speed , which statement is correct? The thrust…
+A) required increases and CL increases.
+B) available increases and CL increases.
+C) required decreases and CL decreases.
+D) available decreases and CL decreases.
+
+
+62  Considering a jet transport aeroplane, Specific Fuel Consumption SFC …
+A) is the fuel flow per unit of thrust.
+B) is the nautical miles per unit mass of fuel.
+C) is the nautical miles per unit of fuel flow.
+D) is the TAS per unit of fuel flow.
+
+
+63  The screen height is the minimum height at which an aircraft should…
+A) cross at the end of the take off distance.
+B) descend on an ILS path without visual references.
+C) fly over mountains.
+D) perform a go around.
+
+
+64  The flight path angle is the angle between the…
+A) path of the aircraft relative to the ground.
+B) longitudinal axis and the horizon.
+C) path of the aircraft relative to True North.
+D) longitudinal axis and the path of the aircraft.
+
+
+65  “ For this question use annex ECQB 032 024 v2015 03. Regarding the
+speeds shown in the annex, which of the following answers is correct?”
+A) The maximum angle of climb would be achieved at speed C.
+B) The aeroplane would decelerate in straight and level flight at speed D.
+C) The angle of descent would be greater at speed C than at speed B.
+D) The rate of descent would be greatest at speed F.
+
+
+66  “ For this question use annex 032 006 Consider the graphic
+representation of the power required versus the true airspeed TAS , for a
+piston engined aeroplane with a given mass. The tangent from the point of
+origin to the point of contact on the curve, at the point of contact A
+determines the speed that will attain the:”
+A) maximum specific range.
+B) critical angle of attack.
+C) maximum thrust.
+D) maximum endurance.
+
+
+67  “What is the effect of excess thrust on an aircraft climbing at a constant
+angle? It…”
+A) accelerates, and the rate of climb increases.
+B) accelerates, and the pitch angle increases.
+C) converts the excess thrust to increase the flight path angle.
+D) accelerates, and the climb gradient increases.
+
+
+68  “ For this question use annex 032 001 . What performance can be
+achieved by a jet aircraft at 190 knots TAS?”
+A) Best angle of climb due to greatest excess thrust.
+B) Optimum altitude due to best lift to drag ratio.
+C) Highest rate of descent due to greatest thrust available.
+D) Best range due to lowest thrust required.
+
+
+69  With regard to a jet aeroplane, specific range is the…
+A) nautical air miles flown per unit mass of fuel.
+B) fuel flow per unit of thrust.
+C) nautical air miles flown divided by the specific fuel consumption.
+D) fuel flow divided by TAS.
+
+
+70  The stopway is included in the…
+A) accelerate stop distance available.
+B) take off distance required.
+C) take off run required.
+D) take off run available.
+
+
+71  Besides lift, the forces that determine the gradient of climb of an aeroplane
+are…
+A) weight, drag, and thrust.
+B) weight and drag only.
+C) thrust and drag only.
+D) weight and thrust only.
+
+
+72  “ For this question use annex 032 002 Assuming a constant L/D ratio,
+which of the diagrams provided correctly shows the movement of the “”Thrust
+Required Curve””. Mass m? is higher than mass m?.”
+A) Diagram c
+B) Diagram d
+C) Diagram a
+D) Diagram b
+
+
+73  The angle of attack required to attain the maximum still air range for a
+turbo jet aeroplane is…
+A) less than that for the maximum lift to drag ratio.
+B) the same as that giving zero induced drag.
+C) the same as that for the maximum endurance.
+D) greater than that for the maximum lift to drag ratio.
+
+
+74  “ For this question use annex 032 004 Which of the following diagrams
+correctly shows the change in the position of the power required curve with
+altitude, given that H? is at a greater altitude than H??”
+A) Diagram d
+B) Diagram c
+C) Diagram b
+D) Diagram a
+
+
+75  For a jet aeroplane, the maximum climb angle is achieved at a speed
+corresponding to…
+A) the maximum CL/CD ratio.
+B) the maximum CL/CD? ratio.
+C) 1.2 Vs.
+D) 1.1 Vs.
+
+
+76  “The following parameters affect the take off ground run: 1. decreasing
+take off mass 2. increasing take off mass 3. increasing density 4.
+decreasing density 5. increasing flap setting 6. decreasing flap setting 7.
+increasing pressure altitude 8. decreasing pressure altitude Which
+parameters will decrease the take off ground run?”
+A) 1, 3, 5 and 8
+B) 2, 4, 5 and 7
+C) 1, 4, 6 and 8
+D) 2, 3, 6 and 7
+
+
+77  The angle of climb with flaps extended, compared to that with flaps
+retracted, will normally be:
+A) smaller.
+B) not changed.
+C) larger.
+D) increased at moderate flap setting, decreased at large flap setting.
+
+
+78  Which of the following factors will lead to an increase of ground distance
+during a glide, while maintaining the appropriate minimum glide angle speed?
+A) Tailwind.
+B) Headwind.
+C) Increase of aircraft mass.
+D) Decrease of aircraft mass.
+
+
+79  If the aircraft mass, in a horizontal unaccelerated flight, decreases:
+A) the minimum drag decreases and the IAS for minimum drag decreases.
+B) the minimum drag decreases and the IAS for minimum drag increases.
+C) the minimum drag increases and the IAS for minimum drag increases.
+D) the minimum drag increases and the IAS for minimum drag decreases.
+
+
+80  Density altitude is the…
+A) pressure altitude corrected for ‘non standard’ temperature.
+B) altitude read directly from the altimeter.
+C) altitude reference to the standard datum plane.
+D) height above the surface.
+
+

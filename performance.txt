@@ -1,0 +1,671 @@
+1.   Which of the following combinations adversely affects take off and initial
+     climb performance?
+     A) High temperature and high relative humidity.
+     B) High temperature and low relative humidity.
+     C) Low temperature and low relative humidity.
+     D) Low temperature and high relative humidity.
+
+
+2.   Changing the take off flap setting from flap 15Â° to flap 5Â° will normally
+     result in:
+     A) a longer take off distance and a steeper climb angle.
+     B) a shorter take off distance and an unchanged climb performance.
+     C) a steeper climb path but an unchanged take off distance.
+     D) a shorter take of distance and an improved climb performance.
+
+
+3.   What is the effect of increased mass on the performance of a gliding
+     aeroplane?
+     A) The speed for best angle of descent increases.
+     B) There is no effect.
+     C) The lift/drag ratio decreases.
+     D) The gliding angle decreases.
+
+
+4.   At a higher gross mass on a piston engined aeroplane, in order to maintain
+     a given angle of attack, configuration and altitude:
+     A) the airspeed must be increased and the drag will also increase.
+     B) the airspeed must be decreased and the drag will increase.
+     C) the airspeed must be increased and the drag will remain unchanged.
+     D) the lift/drag ratio must be increased.
+
+
+5.   On a reciprocating engine aeroplane, to maintain a given angle of attack,
+     configuration and altitude at higher gross mass…
+     A) an increase in airspeed and power is required.
+     B) requires an increase in power and decrease in the airspeed.
+     C) a higher coefficient of drag is required.
+     D) an increase in airspeed is required but power setting does not change.
+
+
+6.   An aeroplane with reciprocating engines is flying at a constant angle of
+     attack, mass and configuration. With increasing altitude the drag…
+     A) remains unchanged but the TAS increases.
+     B) increases at constant TAS.
+     C) decreases and the CAS decreases too because of the lower air density.
+     D) remains unchanged but the CAS increases.
+
+
+7.   On a reciprocating engine aeroplane, with increasing altitude at constant
+     gross mass, angle of attack and configuration the power required…
+     A) increases and the TAS increases by the same percentage.
+     B) increases but TAS remains constant.
+     C) remains unchanged but the TAS increases.
+     D) decreases slightly because of the lower air density.
+
+
+8.   The effect that an increased outside air temperature has on the climb
+     performance of an aeroplane is that it:
+     A) reduces both the climb gradient and the rate of climb.
+     B) reduces the climb gradient and increases the rate of climb.
+     C) increases the climb gradient and decreases the rate of climb.
+     D) does not affect the climb performance.
+
+
+9.   A headwind component increasing with altitude, as compared to zero wind
+     condition, assuming IAS is constant …
+     A) has no effect on rate of climb.
+     B) decreases angle and rate of climb.
+     C) does not have any effect on the angle of flight path during climb.
+     D) improves angle and rate of climb.
+
+
+10.  If the actual landing mass is known to be higher than planned:
+     A) the landing distance will be longer.
+     B) the landing distance will be unaffected.
+     C) the approach path will be steeper.
+     D) the approach path will be steeper and threshold speed higher.
+
+
+11.  An increase in atmospheric pressure has, among other things, the
+     following consequences on landing performance:
+     A) a reduced landing distance and improved go around performance
+     B) an increased landing distance and degraded go around performance
+     C) a reduced landing distance and degraded go around performance
+     D) an increased landing distance and improved go around performance
+
+
+12.  A decrease in atmospheric pressure has, among other things, the following
+     consequences on take off performance:
+     A) an increased take off distance and degraded initial climb performance
+     B) an increased take off distance and improved initial climb performance
+     C) a reduced take off distance and degraded initial climb performance
+     D) a reduced take off distance and improved initial climb performance
+
+
+13.  An increase in atmospheric pressure has, among other things, the
+     following consequences on take off performance:
+     A) a reduced take off distance and improved initial climb performance
+     B) an increases take off distance and degraded initial climb performance
+     C) an increased take off distance and improved initial climb performance
+     D) a reduced take off distance and degraded initial climb performance
+
+
+14.  “The pilot of a single engine aeroplane has established the climb
+     performance. The carriage of an additional passenger will cause the climb
+     performance to be:”
+     A) degraded.
+     B) unchanged.
+     C) improved.
+     D) unchanged, if a short field take off is adopted.
+
+
+15.  Ifthe air temperature decreases, the take off distance / ground roll distance
+     will…
+     A) decrease / decrease.
+     B) decrease / increase.
+     C) increase / decrease.
+     D) increase / increase.
+
+
+16.  A lower density of air will result in an increased…
+     A) take off distance.
+     B) performance limited take off mass.
+     C) climb gradient.
+     D) rate of climb.
+
+
+17.  A headwind during the climb will result in…
+     A) no change in the time to climb.
+     B) increased fuel to climb.
+     C) an increased ground distance to climb.
+     D) no change in the flight path angle.
+
+
+18.  Moving the CG from an aft to a forward position during flight will…
+     A) increase fuel consumption and increase the aircraft’s longitudinal stability.
+     B) decrease fuel consumption and increase theaircraft’s longitudinal stability.
+     C) decrease fuel consumption and decrease the aircraft’s longitudinal stability.
+     D) increase fuel consumption and decrease the aircraft’s longitudinal stability.
+
+
+19.  For a given aeroplane mass, a more aft CG position will…
+     A) decrease the take off distance and improve the take off climb performance.
+     B) increase the take off distance and improve the take off climb performance.
+     C) increase the take off distance and reduce the take off climb performance.
+     D) decrease the take off distance and reduce the take off climb performance.
+
+
+20.  For a given V?, an inoperative aeroplane antiskid on one wheel will result
+     in an increased…
+     A) accelerate stop distance.
+     B) ground roll distance.
+     C) take off distance.
+     D) take off run distance.
+
+
+21.  If air density increases, the take off distance required / landing distance
+     required will…
+     A) decrease / decrease.
+     B) increase / decrease.
+     C) increase / increase.
+     D) decrease / increase.
+
+
+22.  Having all other conditions the same, taking off from an upward sloping
+     runway compared to a zero slope runway will result in…
+     A) an increased take off distance, and a decreased stopping distance in case of an aborted
+     take off.
+     B) an increased take off distance, and an increased stopping distance in case of an aborted
+     take off.
+     C) a decreased take off distance, and a decreased stopping distance in case of an aborted
+     take off.
+     D) a decreased take off distance, and an increased stopping distance in case of an aborted
+     take off.
+
+
+23.  How does a down slope runway affect the take off and landing
+     performance of an aeroplane? It…
+     A) decreases the take off distance, and increases the landing distance.
+     B) increases both the take off distance and the landing distance.
+     C) decreases both the take off distance and the landing distance.
+     D) increases the take off distance, and decreases the landing distance.
+
+
+24.  Compared with a clean configuration, a take off of an aeroplane with a 10
+     degree flap setting will result in…
+     A) an increased field length limited TOM, and a decreased climb limited TOM.
+     B) an increased field length limited TOM, and an increased climb limited TOM.
+     C) a decreased field length limited TOM, and an increased climb limited TOM.
+     D) a decreased field length limited TOM, and a decreased climb limited TOM.
+
+
+25.  “What is the effect of a low QNH on aircraft performance at take off? It…”
+     A) increases the take off roll due to the decrease in thrust available.
+     B) improves the climb gradient due to the lower pressure altitude.
+     C) decreases the take off roll due to the lower True Air Speed TAS .
+     D) increases the obstacle margin due to the difference between the local QNH and 1013.2
+     hPa.
+
+
+26.  What is the effect of an inoperative anti skid system on aeroplane
+     performance?
+     A) It increases the landing distance required due to a reduced braking capability.
+     B) V? remains the same, but the Regulated Take Off Mass RTOM decreases.
+     C) The performance remains unaffected when using an auto brake system and thrust
+     reversers.
+     D) The Regulated Take Off Mass RTOM is only affected on a wet runway.
+
+
+27.  What is the effect of a higher temperature on climb performance?
+     A) The maximum climb angle decreases due to a reduction in the thrust available.
+     B) The engine is no longer flat rated and the maximum climb angle is increased.
+     C) The maximum rate of climb increases due to a higher True Air Speed TAS .
+     D) The speed for the best climb angle decreases due to the lower air density.
+
+
+28.  “What are the effects of an aft Centre of Gravity CG on aircraft
+     performance? It…”
+     A) increases the maximum range and absolute ceiling.
+     B) results in a deterioration in the field length required and obstacle clearance.
+     C) increases the best rate of climb and the best rate of climb speed.
+     D) decreases the distance flown in a glide descent.
+
+
+29.  Along with aeroplane mass, which other factors have an influence on the
+     service ceiling?
+     A) Air temperature and the position of the CG.
+     B) Airspace capacity and clear air turbulence.
+     C) Winds and pressure.
+     D) Maximum differential pressure and winds.
+
+
+30.  “How does an increase in air temperature affect the climb gradient? It…”
+     A) decreases due to a lower thrust.
+     B) increases due to a lower drag coefficient CD .
+     C) increases due to a greater lift coefficient CL .
+     D) increases due to a higher True Air Speed TAS .
+
+
+31.  “What will be the effect on an aeroplane’s performance if aerodrome
+     pressure altitude is decreased? It will…”
+     A) decrease the take off distance required.
+     B) increase the take off ground run.
+     C) increase the take off distance required.
+     D) increase the accelerate stop distance.
+
+
+32.  Ignoring compressibility effects, which of the following combinations has
+     an effect on the angle of descent in a glide?
+     A) Configuration and angle of attack.
+     B) Mass and altitude.
+     C) Altitude and configuration.
+     D) Configuration and mass.
+
+
+33.  “Two identical aeroplanes at different masses are descending at zero
+     wind and zero thrust. At a given angle of attack, which of the following
+     statements correctly describes their descent characteristics?”
+     A) Both the vertical and the forward speed are greater for the heavier aeroplane.
+     B) The heavier aeroplane will glide further than the lighter aeroplane.
+     C) The lighter aeroplane will glide further than the heavier aeroplane.
+     D) There is no difference between the descent characteristics of the two aeroplanes.
+
+
+34.  Which of the following factors leads to the maximum flight time of a
+     glide?
+     A) Low mass.
+     B) High mass.
+     C) Headwind.
+     D) Tailwind.
+
+
+35.  Which of the following provides maximum obstacle clearance during
+     climb?
+     A) The speed for maximum climb angle Vx.
+     B) The speed for maximum rate of climb.
+     C) The speed, at which the flaps may be selected one position further UP.
+     D) 1.2Vs.
+
+
+36.  The load factor in a turn in level flight with constant TAS depends on…
+     A) the bank angle only.
+     B) the radius of the turn and the bank angle.
+     C) the true airspeed and the bank angle.
+     D) the radius of the turn and the weight of the aeroplane.
+
+
+37.  The stalling speed or the minimum steady flight speed at which the
+     aeroplane is controllable in landing configuration is abbreviated as…
+     A) VSO.
+     B) VMC.
+     C) VS1.
+     D) VS.
+
+
+38.  The speed at which the pilot makes a control input with the intention of
+     lifting the aeroplane out of contact with the runway is called:
+     A) VR.
+     B) VREF.
+     C) VLOF.
+     D) VLO.
+
+
+39.  What is the minimum speed at 50 ft above the take off surface for a single
+     engine aeroplane with a VS1 of 67 kt?
+     A) 81 kt
+     B) 71 kt
+     C) 74 kt
+     D) 88 kt
+
+
+40.  The rotation speed VR for normal utility single engined landplanes MTOM
+     5700 kg or less must be the same as or faster than…
+     A) VS1.
+     B) 1.10 VMC or 1.20 VS1, whichever is the greater.
+     C) 1.20 VS1.
+     D) 1.05 VMC or 1.10 VS1, whichever is the greater.
+
+
+41.  The speed VS0 is defined as the…
+     A) stall speed in the landing configuration.
+     B) reference stall speed in a specific configuration.
+     C) reference stall speed in the landing configuration.
+     D) stall speed obtained in a specified configuration.
+
+
+42.  “CS 25 defines a certain speed that must be reached on take off. What
+     speed is needed to correctly complete the following statement for item 2? For
+     normal utility single engined aeroplanes, the speed at 15 m 50 ft above the
+     take off surface level must not be less than the higher of: 1. a speed that is
+     safe under all reasonably expected conditions, including turbulence and
+     complete engine failure, or 2. ___.”
+     A) 1.20 VS1.
+     B) 1.05 VMC.
+     C) 1.10 VMC.
+     D) 1.10 VS1.
+
+
+43.  Other factors remaining constant, the effect an increase of altitude, in a
+     standard atmosphere, has on the value of Vx and Vy in terms of TAS is:
+     A) Both will increase.
+     B) Both will decrease.
+     C) Both will remain the same.
+     D) Vx will decrease and Vy will increase.
+
+
+44.  The maximum indicated air speed of a piston engine aeroplane without
+     turbo charger, in level flight, is reached:
+     A) at the lowest possible altitude.
+     B) at the practical ceiling.
+     C) at the service ceiling.
+     D) at the optimum cruise altitude.
+
+
+45.  The effects of an increased ambient air temperature beyond the flat rating
+     cut off temperature of the engines on i the field length limited take off mass
+     and ii the climb limited take off mass are:
+     A) i Decrease ii Decrease.
+     B) i Decrease ii Increase.
+     C) i Increase ii Decrease.
+     D) i Increase ii Increase.
+
+
+46.  During climb to the cruising level, a headwind component…
+     A) decreases the ground distance flown during that climb.
+     B) increases the climb time.
+     C) decreases the climb time.
+     D) increases the amount of fuel for the climb.
+
+
+47.  “How does the thrust of a propeller vary during take off run, assuming
+     unstalled flow conditions at the propeller blades? The thrust…”
+     A) decreases while the aeroplane speed builds up.
+     B) varies with mass changes only.
+     C) does not change during take off and climb.
+     D) increases while the aeroplane speed builds up.
+
+
+48.  Which statement is correct for a descent without engine thrust at
+     maximum lift to drag ratio speed?
+     A) A tailwind component increases the ground distance.
+     B) A tailwind component decreases the time in the descent.
+     C) A headwind component increases the ground distance.
+     D) A tailwind component increases fuel consumtion and time to descent.
+
+
+49.  The best rate of climb at a constant gross mass…
+     A) decreases with increasing altitude since the thrust available decreases due to the lower
+     air density.
+     B) is independent of altitude.
+     C) increases with increasing altitude since the drag decreases due to the lower air density.
+     D) increases with increasing altitude due to the higher true airspeed.
+
+
+50.  “The take off distance of an aircraft is 600 m in standard atmosphere, no
+     wind at 0 ft pressure altitude. Using the following corrections:”” +/ 20 m / 1
+     000 ft field elevation”” “” 5 m / kt headwind”” “”+ 10 m / kt tail wind”” “” +/ 15
+     m / runway slope”” “” +/ 5 m / Â°C deviation from standard temperature”” The
+     take off distance from an airport at 1 000 ft elevation, temperature 17Â°C, QNH
+     1013.25 hPa, 1 up slope, 10 kt tail wind is…”
+     A) 755 m
+     B) 555 m
+     C) 715 m
+     D) 685 m
+
+
+51.  “The pilot of an aircraft has calculated a 4000 m service ceiling, based on
+     the forecast general conditions for the flight and a take off mass of 3250 kg. If
+     the take off mass is 3000 kg, the service ceiling will be:”
+     A) higher than 4000 m.
+     B) unchanged, equal to 4000 m.
+     C) less than 4000 m.
+     D) only a new performance analysis will determine if the service ceiling is higher or lower
+     than 4000 m.
+
+
+52.  Which statement is correct for a descent without engine thrust at
+     maximum lift to drag ratio speed?
+     A) The higher the gross mass the greater is the speed for descent.
+     B) The higher the average temperature OAT the lower is the speed for descent.
+     C) The mass of an aeroplane does not have any effect on the speed for descent.
+     D) The higher the gross mass the lower is the speed for descent.
+
+
+53.  All other things being equal, if a take off is performed with a headwind
+     component, the take off distance is…
+     A) reduced, because the lift off speed is reached earlier.
+     B) the same, because the ground speed is not relevant.
+     C) the same, because it only depends on the air density.
+     D) increased, because the headwind prevents the aircraft from accelerating.
+
+
+54.  All other things being equal, if the temperature decreases, the climb
+     performance…
+     A) improves.
+     B) deteriorates.
+     C) remains unchanged.
+     D) deteriorates at low altitude, and improves at high altitude.
+
+
+55.  For Performance Class B aeroplanes in Commercial Air Transport
+     operations, unless otherwise specified in the Aircraft Flight Manual, what
+     factor must be applied to the take off distance if the runway has an upslope of
+     1 ?
+     A) 1.05
+     B) 1.00
+     C) 1.15
+     D) 0.95
+
+
+56.  Which of the following combinations of factors has the most positive
+     influence on the cruise performance of a single engined piston aeroplane?
+     A) Low temperature and low altitude.
+     B) High temperature and high altitude.
+     C) Low temperature and high altitude.
+     D) High temperature and low altitude.
+
+
+57.  “During descent with idle power and assuming all other parameters
+     remaining the same, how will an increased mass change the Minimum Angle of
+     Descent and the corresponding speed? The Minimum Angle of Descent…”
+     A) remains the same at an increased speed.
+     B) increases at an increased speed.
+     C) decreases at an increased speed.
+     D) remains the same at an unchanged speed.
+
+
+58.  “During certification test flights for a turbojet aeroplane, the actual
+     measured take off runs from brake release to a point equidistant between the
+     point at which VLOF is reached and the point at which the aeroplane is 35 feet
+     above the take off surface are: 1747 m, all engines operating 1950 m, with
+     the critical engine failure recognised at V?, the other factors remaining
+     unchanged. Considering both possibilities to determine the take off run TOR
+     . The certificated value of the Take off Run is:”
+     A) 2009 m.
+     B) 2096 m.
+     C) 2243 m.
+     D) 1950 m.
+
+
+59.  What percentages of the head wind and tail wind component are taken
+     into account when calculating the take off field length required?
+     A) not more than 50 head wind and not less than 150 tail wind.
+     B) not less than 150 head wind and not more than 50 tail wind.
+     C) 100 head wind and 100 tail wind.
+     D) not more than 50 head wind and not less than 100 tail wind.
+
+
+60.  “Take off performance data, for the ambient conditions, show the
+     following limitations with flap 10Â° selected: runway limit: 5 270 kg
+     obstacle limit: 4 630 kg Estimated take off mass is 5 000 kg. Considering a
+     take off with flaps at:”
+     A) 5Â°, the obstacle limit is increased but the runway limit decreases.
+     B) 20Â°, the obstacle limit is increased but the runway limit decreases.
+     C) 20Â°, both limitations are increased.
+     D) 5Â°, both limitations are increased.
+
+
+61.  “An aircraft has two certified landing flaps positions, 25Â° and 35Â°. If a
+     pilot chooses 35Â° instead of 25Â°, the aircraft will have:”
+     A) a reduced landing distance and degraded go around performance.
+     B) a reduced landing distance and better go around performance.
+     C) an increased landing distance and better go around performance.
+     D) an increased landing distance and degraded go around performance.
+
+
+62.  “How does an approach and landing with full flaps compare to one with
+     zero flaps? The full flap approach and landing will have a…”
+     A) slower approach speed and shorter ground roll distance.
+     B) faster approach speed and shorter ground roll distance.
+     C) slower approach speed and larger ground roll distance.
+     D) faster approach speed and larger ground roll distance.
+
+
+63.  Unless otherwise specified, when landing on a runway with a downslope
+     of 2 , the landing distances required should be increased by…
+     A) 10 .
+     B) 5 .
+     C) 15 .
+     D) 2 .
+
+
+64.  Unless otherwise specified in the AFM, for a Performance Class B
+     aeroplane landing on a dry, short grass runway, what factor must be applied to
+     the landing distance?
+     A) 1.15
+     B) 1.05
+     C) 1.45
+     D) 0.95
+
+
+65.  A Performance Class B aeroplane is being used in a Commercial Air
+     Transport operation. No stopway or clearway is available. The unfactored Take
+     Off Distance, specified in the AFM, shall not exceed the Take Off Run Available
+     TORA when multiplied by a factor of…
+     A) 1.25.
+     B) 1.5.
+     C) 1.3.
+     D) 1.15.
+
+
+66.  The Landing Distance for a Performance Class B aeroplane is the
+     horizontal distance necessary to land and come to a complete stop from what
+     height above the landing surface?
+     A) 50 ft
+     B) 35 ft
+     C) 11 ft
+     D) 15 ft
+
+
+67.  “Which of the following limitations apply to the Take Off Distance TOD
+     for Performance Class B aeroplanes operating from a dry runway? 1. Without a
+     stopway nor a clearway available, when multiplied by a factor of 1.25, it should
+     NOT exceed the Take Off Run Available TORA . 2. When a stopway and/or
+     clearway is available, it should NOT exceed the Take Off Run Available TORA .
+     3. With a stopway and/or clearway available, when multiplied by a factor of
+     1.15, it should NOT exceed the Take Off Distance Available TODA . 4. With a
+     stopway and/or clearway available, when multiplied by a factor of 1.15, it
+     should NOT exceed the Accelerate Stop Distance Available ASDA .”
+     A) 1, 2, and 3.
+     B) 2, 3, and 4.
+     C) 1, 3, and 4.
+     D) 1, 2, and 4.
+
+
+68.  During a descent a headwind will:
+     A) increases the angle of the descent flight path.
+     B) increases the rate of descent.
+     C) increases the angle of descent.
+     D) increases the descent distance over ground.
+
+
+69.  When compared to still air conditions, a constant headwind component:
+     A) increases the angle of flight path during climb.
+     B) increases the maximum endurance.
+     C) increases the best rate of climb.
+     D) decreases the angle of climb.
+
+
+70.  If the headwind increases by 10 kt, the maximum endurance speed will…
+     A) remain unchanged.
+     B) increase by 10 kt.
+     C) decrease by 10 kt.
+     D) increase by one half of the headwind.
+
+
+71.  Considering an aeroplane with a given mass, the Maximum Endurance
+     Speed is higher at…
+     A) higher altitudes, and remains unaffected by the wind component.
+     B) higher altitudes, and in case of a headwind.
+     C) lower altitudes, and in case of a tailwind.
+     D) lower altitudes, and remains unaffected by the wind component.
+
+
+72.  “Consider a single engined piston Performance Class B aeroplane during
+     cruise and with a power setting for maximum endurance. How does increasing
+     the power setting affect its range and endurance? The range will…”
+     A) first increase, then decrease, and endurance will decrease.
+     B) first decrease, then increase, and endurance will increase.
+     C) decrease, and endurance will decrease.
+     D) decrease, and endurance will increase.
+
+
+73.  Comparing two aeroplanes of the same type with equal masses at
+     different altitudes, the Maximum Endurance Speed is higher…
+     A) for the aeroplane at the higher altitude.
+     B) for the aeroplane at the lower altitude.
+     C) at the altitude with more headwind.
+     D) at the altitude with less headwind.
+
+
+74.  Which option is a correct statement about power settings for a single
+     engined piston aeroplane with regard to range and endurance?
+     A) The power setting for Maximum Range is higher than that for Maximum Endurance.
+     B) From a given power setting, increasing the power decreases the endurance.
+     C) From a given power setting, increasing the power increases the range.
+     D) The Maximum Range is achieved with the power setting for Maximum Endurance.
+
+
+75.  “The take off distance of an aircraft is 800 m in standard atmosphere, no
+     wind at 0 ft pressure altitude. Using the following corrections: “” +/ 20 m / 1
+     000 ft field elevation “” “” 5 m / kt headwind “” “”+ 10 m / kt tail wind “” “” +/
+     15 m / runway slope “” “” +/ 5 m / Â°C deviation from standard temperature “”
+     The take off distance from an airport at 2 000 ft elevation, temperature 21Â°C,
+     QNH 1013.25 hPa, 2 up slope, 5 kt tail wind is:”
+     A) 970 m
+     B) 870 m
+     C) 810 m
+     D) 890 m
+
+
+76.  A climb gradient required is 3.3 . For an aircraft maintaining 100 kt true
+     airspeed, no wind, this climb gradient corresponds to a rate of climb of
+     approximately:
+     A) 330 ft/min
+     B) 3 300 ft/min
+     C) 3.30 m/s
+     D) 33.0 m/s
+
+
+77.  Vx and Vy with take off flaps will be:
+     A) lower than that for clean configuration.
+     B) higher than that for clean configuration.
+     C) same as that for clean configuration.
+     D) changed so that Vx increases and Vy decreases compared to clean configuration.
+
+
+78.  The critical engine inoperative…
+     A) increases the power required and the total drag due to the additional drag of the
+     windmilling engine and the compensation of the yaw moment.
+     B) decreases the power required and increases the total drag due to the additional drag of
+     the windmilling engine and the compensation of the yaw moment.
+     C) increases the power required and decreases the total drag due to the windmilling engine.
+     D) does not affect the aeroplane performance since it is independent of the power plant.
+
+
+79.  Higher gross mass at the same altitude decreases the gradient and the
+     rate of climb whereas…
+     A) VY and VX are increased.
+     B) VY and VX are decreased.
+     C) VX is increased and VY is decreased.
+     D) VY and VX are not affected by a higher gross mass.
+
+
+80.  VX is…
+     A) the speed for best angle of climb.
+     B) the speed for best angle of flight path.
+     C) the speed for best rate of climb.
+     D) the speed for best specific range.
+
+

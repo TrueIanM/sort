@@ -1,0 +1,754 @@
+1  “The minimum safe altitude is 8500 ft. The meteorological data gives an
+outside air temperature of 20Â°C at FL 85. The QNH, given by the reference
+meteorological station at an elevation of 4000 ft, is 1003 hPa. What is the
+minimum pressure altitude which should be flown?”
+A) 9150 ft.
+B) 8550 ft.
+C) 9350 ft.
+D) 8850 ft.
+
+
+2  VFR flights shall not be flown over the congested areas of cities at a height
+less than…
+A) 1000 ft above the highest obstacle within a radius of 600 m from the aircraft.
+B) the highest obstacle.
+C) 500 ft above the highest obstacle.
+D) 2000 ft above the highest obstacle within a radius of 600 ft from the aircraft.
+
+
+3  “A descent is planned from 7500 ft AMSL so as to arrive at 1000 ft AMSL 6
+NM from a VORTAC. The GS is 156 kts and the rate of descent is 800 ft/min.
+The distance from the VORTAC when descent is started is about:”
+A) 27 NM
+B) 15 NM
+C) 12 NM
+D) 33 NM
+
+
+4  “Flight planning chart for an aeroplane, states that the time to reach FL190
+at a given gross mass is 22 minutes and the distance travelled is 66 NM no
+wind . What will be the distance travelled with a average head wind
+component of 35 kt?”
+A) 53 NM
+B) 85 NM
+C) 61 NM
+D) 79 NM
+
+
+5  “Given the following information, at what distance from MAN VOR should
+the pilot commence the descent, in order to arrive overhead MAN VOR at 2000
+ft? Cruise level: FL155 TAS: 260 kt, constant during descent Wind
+component: negligible Temperature: ISA QNH: 1030 hPa Rate of descent:
+500 ft/min”
+A) 120 NM
+B) 140 NM
+C) 110 NM
+D) 130 NM
+
+
+6  “Given the following information, at what distance should the pilot
+commence the descent in order to arrive overhead the airfield at 2000 ft?
+Cruise level: FL95 GS: 155 kt TAS: constant Wind component: negligible
+Temperature: ISA QNH: 1030 hPa Rate of descent: 500 ft/min”
+A) 41 NM
+B) 48 NM
+C) 38 NM
+D) 45 NM
+
+
+7  “ For this question use annex ECQB 033 152 v2015 02 or Jeppesen Route
+Manual VFR+GPS chart ED 6. What is the frequency of VOR SBG 48Â°00’N,
+012Â°54’E ?”
+A) 113.8 MHz
+B) 328 kHz
+C) 113.8 kHz
+D) 328 MHz
+
+
+8  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Name the frequency of TANGO VORTAC 48Â°37’N,
+009Â°16’E .”
+A) 112.50 MHz
+B) 422 kHz
+C) 118.60 MHz
+D) 118.80 MHz
+
+
+9  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Which navigation aid is located in position 48Â°55’N,
+009Â°20’E?”
+A) VORDME
+B) VOR
+C) TACAN
+D) NDB
+
+
+10  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Which navigation aid is located in position 48Â°23’N,
+008Â°39’E?”
+A) VOR
+B) NDB
+C) VOR/DME
+D) VORTAC
+
+
+11  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Which navigation aid is located in position 48Â°59’N,
+008Â°35’E?”
+A) VORDME
+B) TACAN
+C) NDB
+D) VOR
+
+
+12  “ For this question use annex 033 001 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 What is elevation of LSZH ZURICH KLOTHEN airport
+47Â°28’N, 008Â°33’E ?”
+A) 1416 ft
+B) 1572 ft
+C) 1421 ft
+D) 1000 m
+
+
+13  “Given the following information, at what distance from the destination
+should descent be commenced? Altitude: 3500 feet Rate of descent: 300 feet
+per minute Ground speed: 135 kt”
+A) 26 NM
+B) 28 NM
+C) 20 NM
+D) 30 NM
+
+
+14  “ For this question use Annex 033 110 rev. 05.11.2004 or TRM, Barcelona
+Area chart 10 1V . The maximum altitude that may be used to transit the
+whole VFR corridor from REUS to SAN CELONI is:”
+A) 2000 ft
+B) 3000 ft
+C) 3500 ft
+D) 4500 ft
+
+
+15  “ For this question use Annex 033 112 rev. 05.11.2004 or TRM, Athinai
+Hellinikon Approach chart 29 1 . The frequency and ident of the DVOR/DME
+at the northern end of the runway at HELLINIKON aerodrome is:”
+A) 114.40 ATH
+B) 275 HK
+C) 294 HN
+D) 357 KVR
+
+
+16  “ For this question use Annex 033 117 rev. 05.11.2004 or TRM, De Kooy
+Area chart 19 1 . What is the minimum altitude it is permissible to fly over
+the “”Quiet Zone”” in the vicinity of DE KOOY?”
+A) 1500 ft
+B) 3500 ft
+C) 32800 ft
+D) 3000 ft
+
+
+17  “ For this question use annex ECQB 033 178 v2016 05 . Given the
+following information and waypoints WPT , select the shortest route and
+maximum altitude for a VFR flight from Pfarrkirchen aerodrome EDNP to
+Thalmassing Waizenhofen aerodrome EDPW . Munchen Class C Airspace and
+any Restricted Areas must be avoided. The cloud is overcast at 8500 feet.
+WPT 1 EDNP: N48Â°25’12”, E012Â°51’54” WPT 2 EDPW: N49Â°03’54”,
+E011Â°12’36” WPT 3 EDMS: N48Â°54’06”, E012Â°31’06” WPT 4 EDDM:
+N48Â°21’12”, E011Â°47’12” WPT 5 RDG VOR: N49Â°02’24”, E012Â°31’36” WPT 6
+IGL NDB: N48Â°44’18”, E011Â°38’42””
+A) EDNP to RDG to EDPW at 6500 feet
+B) EDNP to EDDM to IGL to EDPW at 7500 feet
+C) EDNP to EDMS to EDPW at 8500 feet
+D) Direct route between EDNP to EDPW at 4500 feet
+
+
+18  “ For this question use annex ECQB 033 178 v2016 05 . A VFR flight is
+overflying Beilngries aerodrome EDNC N49Â°01’18”, E011Â°29’06” eastbound
+at the minimum possible VFR altitude at or above the Minimum Grid Area
+Altitude. The altimeter subscale is incorrectly set at 1010 hPa. Given the
+following information, calculate the aircraft’s approximate true altitude. OAT
+at 3500 ft: 18Â° C Aerodrome QNH: 1001 hPa 1 hPa = 30 feet ”
+A) 3310 feet
+B) 3230 feet
+C) 3580 feet
+D) 3690 feet
+
+
+19  “ For this question use annex ECQB 033 178 v2016 05 . A VFR flight is
+overflying N49Â°00’00”, E012Â°30’00” flying southbound along the E012Â°30’00”
+meridian. Given the following information, at what distance from the Munchen
+Airspace boundary N48Â°30’00”, E012Â°30’00” should a 400 ft/min descent be
+commenced, to fly at the lowest boundary of the Munchen Airspace? Initial
+cruise altitude: 8500 ft TAS: 210 kt Tailwind Component: 25 kt OAT: ISA
+QNH: 1013 hPa”
+A) 20 NM
+B) 10 NM
+C) 5 NM
+D) 15 NM
+
+
+20  “ For this question use annex ECQB 033 221 v2016 05 . Using the chart
+extract shown, a pilot is planning to fly on a VFR flight in an easterly direction
+over the town of ZWIESEL 49Â°01’N, 013Â°14’E , where the local QNH is 995 hPa,
+and temperatures found in the lower atmosphere are as in the ISA. Given a
+Transition Altitude of 5000 ft, what is the minimum cruising level that should
+be selected to ensure that the aircraft stays above the Minimum Grid Area
+Altitude 1 hPa = 30 feet ?”
+A) FL95
+B) FL75
+C) FL85
+D) FL80
+
+
+21  “ For this question use annex ECQB 033 152 v2015 02 or Jeppesen Route
+Manual VFR+GPS chart ED 6. A VFR flight is planned via VOR WLD 48Â°35’N,
+011Â°08’E to VOR MUN 48Â°11’N, 011Â°49’E and further to VOR SBG 48Â°00’N,
+012Â°54’E . What is the magnetic course from WLD to MUN?”
+A) 130Â°
+B) 101Â°
+C) 310Â°
+D) 281Â°
+
+
+22  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDPJ LAICHINGEN airport 48Â°30’N,
+009Â°38’E to EDTM MENGEN airport 48Â°03’N, 009Â°22’E . Find magnetic course
+and the distance.”
+A) Magnetic course 202Â°, distance 28 NM
+B) Magnetic course 202Â°, distance 44 NM
+C) Magnetic course 022Â°, distance 44 NM
+D) Magnetic course 022Â°, distance 28 NM
+
+
+23  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDPJ LAICHINGEN airport 48Â°30’N,
+009Â°38’E to EDSZ ROTTWEIL ZEPFENHAN 48Â°12’N, 008Â°44’E . Find magnetic
+course and the distance.”
+A) Magnetic course 243Â°, distance 41 NM
+B) Magnetic course 063Â°, distance 41 NM
+C) Magnetic course 063Â°, distance 62 NM
+D) Magnetic course 243Â°, distance 62 NM
+
+
+24  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDTM MENGEN airport 48Â°03’N, 009Â°22’E
+to EDSZ ROTTWEIL ZEPFENHAN 48Â°12’N, 008Â°44’E . Find magnetic course
+and the distance.”
+A) Magnetic course 288Â°, distance 27 NM
+B) Magnetic course 288Â°, distance 40 NM
+C) Magnetic course 108Â°, distance 27 NM
+D) Magnetic course 108Â°, distance 40 NM
+
+
+25  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDSZ ROTTWEIL ZEPFENHAN 48Â°12’N,
+008Â°44’E to EDPJ LAICHINGEN airport 48Â°30’N, 009Â°38’E . Determine the
+highest obstacle within a corridor 5 NM left and 5 NM right of the courseline.”
+A) 3760 ft
+B) 3278 ft
+C) 3612 ft
+D) 2852 ft
+
+
+26  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDSZ ROTTWEIL ZEPFENHAN 48Â°12’N,
+008Â°44’E to EDTM MENGEN airport 48Â°03’N, 009Â°22’E . Determine the highest
+obstacle within a corridor 5 NM left and 5 NM right of the courseline.”
+A) 3760 ft
+B) 2605 ft
+C) 3331 ft
+D) 2920 ft
+
+
+27  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 Flying from EDTM MENGEN airport 48Â°03’N, 009Â°22’E
+to EDPJ LAICHINGEN airport 48Â°30’N, 009Â°38’E . Determine the highest
+obstacle within a corridor 5 NM left and 5 NM right of the courseline.”
+A) 2870 ft
+B) 2838 ft
+C) 2507 ft
+D) 2120 ft
+
+
+28  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The average magnetic course from C 62Â°N 020Â°W to B 58Â°N
+004Â°E is…”
+A) 119Â°
+B) 128Â°
+C) 099Â°
+D) 109Â°
+
+
+29  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The average true course from C 62Â°N 020Â°W to B 58Â°N 004Â°E
+is…”
+A) 109Â°
+B) 099Â°
+C) 119Â°
+D) 120Â°
+
+
+30  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The initial magnetic course from C 62Â°N 020Â°W to B 58Â°N 004Â°E
+is…”
+A) 116Â°
+B) 113Â°
+C) 098Â°
+D) 080Â°
+
+
+31  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The initial true course from C 62Â°N 020Â°W to B 58Â°N 004Â°E is…”
+A) 098Â°
+B) 080Â°
+C) 116Â°
+D) 278Â°
+
+
+32  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The distance NM from A 64Â°N 006Â°E to C 62Â°N 020Â°W is…”
+A) 720
+B) 1440
+C) 1590
+D) 690
+
+
+33  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The average magnetic course from A 64Â°N 006Â°E to C 62Â°N
+020Â°W is…”
+A) 271Â°
+B) 247Â°
+C) 259Â°
+D) 279Â°
+
+
+34  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP
+is…”
+The average true course from A 64Â°N 006Â°E to C 62Â°N 020Â°W
+A) 259Â°
+B) 079Â°
+C) 247Â°
+D) 271Â°
+
+
+35  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The initial magnetic course from A 64Â°N 006Â°E to C 62Â°N 020Â°W
+is…”
+A) 275Â°
+B) 271Â°
+C) 267Â°
+D) 262Â°
+
+
+36  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The initial true course from A 64Â°N 006Â°E to C 62Â°N 020Â°W is…”
+A) 271Â°
+B) 246Â°
+C) 275Â°
+D) 267Â°
+
+
+37  “ For this question use annex 033 004 rev. 05.11.2004 or Route Manual
+chart NAP The distance NM from C 62Â°N 020Â°W to B 58Â°N 004Â°E is:”
+A) 760
+B) 700
+C) 725
+D) 775
+
+
+38  “ For this question use Annex 033 107 rev. 05.11.2004 or TRM, Esbjerg Area
+chart 19 1 . What is the course and distance from Locator HP to the
+threshold of Runway 08?”
+A) 080Â° M / 4.2 NM
+B) 080Â° T / 4.2 NM
+C) 080Â° T / 4.2 km
+D) 080Â° M / 4.2 km
+
+
+39  “ For this question use Annex 033 107 rev. 05.11.2004 or TRM, Esbjerg Area
+chart 19 1 . What is the track and distance shown on the chart from
+VOR/DME SKR to overhead Esbjerg?”
+A) 308Â° M / 29 NM
+B) 308Â° T / 29 km
+C) 308Â° T / 29 NM
+D) 308Â° M / 29 km
+
+
+40  “ For this question use annex ECQB 033 184 v2016 01 . The first reporting
+point when departing for a VFR flight from LDSB to the north, to join the
+ADRIA 4 route, will be…”
+A) Supetar 43 22 57N, 016 33 05E .
+B) Sumartin 43 17 12N, 016 52 25E .
+C) Puia 43 21 05N, 016 43 50E .
+D) Omi 43 26 31N, 016 41 49E .
+
+
+41  “ For this question use annex ECQB 033 199 v2016 05 or VFR+GPS chart
+ED 6 from the Jeppesen Student Pilot Route Manual . Following the railway
+line north east from BASLE MULHOUSE LFSB N47 35.4 E007 31.8 to
+FREIBURG EDTF N48 01.2 E007 50.0 , what is the highest obstacle within 5 NM
+of the track?”
+A) A lighted tower that is right of track about 15 NM into the journey.
+B) Some hills just east of EDTF.
+C) The hills to the right of track in between the Grid MORA numbers 71 74.
+D) The area by EDTG left of track about 20 NM into the journey.
+
+
+42  “ For this question use annex ECQB 033 200 v2016 01 . What is the
+correct reporting point sequence, when departing for a VFR flight from LDOS
+OSIJEK/Klisa 45Â°27’N, 018Â°48’E to LHPP PESC/Pogany 45Â°59’N, 018Â°14’E
+following the recommended arrow s and dashed line s VFR route?”
+A) D1 C1 B1 BAREB
+B) D1 A1 B1 BAREB
+C) C1 A1 B1
+D) D1 C1 B1
+
+
+43  “ For this question use annex ECQB 033 221 v2016 05 . Using the chart
+shown, what is the distance between EDPS Sonnen 48Â°41’N, 013Â°42’E and the
+spot height of 4055 feet at 49Â°09’N, 013Â°04’E?”
+A) 37 NM
+B) 70 NM
+C) 35 NM
+D) 44 NM
+
+
+44  “ For this question use annex ECQB 033 184 v2016 01 . After take off from
+LDSB RWY 04 43Â°17’N, 016Â°41’E , turn right and head directly to point K3. The
+elevation of the highest obstacle within 1 NM from either side of the track is…”
+A) 1559 ft.
+B) 342 ft.
+C) 1460 ft.
+D) 1776 ft.
+
+
+45  “ For this question use annex 033 121 rev. 05.11.2004 . What is the
+available landing distance of runway 34?”
+A) 1829 m
+B) 577 m
+C) 260 m
+D) 660 m
+
+
+46  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 What minimum grid area altitude is applicable for EDPJ
+LAICHINGEN airport 48Â°30’N, 009Â°38’E ?”
+A) 4300 ft
+B) 402 m
+C) 2434 ft
+D) 4600 ft
+
+
+47  “ For this question use annex 033 002 rev. 05.11.2004 or Route Manual
+VFR+GPS chart ED 6 What minimum grid area altitude is applicable for EDTM
+MENGEN airport 48Â°03’N, 009Â°22’E ?”
+A) 4600 ft
+B) 4300 ft
+C) 1819 ft
+D) 1120 m
+
+
+48  “ For this question use Annex 033 106 rev. 05.11.2004 or TRM, Esbjerg
+Aerodrome chart 19 2 . What is the position of the Aerodrome Reference
+Point at Esbjerg?”
+A) 55Â°31.6’N 008Â°33.1’E
+B) 55Â°31.6’N 008Â°33.1’W
+C) 55Â°32.4’N 008Â°34.9’W
+D) 55Â°32.4’N 008Â°34.9’E
+
+
+49  “ For this question use Annex 033 106 rev. 05.11.2004 or TRM, Esbjerg
+Aerodrome chart 19 2 . What are the dimensions of runway 08/26 at
+Esbjerg?”
+A) 2600 m x 45 m
+B) 8530 ft x 45 ft
+C) 2600 ft x 148 ft
+D) 8530 m x 45 m
+
+
+50  “ For this question use Annex 033 113 rev. 05.11.2004 or TRM, Athinai
+Hellinikon Landing Chart 29 2 . What is the position of the Aerodrome
+Reference Point?”
+A) 37Â°53.8’N 23Â°43.7’E
+B) 37Â°54.2’N 23Â°44.3’E
+C) 37Â°53.2’N 23Â°43.3’E
+D) 37Â°54.8’N 23Â°44.7’E
+
+
+51  “ For this question use Annex 033 114 rev. 05.11.2004 or TRM, VFR
+directory for Greece 7 3 . What is the correct correlation between Local Time
+LT and Universal Time Coordinated UTC in Greece in i Winter and ii
+Summer?”
+A) i LT = UTC + 2 Hours ii LT = UTC + 3 Hours
+B) i LT 3 Hours = UTC ii LT 2 Hours = UTC
+C) i LT + 2 Hours = UTC ii LT + 3 Hours = UTC
+D) i LT = UTC 2 Hours ii LT = UTC 3 Hours
+
+
+52  “ For this question use Annex 033 115 rev. 05.11.2004 or TRM, VFR
+directory for Netherlands 7 3 . What is the correct correlation between Local
+Time LT and Universal Time Coordinated UTC in the Netherlands in i Winter
+and ii Summer?”
+A) i LT 1 Hour = UTC ii LT 2 Hours = UTC
+B) i LT 2 Hours = UTC ii LT 1 Hour = UTC
+C) i LT = UTC + 2 Hours ii LT = UTC + 1 Hour
+D) i LT = UTC 1 Hour ii LT = UTC 2 Hours
+
+
+53  “ For this question use Annex 033 120 rev. 05.11.2004 or TRM VFR ,
+Aberdeen Information Page 19 3 . The East Apron and Eastern Twy have
+restricted access. The maximum permitted wingspan:”
+A) is 20 m
+B) does not apply to helicopters
+C) is 20 ft
+D) does not apply to Beech 200
+
+
+54  “ For this question use Annex 033 122 rev. 05.11.2004 or TRM VFR ,
+Aberdeen Dyce Area chart 10 1V . The elevation of the highest obstacle
+within the boundary of the ABERDEEN Control Area is:”
+A) 2105 ft
+B) 2025 ft
+C) 1733 ft
+D) 1245 ft
+
+
+55  “ For this question use annex ECQB 033 183 v2016 01 . A VFR flight
+arrives at LDLO elevation 154 ft . What is the height of the traffic circuit?”
+A) 800 ft AGL
+B) 1000 ft AGL
+C) 1500 ft AGL
+D) 1200 ft AGL
+
+
+56  “ For this question use annex ECQB 033 194 v2016 05 . The operational
+hours of the ARO in local time are…”
+A) 00:00 24:00.
+B) 05:00 20:00.
+C) 04:00 20:00.
+D) 05:00 21:00.
+
+
+57  “ For this question use annex ECQB 033 220 v2016 04 . To the nearest
+whole number, what is the magnetic track between LAMBERHURST and the
+VRP at the A2 JUNC next to Canterbury, as shown by the diagonal red line on
+the annex?”
+A) 068Â°
+B) 073Â°
+C) 066Â°
+D) 063Â°
+
+
+58  “ For this question use annex 033 122 rev. 05.11.2004 or TRM VFR ,
+Aberdeen Dyce Area chart 10 1V . What is the elevation of the highest
+ground within the boundary of Aberdeen Control Zone?”
+A) 1733 ft
+B) 1245 ft
+C) 2105 ft
+D) 2025 ft
+
+
+59  “ For this question use annex 033 112 rev. 05.11.2004 or TRM, Athinai
+Hellinikon Approach chart 29 1 . What is the variation shown on the chart?”
+A) 3Â°E
+B) 3Â°W
+C) 5Â°E
+D) 5Â°W
+
+
+60  “During a flight at night a position has to be reported to ATC. The
+aeroplane is at a distance of 750 NM from the ground station and at flight level
+350. The frequency to be used is:”
+A) 5649 kHz.
+B) 11336 kHz.
+C) 17286 kHz.
+D) 123.9 MHz.
+
+
+61  “ For this question use annex ECQB 033 152 v2015 02 or Jeppesen Route
+Manual VFR+GPS chart ED 6. A VFR flight is planned from MÃ¼hldorf EDMY
+48Â°17’N, 012Â°30’E direct to Kempten EDMK 47Â°42’N, 010Â°20’E . On which
+frequency is the Flight Information Service FIS available during the flight?”
+A) 126.95 MHz
+B) 109.60 MHz
+C) 124.40 MHz
+D) 120.65 MHz
+
+
+62  “ For this question use Annex 033 108 rev. 05.11.2004 or TRM, Sabadell
+Area chart 19 1 . What is the published frequency for Barcelona ATIS?”
+A) 118.65 MHz
+B) 119.10 MHz
+C) 124.70 MHz
+D) 120.80 MHz
+
+
+63  “ For this question use Annex 033 112 rev. 05.11.2004 or TRM, Athinai
+Hellinikon Approach chart 29 1 . The callsign and frequency to use to obtain
+start up clearance is:”
+A) Ground 121.70
+B) Tower 118.10
+C) ATIS 123.40
+D) Approach 119.10
+
+
+64  “ For this question use Annex 033 122 rev. 05.11.2004 or TRM VFR ,
+Aberdeen Dyce Area chart 10 1V . What is the correct frequency to contact
+Scottish Information when overhead reporting point ‘BANCHORY’ to the
+southwest of Aberdeen Airport?”
+A) 119.87
+B) 135.17
+C) 134.10
+D) 126.25
+
+
+65  “ For this question use Annex 033 122 rev. 05.11.2004 or TRM VFR ,
+Aberdeen Dyce Area chart 10 1V . Which of the following frequencies is
+listed as available for contact with Aberdeen ATSU?”
+A) 135.17
+B) 126.25
+C) 114.30
+D) 119.87
+
+
+66  “ For this question use annex 033 112 rev. 05.11.2004 or Athinai Hellinikon
+Area chart 29 1 from the Jeppesen Student Pilot Route Manual . For LGAT
+aerodrome, what frequency should be tuned, while in flight, to receive
+automated routine information intended for arriving and departing aircraft,
+including weather information?”
+A) 123.40
+B) 119.10
+C) 121.70
+D) 118.10
+
+
+67  “ For this question use annex 033 112 rev. 05.11.2004 or Athinai Hellinikon
+Area chart 29 1 from the Jeppesen Student Pilot Training Route Manual . The
+pilot of an aircraft, while flying northbound from ABEAM FLEVES to
+HELLINIKON point, needs to determine the distance from the closest
+aerodrome. What is the frequency and identifier of the navaid that must be
+tuned?”
+A) 114.40 ATH
+B) 294 HN
+C) 123.40 ATIS
+D) 275 HK
+
+
+68  “ For this question use annex ECQB 033 215 v2016 03 . Which radio
+navigation aid could be most easily used to guide an aircraft along the
+centreline of one of the VFR corridors?”
+A) VNV 380 kHz
+B) SBD 367 kHz
+C) AA 355 kHz
+D) QUV 114.30 MHz
+
+
+69  “Flight planning chart for an aircraft states, that the time to reach the
+cruising level at a given gross mass is 36 minutes and the distance travelled is
+157 NM zero wind . What will be the distance travelled with an average
+tailwind component of 60kt?”
+A) 193 NM
+B) 157 NM
+C) 228 NM
+D) 128 NM
+
+
+70  “You are flying a constant compass heading of 252Â°. Variation is 22Â°E,
+deviation is 3Â°W and your INS is showing a drift of 9Â° right. True track is…”
+A) 280Â°.
+B) 242Â°.
+C) 262Â°.
+D) 224Â°.
+
+
+71  “A sector distance is 450 NM long. The TAS is 460 kt. The wind
+component is 50 kt tailwind. What is the still air distance?”
+A) 406 Nautical Air Miles NAM
+B) 511 Nautical Air Miles NAM
+C) 414 Nautical Air Miles NAM
+D) 499 Nautical Air Miles NAM
+
+
+72  “The still air distance in the climb is 189 Nautical Air Miles NAM and time
+30 minutes. What ground distance would be covered in a 30 kt head wind?”
+A) 174 NM
+B) 203 NM
+C) 193 NM
+D) 188 NM
+
+
+73  “Given: True course TC : 017Â° W/V: 340Â°/30 kt True air speed TAS : 420
+kt Find the wind correction angle WCA and ground speed GS .”
+A) WCA 2Â°, GS 396 kt
+B) WCA +2Â°, GS 396 kt
+C) WCA 2Â°, GS 426 kt
+D) WCA +2Â°, GS 416 kt
+
+
+74  “The elevation of the departure airport is 2500 ft. An aircraft has to climb
+to FL105 with a rate of climb of 750 ft/min. The QNH is 995 hPa. Determine
+the climb time.”
+A) 10 min.
+B) 9 min.
+C) 12 min.
+D) 11 min.
+
+
+75  “On a VFR flight, the traffic circuit altitude has to be established 5 NM
+before reaching the destination aerodrome. The descent must begin no later
+than how many nautical miles’ ground distance from the airfield? Rate of
+descent: 500 ft/min Ground speed during descent: 130 kt Initial altitude: 4500 ft
+AMSL Traffic circuit altitude: 2500 ft AMSL”
+A) 14 NM
+B) 9 NM
+C) 20 NM
+D) 25 NM
+
+
+76  “ For this question use annex 033 062 rev. 05.11.2004 The true course is
+042Â°. The variation in the area is 6Â°W and the wind is calm. The deviation
+card is reproduced in the annex. In order to follow this course, the pilot must
+fly a compass heading of:”
+A) 052Â°
+B) 058Â°
+C) 044Â°
+D) 040Â°
+
+
+77  “ For this question use annex ECQB 033 177 v2016 06 or CAP 697 Figure
+3.4 . Given the following conditions and in order to complete a navigation
+plan, calculate the True Air Speed TAS during cruise, for a VFR flight with a
+multi engined piston aeroplane at FL075. OAT: +10Â° C Power: Economy”
+A) 171 kt
+B) 140 kt
+C) 189 kt
+D) 156 kt
+
+
+78  “ For this question use annexes ECQB 033 178 v2016 05 and ECQB 033 179
+v2016 03 . Determine the Magnetic Variation and calculate the Magnetic
+Course for the sector RDG VOR to EDPW. The Variation is…”
+A) 1Â°W, and the Magnetic Course 272Â°.
+B) 1Â°E, and the Magnetic Course 270Â°.
+C) 1Â°W, and the Magnetic Course 270Â°.
+D) 1Â°E, and the Magnetic Course 272Â°.
+
+
+79  “ For this question use annex ECQB 033 179 v2016 03 . Calculate the Wind
+Correction Angle WCA and Ground Speed GS for the sector RDG VOR to
+EDPW. The WCA is…”
+A) 8Â° Right, and GS is 127 kt.
+B) 8Â° Left, and GS is 144 kt.
+C) 8Â° Right, and GS is 144 kt.
+D) 8Â° Left, and GS is 127 kt.
+
+
+80  “ For this question use annexes ECQB 033 178 v2016 05 and ECQB 033 180
+v2016 06 . Calculate the True Course and distance for the sector RDG VOR to
+EDPW. The True Course is…”
+A) 271Â°, and the distance is 52 NM.
+B) 271Â°, and the distance is 69 NM.
+C) 091Â°, and the distance is 52 NM.
+D) 091Â°, and the distance is 69 NM.
+
+
